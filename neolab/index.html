@@ -1,0 +1,1379 @@
+<!doctype html><html lang="zh-CN"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><title>中国 NeoLab 榜单</title>
+<meta name="description" content="中国 NeoLab 研究榜单：26 家 AI 初创公司的技术路线、估值、资本关系、创始人背景与 AI4AI 进展。">
+<meta property="og:title" content="中国 NeoLab 榜单">
+<meta property="og:type" content="website">
+<meta property="og:description" content="26 家 AI 初创公司的交互式研究榜单，包含估值与技术矩阵、资本关系和创始人谱系。">
+<meta property="og:url" content="https://biyihan2005.github.io/ai-strategy-research/neolab/">
+</head><body>
+
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style id="tokens">
+/* 布局概念：研究档案馆式的索引页，近白的冷灰绿纸面 + 墨色文字，赛道色只用在数据记号上；固定浅色 */
+:root {
+  --bg: #F8F9F6; --surface: #FFFFFF; --surface-2: #EEF1EC; --ink: #1B2127; --ink-2: #48525A; --ink-3: #737D83; --line: #DFE4DC;
+  --accent: #2D4A5C; --accent-soft: #E6EDEF; --slab: #EEF1EB; --slab-2: #DAE0D8; --slab-3: #CCD3CB;
+  --t-general: #3F66A3; --t-rsi: #C29440; --t-memory: #2E8F6E; --t-world: #C0614C; --t-embodied: #7E62AE; --t-data: #6F8F3A;
+  --i-vc: #5E7286; --i-corp: #94826B; --i-gov: #5F877C; --i-llm: #3A3F46; --i-own: #A69C8F; --i-llmco: #2F363D;
+  --f-serif: "Noto Serif SC", "Songti SC", "STSong", serif;
+  --f-sans: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  color-scheme: light;
+}
+</style>
+<style id="chart-css">
+.tk-general{--c:var(--t-general)} .tk-rsi{--c:var(--t-rsi)} .tk-memory{--c:var(--t-memory)} .tk-world{--c:var(--t-world)} .tk-embodied{--c:var(--t-embodied)} .tk-data{--c:var(--t-data)}
+.ll-general{--c:var(--t-general)} .ll-rsi{--c:var(--t-rsi)} .ll-memory{--c:var(--t-memory)} .ll-world{--c:var(--t-world)} .ll-embodied{--c:var(--t-embodied)} .ll-data{--c:var(--t-data)} .ll-llm{--c:var(--i-llmco)}
+.it-vc,.lt-vc{--c:var(--i-vc)} .it-corp,.lt-corp{--c:var(--i-corp)} .it-gov,.lt-gov{--c:var(--i-gov)} .it-llm,.lt-llm{--c:var(--i-llm)} .it-own,.lt-own{--c:var(--i-own)} .it-llmco{--c:var(--i-llmco)}
+.lt-0{--c:var(--i-corp)} .lt-1{--c:var(--i-gov)} .lt-2{--c:var(--i-vc)} .lt-3{--c:var(--i-own)}
+svg text{font-family:var(--f-sans)}
+.sandbox,.scatter,.sankey{display:block;width:100%;height:auto}
+.slab-top{fill:var(--slab);stroke:var(--line);stroke-width:1}
+.slab-side-l{fill:var(--slab-2)} .slab-side-r{fill:var(--slab-3)}
+.slab-grid{stroke:var(--line);stroke-width:.7}
+.slab-ghost{fill:none;stroke:var(--ink-3);stroke-width:1;stroke-dasharray:4 4}
+.tower .f-l{fill:var(--c)} .tower .f-r{fill:color-mix(in oklab,var(--c) 74%,#000)} .tower .f-t{fill:color-mix(in oklab,var(--c) 58%,#fff)}
+.tower polygon{stroke:color-mix(in oklab,var(--c) 70%,#000);stroke-width:.4;stroke-linejoin:round}
+.tower-ghost polygon{fill:var(--surface)!important;stroke:var(--c);stroke-width:1.1;stroke-dasharray:2.5 2}
+.city-name{font-family:var(--f-serif);font-weight:900;font-size:17px;fill:var(--ink)}
+.city-sub{font-size:12px;fill:var(--ink-2)}
+.tw-label text{font-size:12.5px;paint-order:stroke;stroke:var(--bg);stroke-width:3.5px;stroke-linejoin:round}
+.tw-name{fill:var(--ink);font-weight:700} .tw-val{fill:var(--ink-2);font-family:var(--f-mono);font-size:11.5px}
+.tw-lead{stroke:var(--ink-3);stroke-width:.8}
+.grid{stroke:var(--line);stroke-width:.8}
+.tick{font-size:11px;fill:var(--ink-3);font-family:var(--f-mono)}
+.axis-t{font-size:12px;fill:var(--ink-2)}
+.strip{fill:var(--surface-2);opacity:.7}
+.quad{stroke:var(--ink-3);stroke-width:1;stroke-dasharray:4 5}
+.quad-t{font-family:var(--f-serif);font-weight:700;font-size:14px;fill:var(--ink-2)}
+.quad-s{font-size:11px;fill:var(--ink-3)}
+.quad-hi{fill:var(--accent-soft)}
+.quad-t.hi{fill:var(--accent)}
+.pt-halo{fill:var(--surface);stroke:var(--ink);stroke-width:1;opacity:.9}
+.pt-hi{stroke:var(--surface);stroke-width:2}
+.pt-label.hi{font-size:13px;font-weight:700;fill:var(--ink)}
+.pt-badge{font-weight:500;fill:var(--accent)}
+.pt{fill:var(--c);stroke:var(--bg);stroke-width:2}
+.pt-ghost{fill:var(--bg);stroke:var(--c);stroke-width:2.2}
+.pt-label{font-size:11.5px;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round}
+.floor-tick{stroke:var(--c);stroke-width:1.5} .floor-head{fill:none;stroke:var(--c);stroke-width:1.5}
+.lk{fill:none;stroke:var(--c);stroke-opacity:.34;transition:stroke-opacity .15s}
+.nd{fill:var(--c)} .nd.agg{fill:color-mix(in oklab,var(--c) 45%,var(--bg))}
+.nl{font-size:12px;fill:var(--ink)}
+.nl-type{font-family:var(--f-serif);font-weight:700;font-size:14px}
+.nl-mid{font-size:11.5px;paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round}
+.nl-agg{fill:var(--ink-2)}
+.nl-tgt{font-weight:500;font-size:12.5px}
+.nl-sub{fill:var(--ink-3);font-family:var(--f-mono);font-size:10.5px;font-weight:400}
+.sankey.focus .lk{stroke-opacity:.07} .sankey.focus .lk.on{stroke-opacity:.62}
+.sankey.focus .nd:not(.on){opacity:.3} .sankey.focus .nl:not(.on){opacity:.3}
+</style>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-sans);font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration-color:color-mix(in oklab,var(--ink) 35%,transparent);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--ink)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+.num{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+
+/* 顶栏 */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:color-mix(in oklab,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:22px;height:52px}
+.mark{display:flex;align-items:center;gap:10px;font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;color:var(--ink-2);white-space:nowrap}
+.mark b{font-family:var(--f-serif);font-size:16px;letter-spacing:.02em;color:var(--ink)}
+.glyph{width:20px;height:20px;flex:none}
+.nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.nav::-webkit-scrollbar{display:none}
+.nav a{font-size:13px;color:var(--ink-2);text-decoration:none;padding:6px 10px;border-radius:6px;white-space:nowrap}
+.nav a:hover{background:var(--surface-2);color:var(--ink)}
+
+/* 首屏 */
+.hero{padding-block:44px 8px}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.14em;color:var(--ink-3);text-transform:uppercase}
+.hero h1{font-family:var(--f-serif);font-weight:900;font-size:clamp(36px,6vw,68px);line-height:1.08;margin:12px 0 14px;letter-spacing:.01em;text-wrap:balance}
+.hero h1 em{font-style:normal;font-family:var(--f-mono);font-weight:500;font-size:.42em;letter-spacing:.08em;color:var(--ink-3);vertical-align:.55em;margin-left:.4em}
+.lede{max-width:44em;color:var(--ink-2);font-size:16px;margin:0;text-wrap:pretty}
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin:30px 0 8px;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+.stat{padding:14px 16px 14px 0}
+.stat+.stat{padding-left:16px;border-left:1px solid var(--line)}
+.stat .v{font-family:var(--f-mono);font-size:clamp(22px,2.6vw,32px);font-weight:500;letter-spacing:-.01em;line-height:1.2}
+.stat .v small{font-size:.5em;color:var(--ink-3);margin-left:3px;letter-spacing:0}
+.stat .k{font-size:12.5px;color:var(--ink-2);margin-top:2px}
+.board{margin:18px 0 0;position:relative}
+.board-cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;align-items:baseline;margin-top:2px}
+.board-cap p{margin:0;font-size:13px;color:var(--ink-3);max-width:46em}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12.5px;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.legend .lg-row{display:flex;flex-wrap:wrap;gap:4px 16px;flex-basis:100%}
+.legend .lg-k{color:var(--ink-3)}
+.sw{width:10px;height:10px;border-radius:2px;background:var(--c);flex:none}
+.sw.ghost{background:transparent;border:1.2px dashed var(--ink-3)}
+.tower,.pt,.tw-label{cursor:pointer}
+.tower:hover .f-l,.tower:focus .f-l{filter:brightness(1.08)}
+
+.findings{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin:40px 0 0;padding-top:18px;border-top:1px solid var(--line)}
+.findings h3{font-family:var(--f-serif);font-size:16px;font-weight:700;margin:0 0 6px;line-height:1.45;text-wrap:balance}
+.findings p{margin:0;font-size:13.5px;color:var(--ink-2)}
+
+/* 章节 */
+section{padding-block:64px 8px;scroll-margin-top:60px}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:12px 48px;align-items:end;margin-bottom:22px}
+.sec-head .no{font-family:var(--f-mono);font-size:12px;color:var(--ink-3);letter-spacing:.12em}
+.sec-head h2{font-family:var(--f-serif);font-weight:900;font-size:clamp(26px,3.4vw,38px);line-height:1.15;margin:6px 0 0;text-wrap:balance}
+.sec-head p{margin:0;color:var(--ink-2);font-size:14.5px;text-wrap:pretty}
+
+/* 控件 */
+.controls{display:grid;gap:10px;padding:12px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);margin-bottom:4px}
+.ctl-line{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;padding:2px;background:var(--surface)}
+.seg button{all:unset;cursor:pointer;font-size:13px;padding:5px 11px;border-radius:6px;color:var(--ink-2)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--ink-2);background:var(--surface)}
+.chip[aria-pressed="true"]{border-color:var(--ink);color:var(--ink);background:var(--accent-soft)}
+.ctl-label{font-size:12px;color:var(--ink-3);margin-right:2px}
+.search{all:unset;font-size:13.5px;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);min-width:0;width:200px;color:var(--ink)}
+.search::placeholder{color:var(--ink-3)}
+select.sel{font:inherit;font-size:13px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}
+.count{margin-left:auto;font-size:12.5px;color:var(--ink-3)}
+
+/* 榜单 */
+.lb{border-bottom:1px solid var(--line)}
+.lb-row,.lb-head{display:grid;grid-template-columns:40px minmax(140px,1.4fr) minmax(130px,1.15fr) minmax(84px,.75fr) minmax(104px,.95fr) minmax(88px,.8fr) 48px 66px minmax(118px,1fr) 18px;gap:14px;align-items:center}
+.c-fu .t2{font-family:var(--f-mono);font-size:13.5px;white-space:nowrap}
+.c-fu .t2.na{font-family:var(--f-sans);font-size:13px;color:var(--ink-3)}
+.lb-head{font-size:11.5px;color:var(--ink-3);letter-spacing:.04em;padding:10px 0 8px;border-bottom:1px solid var(--line)}
+.lb-item{border-bottom:1px solid var(--line)}
+.lb-item:last-child{border-bottom:0}
+.lb-row>*{min-width:0}
+.lb-row{padding:12px 0;cursor:pointer;width:100%;text-align:left;background:none;border:0;font:inherit;color:inherit}
+.lb-row:hover{background:color-mix(in oklab,var(--surface) 70%,transparent)}
+.rk{font-family:var(--f-mono);font-size:15px;color:var(--ink-2);text-align:right;padding-right:4px}
+.co{min-width:0}
+.co b{font-weight:700;font-size:15px;display:inline}
+.co .en{display:block;font-size:12px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{display:inline-block;font-size:10.5px;font-weight:500;padding:0 6px;border-radius:4px;margin-left:6px;vertical-align:2px;background:var(--ink);color:var(--bg);line-height:17px}
+.vl .t{font-family:var(--f-mono);font-size:14px;white-space:nowrap}
+.vl .t .pend{font-family:var(--f-sans);font-size:11px;color:var(--ink-3);border:1px dashed var(--ink-3);border-radius:4px;padding:0 4px;margin-left:6px}
+.vl .bar2{height:5px;border-radius:3px;background:var(--surface-2);margin:5px 0 3px;position:relative;overflow:hidden}
+.vl .bar2 i{position:absolute;inset:0 auto 0 0;background:var(--c);border-radius:3px}
+.vl .bar2.none{background:repeating-linear-gradient(90deg,var(--line) 0 4px,transparent 4px 8px)}
+.vl .f{font-size:11.5px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.trk{display:inline-flex;align-items:center;gap:7px;font-size:13px}
+.trk .sw{border-radius:50%;width:9px;height:9px}
+.vd{display:flex;align-items:center;gap:8px;font-size:13px}
+.meter{display:inline-flex;gap:2px;align-items:flex-end}
+.meter i{width:4px;height:12px;border-radius:1px;background:var(--line)}
+.meter i.on{background:var(--ink-2)}
+.cell-sm{font-size:13px;color:var(--ink-2)}
+.fd{font-size:13px;color:var(--ink-2);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tc{display:flex;align-items:center;gap:9px}
+.tc .n{font-family:var(--f-mono);font-size:16px;font-weight:500;min-width:2ch}
+.fp{display:inline-flex;align-items:flex-end;gap:2px;height:18px}
+.fp i{width:5px;background:var(--line);border-radius:1px;position:relative;height:18px;overflow:hidden}
+.fp i b{position:absolute;left:0;right:0;bottom:0;background:var(--ink-2)}
+.grade{font-family:var(--f-mono);font-size:11px;width:20px;height:20px;border-radius:5px;display:inline-grid;place-items:center;flex:none}
+.g-A{background:var(--ink);color:var(--bg)} .g-B{background:var(--accent-soft);color:var(--ink);border:1px solid var(--ink-3)} .g-C{border:1px solid var(--ink-3);color:var(--ink-2)} .g-D{border:1px dashed var(--ink-3);color:var(--ink-3)}
+.caret{width:14px;height:14px;transition:transform .2s;color:var(--ink-3)}
+.lb-item.open .caret{transform:rotate(90deg)}
+.lb-detail{padding:4px 0 30px 54px}
+.lb-detail[hidden]{display:none!important}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:13px;margin:0 0 14px}
+.kv dt{color:var(--ink-3)} .kv dd{margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin:0}
+.tag{font-size:11.5px;padding:1px 8px;border-radius:4px;border:1px solid var(--line);color:var(--ink-2);background:var(--surface)}
+/* 公司详情：浅色托盘 + 浮起的白卡片，按“看懂它 → 技术 → 钱 / 判定 → 团队 / 动态”的顺序编排 */
+.lb-detail{margin:2px 0 22px 40px;padding:16px;border-radius:18px;background:var(--surface-2);box-shadow:inset 0 1px 3px rgba(27,33,39,.07)}
+.dx{display:grid;gap:14px}
+.dx .card{position:relative;background:linear-gradient(180deg,#FFFFFF 0%,#FBFCFA 100%);border:1px solid rgba(27,33,39,.07);border-radius:14px;padding:16px 18px;min-width:0;
+  box-shadow:0 1px 1px rgba(27,33,39,.04),0 6px 16px -8px rgba(27,33,39,.16),0 18px 32px -24px rgba(27,33,39,.22);transition:transform .2s ease,box-shadow .2s ease}
+.dx .card:hover{transform:translateY(-2px);box-shadow:0 1px 1px rgba(27,33,39,.05),0 12px 24px -10px rgba(27,33,39,.22),0 28px 44px -28px rgba(27,33,39,.3)}
+@media (prefers-reduced-motion:reduce){.dx .card{transition:none}.dx .card:hover{transform:none}}
+.ch{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 0 12px}
+.ch h5{font-family:var(--f-serif);font-size:16px;margin:0}
+.ch .aside{font-size:11.5px;color:var(--ink-3);text-align:right}
+.dx-sub{font-size:11.5px;color:var(--ink-3);letter-spacing:.04em;margin:14px 0 6px}
+.dx .card p{margin:0;font-size:13.5px;line-height:1.7}
+/* 看懂它 */
+.dx-lead{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:22px;padding-left:24px!important;overflow:hidden}
+.dx-lead::before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:var(--c)}
+.dx-k{font-size:11.5px;letter-spacing:.08em;color:var(--ink-3);margin:0 0 6px;font-weight:500}
+.dx-plain{font-size:18px!important;line-height:1.6!important;font-weight:500;margin:0 0 12px!important;text-wrap:pretty}
+.dx-hook{display:flex;gap:10px;background:var(--accent-soft);border-radius:9px;padding:9px 12px}
+.dx-hook b{color:var(--accent);font-weight:700;white-space:nowrap}
+.dx-side{border-left:1px dashed var(--line);padding-left:22px;display:flex;flex-direction:column;gap:12px}
+.dx-pro{font-size:12.5px!important;color:var(--ink-2)}
+.dx-meta{display:flex;flex-wrap:wrap;gap:6px}
+.dx-meta span{display:inline-flex;align-items:center;gap:6px;font-size:12px;padding:3px 10px;border-radius:999px;background:var(--surface-2);color:var(--ink)}
+.dx-meta i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+/* 技术 */
+.big{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 14px}
+.big .n{font-size:34px;font-weight:500;line-height:1}
+.big small{font-size:13px;color:var(--ink-3)}
+.big .gx{font-size:12.5px;color:var(--ink-2)}
+.why{display:grid;grid-template-columns:72px minmax(120px,200px) 34px minmax(0,1fr);gap:0 16px;align-items:center}
+.why>span{padding:8px 0}
+.why .dim{font-size:13px}
+.why .dim b{display:block;font-weight:600}
+.why .dim small{font-size:11px;color:var(--ink-3)}
+.why .tr{position:relative;height:9px;border-radius:5px;background:var(--surface-2);padding:0!important;border:0!important}
+.why .tr i{position:absolute;inset:0 auto 0 0;border-radius:5px;background:var(--c)}
+.why .tr u{position:absolute;top:-3px;bottom:-3px;width:2px;margin-left:-1px;background:var(--ink);opacity:.5;border-radius:1px}
+.why .num{font-family:var(--f-mono);font-size:13px}
+.why .rs{font-size:13px;line-height:1.6;color:var(--ink-2)}
+.dx-ev{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.dx-ev .dx-sub{margin-top:0}
+/* 钱 / 判定 / 团队 / 动态：两列各自往下排，不留大块空白 */
+.dx-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:stretch}
+.dx-cols>.card{display:flex;flex-direction:column}
+.dx-cols .push{margin-top:auto;padding-top:4px}
+.kpi2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.kpi2>div{display:flex;flex-direction:column;gap:4px;padding:10px 12px;border-radius:10px;background:var(--bg)}
+.kpi2 .l{font-size:11.5px;color:var(--ink-3)}
+.kpi2 .v{font-size:24px;font-weight:500;line-height:1.15;display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.kpi2 .v small{font-size:12px;color:var(--ink-3);font-weight:400}
+.kpi2 .s{font-size:12px;color:var(--ink-2);line-height:1.5}
+.mix{display:flex;height:9px;border-radius:5px;overflow:hidden;gap:2px;margin:0 0 7px}
+.mix i{display:block;height:100%}
+.mix-l{display:flex;flex-wrap:wrap;gap:3px 12px;font-size:11.5px;color:var(--ink-3);margin:0 0 10px}
+.mix-l span{display:inline-flex;align-items:center;gap:5px}
+.mix-l i{width:7px;height:7px;border-radius:2px}
+.chips2{display:flex;flex-wrap:wrap;gap:6px}
+.chip2{display:inline-flex;align-items:center;gap:6px;font-size:12px;line-height:1.5;padding:3px 10px;border-radius:999px;background:var(--surface-2);color:var(--ink)}
+.chip2 i{width:7px;height:7px;border-radius:50%;flex:none}
+.chip2.lead{background:var(--ink);color:#fff}
+.chip2.lead small{opacity:.7;font-size:10.5px}
+.dx .vd{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.dx .vd b{font-size:24px;font-weight:600}
+.dx .vd .meter i{height:18px;width:6px}
+.dx .vd small{font-size:12px;color:var(--ink-3)}
+.vd-why{font-size:14px!important;line-height:1.75!important;padding:10px 12px;border-radius:9px;background:var(--bg)}
+.vd-std{font-size:12px!important;color:var(--ink-3);padding-top:10px}
+.dx-cols .push{margin-top:auto!important}
+.fd-name{font-size:16px!important;font-weight:600;margin:0 0 8px!important}
+.fd-list{margin:0;padding:0;list-style:none;font-size:13px;line-height:1.65}
+.fd-list li{padding-left:14px;position:relative;margin:0 0 5px}
+.fd-list li::before{content:"";position:absolute;left:1px;top:.68em;width:5px;height:5px;border-radius:50%;background:var(--c)}
+.news{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.7}
+.news .date{font-family:var(--f-mono);font-size:11px;padding:2px 7px;border-radius:5px;background:var(--ink);color:#fff;white-space:nowrap;margin-top:2px}
+.srcs{display:flex;flex-wrap:wrap;gap:6px}
+.srcs a{font-size:12px;padding:3px 10px;border:1px solid var(--line);border-radius:999px;color:var(--ink-2);text-decoration:none;background:var(--bg)}
+.srcs a:hover{border-color:var(--ink-3);color:var(--ink)}
+.gr{display:inline-flex;gap:8px;align-items:center}
+/* 什么是 NeoLab */
+.stat .ks{font-size:12px;color:var(--ink-3);margin-top:4px;line-height:1.5}
+.whatis{max-width:44em;margin:16px 0 0;padding:12px 16px;border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 10px 10px 0;font-size:14px;line-height:1.75;color:var(--ink-2)}
+.whatis b{color:var(--ink);font-weight:600;margin-right:6px}
+
+/* 图表块 */
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px 22px 14px}
+.chart-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.chart-scroll svg{min-width:880px}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tabs{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}
+.tabs button{all:unset;cursor:pointer;font-size:14px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);color:var(--ink-2);background:var(--bg)}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.note{font-size:12.5px;color:var(--ink-3);margin:8px 0 0}
+.two{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px;align-items:start}
+.callouts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:22px}
+.callouts div{border-top:1px solid var(--ink);padding-top:10px}
+.callouts b{display:block;font-family:var(--f-serif);font-size:15px;margin-bottom:4px}
+.callouts p{margin:0;font-size:13px;color:var(--ink-2)}
+
+/* 赛道详解 */
+.trk-camp{margin-top:34px}
+.trk-camp>header{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;padding-bottom:8px;margin-bottom:14px;border-bottom:1px solid var(--ink)}
+.trk-camp>header h3{font-family:var(--f-serif);font-size:19px;margin:0}
+.trk-camp>header span{color:var(--ink-2);font-size:14px}
+.trk-camp>header em{margin-left:auto;font-style:normal;font-family:var(--f-mono);font-size:12px;color:var(--ink-3)}
+.tcard{display:grid;align-items:start;grid-template-columns:200px minmax(0,1.55fr) minmax(0,1fr);gap:30px;padding:22px 24px 22px 28px;margin-bottom:12px;background:var(--surface);border:1px solid var(--line);border-radius:12px;position:relative;overflow:hidden}
+.tcard::before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:var(--c)}
+.tcard h4{font-family:var(--f-serif);font-size:22px;line-height:1.3;margin:0 0 14px}
+.trk-stats{display:grid;gap:8px;font-size:12.5px;color:var(--ink-3)}
+.trk-stats b{font-family:var(--f-mono);font-size:19px;font-weight:500;color:var(--ink);margin-right:5px}
+.tcard h5{font-size:12px;font-weight:500;color:var(--ink-3);letter-spacing:.06em;margin:0 0 4px}
+.trk-body p{margin:0 0 14px;font-size:14.5px;line-height:1.75}
+.trk-body p.an{color:var(--ink-2)}
+.trk-note{font-size:13px;line-height:1.65;color:var(--ink-2);background:var(--surface-2);border-radius:8px;padding:8px 12px}
+.trk-note b{color:var(--ink);font-weight:600;margin-right:6px}
+.trk-cos{display:flex;flex-direction:column}
+.trk-co{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:7px 0;border:0;border-bottom:1px dashed var(--line);background:none;font:inherit;font-size:14px;color:var(--ink);text-align:left;cursor:pointer}
+.trk-co:hover .nm{text-decoration:underline;text-underline-offset:3px}
+.trk-co .v{font-family:var(--f-mono);font-size:12px;color:var(--ink-3);white-space:nowrap}
+.rb-intro{max-width:52em;font-size:14px;line-height:1.75;color:var(--ink-2);margin:0 0 14px}
+.rb-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ai4{width:100%;border-collapse:collapse;font-size:13px;min-width:820px}
+.ai4 th{font-size:11.5px;font-weight:500;color:var(--ink-3);text-align:center;padding:8px 6px;border-bottom:1px solid var(--ink);vertical-align:bottom;line-height:1.4}
+.ai4 th:first-child,.ai4 td:first-child{text-align:left}
+.ai4 td{padding:9px 6px;border-bottom:1px solid var(--line);text-align:center;vertical-align:middle}
+.ai4 td.nm b{font-weight:600}
+.ai4 td.nm small{display:block;font-size:11.5px;color:var(--ink-3);margin-top:1px}
+.ai4 td.nm .sw{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;vertical-align:1px;background:var(--c)}
+.ai4 tr.aref td{color:var(--ink-3)}
+.ai4 tr.aref td.nm b{font-weight:500;color:var(--ink-2)}
+.ai4 tr.sep td{padding:14px 6px 6px;border-bottom:1px solid var(--line);font-size:11.5px;color:var(--ink-3);text-align:left;letter-spacing:.04em}
+.om-h{font-family:var(--f-serif);font-size:20px;margin:36px 0 4px}
+.om-intro{font-size:14px;color:var(--ink-2);margin:0 0 14px;max-width:52em}
+.om-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.om{position:relative;display:flex;flex-direction:column;gap:10px;padding:18px 18px 16px 22px;border-radius:14px;overflow:hidden;background:linear-gradient(180deg,#FFFFFF 0%,#FBFCFA 100%);border:1px solid rgba(27,33,39,.07);
+  box-shadow:0 1px 1px rgba(27,33,39,.04),0 6px 16px -8px rgba(27,33,39,.16),0 18px 32px -24px rgba(27,33,39,.22);transition:transform .2s ease,box-shadow .2s ease}
+.om:hover{transform:translateY(-2px);box-shadow:0 1px 1px rgba(27,33,39,.05),0 12px 24px -10px rgba(27,33,39,.22),0 28px 44px -28px rgba(27,33,39,.3)}
+.om::before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:var(--c)}
+.om .co2{font-size:12px;color:var(--ink-3);display:flex;align-items:center;gap:6px}
+.om .co2 i{width:7px;height:7px;border-radius:50%;background:var(--c)}
+.om h4{font-family:var(--f-serif);font-size:20px;line-height:1.3;margin:0}
+.om .specs{display:flex;flex-wrap:wrap;gap:5px}
+.om .specs span{font-family:var(--f-mono);font-size:11px;padding:2px 8px;border-radius:999px;background:var(--surface-2);color:var(--ink)}
+.om p{margin:0;font-size:13px;line-height:1.7;color:var(--ink)}
+.om ul{margin:0;padding:8px 10px 8px 24px;border-radius:9px;background:var(--bg);font-size:12.5px;line-height:1.65;color:var(--ink-2)}
+.om ul li{margin:2px 0}
+.om .lk{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px}
+.om .lk a{font-size:12px;padding:3px 10px;border:1px solid var(--line);border-radius:999px;color:var(--ink-2);text-decoration:none;background:var(--bg)}
+.om .lk a:hover{border-color:var(--ink-3);color:var(--ink)}
+@media (prefers-reduced-motion:reduce){.om{transition:none}.om:hover{transform:none}}
+.ai-dot{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;padding:0;border:0;font:inherit}
+button.ai-dot{cursor:pointer;transition:box-shadow .15s,transform .15s}
+button.ai-dot:hover,button.ai-dot:focus-visible,button.ai-dot.on{box-shadow:0 0 0 5px var(--accent-soft),0 0 0 6px var(--accent);outline:none;transform:scale(1.15)}
+.aipop{position:absolute;z-index:60;width:360px;max-width:calc(100vw - 24px);background:var(--surface);border:1px solid rgba(27,33,39,.08);border-radius:12px;padding:12px 14px 12px;box-shadow:0 10px 28px -10px rgba(27,33,39,.28),0 2px 6px rgba(27,33,39,.06);font-size:13px;line-height:1.7;color:var(--ink)}
+.aipop[hidden]{display:none}
+.aipop h6{margin:0 22px 6px 0;font-size:12.5px;font-weight:600;color:var(--ink)}
+.aipop h6 span{display:block;font-weight:400;font-size:11.5px;color:var(--ink-3);margin-top:1px}
+.aipop p{margin:0 0 8px}
+.aipop ul{margin:0 0 10px;padding:8px 10px 8px 24px;border-radius:8px;background:var(--bg);font-size:12.5px;line-height:1.65;color:var(--ink-2)}
+.aipop li{margin:2px 0}
+.aipop a{font-size:12.5px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.aipop em{font-style:normal;font-size:12px;color:var(--ink-3)}
+.aipop .x{position:absolute;top:6px;right:8px;width:24px;height:24px;border:0;background:none;font-size:18px;line-height:1;color:var(--ink-3);cursor:pointer;border-radius:6px}
+.aipop .x:hover{background:var(--surface-2);color:var(--ink)}
+.ai-dot.y{background:var(--ink)}
+.ai-dot.p{border:1.5px solid var(--ink-2);background:transparent}
+.ai4 tr.aref .ai-dot.y{background:var(--ink-3)}
+.ai4 .cov{font-family:var(--f-mono);font-size:12px;color:var(--ink-2)}
+.rb{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.rb h4{font-family:var(--f-serif);font-size:17px;margin:0 0 2px;display:flex;align-items:baseline;gap:10px}
+.rb h4 span{font-family:var(--f-mono);font-size:12px;color:var(--ink-3);font-weight:400}
+.rb .ask{font-size:13px;color:var(--ink-2);margin:0 0 10px}
+.rb-row{display:grid;grid-template-columns:58px minmax(0,1fr) 74px;gap:12px;align-items:center;padding:7px 0;border-top:1px dashed var(--line);font-size:13px;line-height:1.55}
+.rb-row .sc{font-family:var(--f-mono);font-size:12px;text-align:center;padding:2px 0;border-radius:5px;background:var(--surface-2);color:var(--ink)}
+.rb-row .ct{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--ink-3);justify-content:flex-end}
+.rb-row .ct i{display:block;height:6px;border-radius:3px;background:var(--accent);opacity:.55;transition:opacity .15s}
+.vct{cursor:pointer;color:var(--ink);text-decoration:underline dotted var(--ink-3);text-underline-offset:3px;border-radius:4px;padding:0 2px}
+.vct:hover,.vct:focus-visible{background:var(--accent-soft)}
+.rb-row .ct[data-k]{cursor:pointer;padding:4px 6px;margin:-4px -6px;border-radius:6px;outline-offset:2px}
+.rb-row .ct[data-k]:hover,.rb-row .ct[data-k]:focus-visible{background:var(--accent-soft);color:var(--ink)}
+.rb-row .ct[data-k]:hover i,.rb-row .ct[data-k]:focus-visible i{opacity:1}
+.rsi-lv{margin:0 0 10px;padding-left:0;list-style:none;font-size:13.5px;color:var(--ink-2)}.rsi-lv li{margin:3px 0}.rsi-lv b{color:var(--ink);font-weight:600}
+.ref-link{font-size:13px}.ref-link a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.glossary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 28px;margin-top:14px}
+.glossary h4{font-size:13px;margin:0 0 6px}
+.glossary p{margin:0;font-size:12.5px;color:var(--ink-2)}
+
+/* 方法 */
+.method{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 44px}
+.method h3{font-family:var(--f-serif);font-size:18px;margin:0 0 8px}
+.method p,.method li{font-size:13.5px;color:var(--ink-2)}
+.method ol,.method ul{padding-left:1.2em;margin:0}
+.rubric{width:100%;border-collapse:collapse;font-size:13px}
+.rubric td,.rubric th{padding:7px 10px 7px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.rubric th{color:var(--ink-3);font-weight:500;font-size:12px}
+.method .full{grid-column:1 / -1}
+.disclose{border:1px dashed var(--ink-3);border-radius:10px;padding:14px 16px;font-size:13.5px;color:var(--ink-2)}
+
+/* 观察 */
+.wl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.wl-item{padding:11px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.wl-item b{font-weight:700}
+.wl-item .cat{font-size:11px;border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-left:8px;color:var(--ink-3)}
+.wl-item p{margin:3px 0 0;color:var(--ink-2);font-size:13px}
+.ref{width:100%;border-collapse:collapse;font-size:13px}
+.ref th,.ref td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--line)}
+.ref th{font-size:12px;color:var(--ink-3);font-weight:500;border-bottom:1px solid var(--ink)}
+.ref td:first-child{font-weight:700;white-space:nowrap}
+
+footer{padding-block:56px 48px;color:var(--ink-3);font-size:12.5px}
+footer .wrap{border-top:1px solid var(--line);padding-top:18px;display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+
+/* 浮层 */
+.tip{position:fixed;z-index:20;pointer-events:none;max-width:290px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:12.5px;line-height:1.55;box-shadow:0 10px 30px -12px rgba(0,0,0,.35);opacity:0;transform:translateY(4px);transition:opacity .12s,transform .12s}
+.tip.show{opacity:1;transform:none}
+.tip b{font-size:14px}
+.tip .row{display:flex;justify-content:space-between;gap:12px;color:var(--ink-2)}
+.tip .row span:last-child{color:var(--ink);font-family:var(--f-mono)}
+
+/* 资方专题 */
+.cp-nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.cp-nav a{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;text-decoration:none;color:var(--ink-2);padding:5px 13px 5px 6px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+.cp-nav a b{display:inline-grid;place-items:center;min-width:21px;height:21px;border-radius:999px;background:var(--ink);color:var(--bg);font-family:var(--f-mono);font-weight:500;font-size:11px}
+.cp-nav a:hover{border-color:var(--ink);color:var(--ink)}
+.cp-legend{padding-bottom:4px}
+.cp-topic{margin-top:54px;scroll-margin-top:68px}
+.cp-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:6px 40px;align-items:end;padding-bottom:12px;margin-bottom:18px;border-bottom:1px solid var(--ink)}
+.cp-h .k{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.1em;color:var(--ink-3)}
+.cp-h h3{font-family:var(--f-serif);font-weight:900;font-size:clamp(20px,2.3vw,26px);line-height:1.3;margin:4px 0 0;text-wrap:balance}
+.cp-h p{margin:0;font-size:14px;color:var(--ink-2);text-wrap:pretty}
+.cp-h p b{color:var(--ink);font-weight:700}
+
+/* 资方桑基图 */
+.sk-panel{padding:16px 18px 10px}
+.sk-how{margin:0 0 6px;font-size:12.5px;color:var(--ink-3);max-width:60em}
+.sk .lk{stroke-opacity:.36}
+.sk:not(.focus) .lk.tbd{stroke-opacity:.15}
+.sk:not(.focus) .lk.ref{stroke-opacity:.2}
+.sk.focus .lk{stroke-opacity:.06}
+.sk.focus .lk.on{stroke-opacity:.6}
+.sk .nl-mid{stroke:var(--surface)}
+.sk .nl-inv{font-size:12px}
+.sk .nl.b{font-weight:700}
+.sk .nd.co,.sk .nl.co{cursor:pointer}
+.sk .nl.co:hover{text-decoration:underline}
+.sk-hd{font-size:12px;fill:var(--ink-3);letter-spacing:.04em}
+.sk-grp{font-size:11.5px;fill:var(--ink-3);letter-spacing:.04em}
+.sk-src{margin-top:6px}
+.sk-src a{color:var(--ink-2)}
+
+/* 专题 3：赛道折叠 */
+.sk-acc{display:grid;gap:10px}
+.sk-acc-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:-4px 0 12px;font-size:13px;color:var(--ink-3)}
+.sk-acc-bar button{font:inherit;font-size:13px;color:var(--ink-2);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px 14px;cursor:pointer;white-space:nowrap}
+.sk-acc-bar button:hover{border-color:var(--ink);color:var(--ink)}
+.sk-tk{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.sk-tk>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(140px,auto) minmax(0,1fr) auto 14px;align-items:center;gap:4px 20px;padding:14px 20px 14px 24px;position:relative}
+.sk-tk>summary::-webkit-details-marker{display:none}
+.sk-tk>summary::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--c)}
+.sk-tk>summary:hover{background:color-mix(in oklab,var(--c) 6%,var(--surface))}
+.sk-tk .tn{font-family:var(--f-serif);font-weight:900;font-size:18px;line-height:1.3}
+.sk-tk .ts{font-size:13.5px;color:var(--ink-2)}
+.sk-tk .ts b{color:var(--ink)}
+.sk-tk .tc{font-family:var(--f-mono);font-size:12px;color:var(--ink-3);white-space:nowrap}
+.sk-tk .chev{width:9px;height:9px;border-right:1.6px solid var(--ink-3);border-bottom:1.6px solid var(--ink-3);transform:translateY(-3px) rotate(45deg);transition:transform .2s}
+.sk-tk[open] .chev{transform:translateY(2px) rotate(-135deg)}
+.sk-tk[open]>summary{border-bottom:1px solid var(--line)}
+.sk-tk .sk-body{padding:10px 18px 14px}
+
+@media (max-width:860px){
+  .cp-h{grid-template-columns:minmax(0,1fr)}
+  .cp-topic{margin-top:44px}
+}
+@media (max-width:700px){
+  .sk-tk>summary{grid-template-columns:minmax(0,1fr) 14px;padding:12px 16px 12px 20px}
+  .sk-tk .tn{grid-column:1}
+  .sk-tk .chev{grid-column:2;grid-row:1}
+  .sk-tk .ts,.sk-tk .tc{grid-column:1 / -1}
+  .sk-panel{padding:14px 12px 8px}
+  .sk-acc-bar span{display:none}
+}
+@media (max-width:1100px){
+  .lb-row,.lb-head{grid-template-columns:34px minmax(118px,1.3fr) minmax(108px,1.1fr) minmax(74px,.7fr) minmax(92px,.9fr) minmax(80px,.8fr) 42px 60px minmax(106px,1fr) 16px;gap:11px}
+  .findings{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .glossary{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:860px){
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat:nth-child(odd){padding-left:0;border-left:0}
+  .stat{border-bottom:1px solid var(--line)}
+  .sec-head,.two,.method,.wl{grid-template-columns:minmax(0,1fr)}
+  .callouts,.tcard,.rb-grid,.om-grid{grid-template-columns:minmax(0,1fr)}
+  .tcard{gap:16px}
+  .lb-head{display:none}
+  .lb-row{grid-template-columns:30px minmax(0,1fr) auto;grid-template-areas:"rk co tc" "rk vl vl" "rk meta meta";gap:6px 12px}
+  .lb-row .rk{grid-area:rk;align-self:start;padding-top:2px}
+  .lb-row .co{grid-area:co}
+  .lb-row .vl{grid-area:vl}
+  .lb-row .tc{grid-area:tc}
+  .lb-row .c-tr,.lb-row .c-vd,.lb-row .c-ci{grid-area:meta}
+  .lb-row .meta{grid-area:meta;display:flex;flex-wrap:wrap;gap:4px 14px}
+  .lb-row .c-fu,.lb-row .c-tr,.lb-row .c-vd,.lb-row .c-ci,.lb-row .c-fd,.lb-row .caret{display:none}
+  .lb-detail{margin-left:0;padding:10px}
+  .dx-lead,.dx-cols,.dx-ev,.kpi2{grid-template-columns:minmax(0,1fr)}
+  .dx-side{border-left:0;padding-left:0}
+  .why{grid-template-columns:64px minmax(0,1fr) 34px}
+  .why .rs{grid-column:1 / -1;border-top:0!important;padding-top:0}
+  .search{width:100%}
+  .count{margin-left:0}
+}
+@media (min-width:861px){ .lb-row .meta{display:none} }
+@media (max-width:520px){ .findings,.glossary{grid-template-columns:minmax(0,1fr)} .hero{padding-block:28px 4px} }
+.board-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:700px){ .board-scroll svg{min-width:720px} .stats .stat:last-child{grid-column:1 / -1} }
+@media (prefers-reduced-motion:reduce){ *{transition:none!important;animation:none!important} html{scroll-behavior:auto} }
+html{scroll-behavior:smooth}
+</style>
+
+<header class="bar">
+  <div class="wrap">
+    <div class="mark">
+      <svg class="glyph" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5 18 6v8l-8 4.5L2 14V6z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M10 6.2 14.6 8.8v4.6L10 16l-4.6-2.6V8.8z" fill="currentColor" opacity=".85"/></svg>
+      <b>中国 NeoLab 榜单</b><span>v1 · 2026.12</span>
+    </div>
+    <nav class="nav" aria-label="章节">
+      <a href="#list">榜单</a><a href="#matrix">估值×技术</a><a href="#capital">资方结构</a><a href="#talent">人才谱系</a><a href="#tracks">赛道</a><a href="#ai4ai">AI4AI</a><a href="#method">标准与口径</a><a href="#watch">其他</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap hero">
+  <div class="eyebrow">China NeoLab Index · 信息截至 2026 年 12 月 2 日</div>
+  <h1>中国 NeoLab 榜单<em>v1</em></h1>
+  <p class="lede">收录 2025 年以来成立、由研究者主导、自训或改造模型、尚无规模收入的中国 AI 公司。</p>
+  <p class="lede">本榜单按照估值、技术水平、融资规模、成立时间四个维度进行排序。</p>
+  <p class="lede">每家公司标注赛道、总部城市、技术水平与 NeoLab 判定，并附估值 × 技术矩阵、资方专题、创始人人才谱系、赛道详解和 AI4AI 矩阵。</p>
+  <p class="whatis"><b>什么是 NeoLab？</b>由顶尖研究者创办、像实验室一样以研究为主的新公司。目标是做出长期的技术突破，而不是先做产品赚钱。海外的典型特点是融资多、估值高，但几乎没有收入；本榜的中国公司大多更早期，融资和估值差别很大。</p>
+  <div class="stats" id="stats"></div>
+  <figure class="board" aria-label="城市沙盘">
+    <div class="board-scroll"><svg class="sandbox" viewBox="0 0 1000 448" role="img" aria-label="城市沙盘：各城市 NeoLab 数量与估值"><g class="city"><polygon class="slab-side-l" points="28,282 183.9,372 183.9,381 28,291"/><polygon class="slab-side-r" points="277.4,318 183.9,372 183.9,381 277.4,327"/><polygon class="slab-top" points="121.5,228 277.4,318 183.9,372 28,282"/><line class="slab-grid" x1="152.7" y1="246" x2="59.2" y2="300"/><line class="slab-grid" x1="183.9" y1="264" x2="90.4" y2="318"/><line class="slab-grid" x1="215.1" y1="282" x2="121.5" y2="336"/><line class="slab-grid" x1="246.2" y1="300" x2="152.7" y2="354"/><line class="slab-grid" x1="90.4" y1="246" x2="246.2" y2="336"/><line class="slab-grid" x1="59.2" y1="264" x2="215.1" y2="354"/><g class="tower tk-data" data-id="unipat" tabindex="0" role="img" aria-label="UniPat AI，北京，估值约 28 亿"><polygon class="f-l" points="102.8,246 121.5,256.8 121.5,84.8 102.8,74.0"/><polygon class="f-r" points="121.5,256.8 140.2,246 140.2,74.0 121.5,84.8"/><polygon class="f-t" points="121.5,63.2 140.2,74.0 121.5,84.8 102.8,74.0"/></g><g class="tower tk-world" data-id="lanzhitan" tabindex="0" role="img" aria-label="彼方无隅，北京，估值2 亿"><polygon class="f-l" points="71.6,264 90.4,274.8 90.4,228.8 71.6,218"/><polygon class="f-r" points="90.4,274.8 109.1,264 109.1,218 90.4,228.8"/><polygon class="f-t" points="90.4,207.2 109.1,218 90.4,228.8 71.6,218"/></g><g class="tower tk-general" data-id="naive" tabindex="0" role="img" aria-label="Naive AI，北京，估值14.2 亿"><polygon class="f-l" points="134,264 152.7,274.8 152.7,152.3 134,141.5"/><polygon class="f-r" points="152.7,274.8 171.4,264 171.4,141.5 152.7,152.3"/><polygon class="f-t" points="152.7,130.7 171.4,141.5 152.7,152.3 134,141.5"/></g><g class="tower tk-embodied" data-id="deta" tabindex="0" role="img" aria-label="德塔智能，北京，估值≥1.5 亿（千里马）"><polygon class="f-l" points="40.5,282 59.2,292.8 59.2,253 40.5,242.2"/><polygon class="f-r" points="59.2,292.8 77.9,282 77.9,242.2 59.2,253"/><polygon class="f-t" points="59.2,231.4 77.9,242.2 59.2,253 40.5,242.2"/></g><g class="tower tk-embodied" data-id="pokebot" tabindex="0" role="img" aria-label="破壳机器人，北京，估值≥1.5 亿（千里马）"><polygon class="f-l" points="102.8,282 121.5,292.8 121.5,253 102.8,242.2"/><polygon class="f-r" points="121.5,292.8 140.2,282 140.2,242.2 121.5,253"/><polygon class="f-t" points="121.5,231.4 140.2,242.2 121.5,253 102.8,242.2"/></g><g class="tower tk-embodied" data-id="kunlunxing" tabindex="0" role="img" aria-label="昆仑行，北京，估值超 10 亿"><polygon class="f-l" points="165.2,282 183.9,292.8 183.9,190 165.2,179.2"/><polygon class="f-r" points="183.9,292.8 202.6,282 202.6,179.2 183.9,190"/><polygon class="f-t" points="183.9,168.4 202.6,179.2 183.9,190 165.2,179.2"/></g><g class="tower tower-ghost tk-general" data-id="apex" tabindex="0" role="img" aria-label="超衍智能，北京，估值未披露"><polygon class="f-l" points="71.6,300 90.4,310.8 90.4,303.8 71.6,293"/><polygon class="f-r" points="90.4,310.8 109.1,300 109.1,293 90.4,303.8"/><polygon class="f-t" points="90.4,282.2 109.1,293 90.4,303.8 71.6,293"/></g><g class="tower tk-embodied" data-id="zhengxing" tabindex="0" role="img" aria-label="正行创新，北京，估值≥1.5 亿（千里马）"><polygon class="f-l" points="134,300 152.7,310.8 152.7,271 134,260.2"/><polygon class="f-r" points="152.7,310.8 171.4,300 171.4,260.2 152.7,271"/><polygon class="f-t" points="152.7,249.4 171.4,260.2 152.7,271 134,260.2"/></g><g class="tower tk-world" data-id="physis" tabindex="0" role="img" aria-label="逆矩阵科技，北京，估值超 7.4 亿（超 50 亿元）"><polygon class="f-l" points="196.4,300 215.1,310.8 215.1,222.4 196.4,211.6"/><polygon class="f-r" points="215.1,310.8 233.8,300 233.8,211.6 215.1,222.4"/><polygon class="f-t" points="215.1,200.8 233.8,211.6 215.1,222.4 196.4,211.6"/></g><g class="tower tower-ghost tk-memory" data-id="norizon" tabindex="0" role="img" aria-label="无涯智远，北京，估值未披露"><polygon class="f-l" points="102.8,318 121.5,328.8 121.5,321.8 102.8,311"/><polygon class="f-r" points="121.5,328.8 140.2,318 140.2,311 121.5,321.8"/><polygon class="f-t" points="121.5,300.2 140.2,311 121.5,321.8 102.8,311"/></g><g class="tower tk-world" data-id="primalverse" tabindex="0" role="img" aria-label="元昊动力，北京，估值≥1.5 亿（千里马）"><polygon class="f-l" points="165.2,318 183.9,328.8 183.9,289 165.2,278.2"/><polygon class="f-r" points="183.9,328.8 202.6,318 202.6,278.2 183.9,289"/><polygon class="f-t" points="183.9,267.4 202.6,278.2 183.9,289 165.2,278.2"/></g><g class="tower tk-world" data-id="tensorworld" tabindex="0" role="img" aria-label="物原科技，北京，估值约 6 亿（约 40 亿元）"><polygon class="f-l" points="227.5,318 246.2,328.8 246.2,249.2 227.5,238.4"/><polygon class="f-r" points="246.2,328.8 264.9,318 264.9,238.4 246.2,249.2"/><polygon class="f-t" points="246.2,227.6 264.9,238.4 246.2,249.2 227.5,238.4"/></g><g class="tower tower-ghost tk-world" data-id="miji" tabindex="0" role="img" aria-label="幂级智能，北京，估值未披露"><polygon class="f-l" points="134,336 152.7,346.8 152.7,339.8 134,329"/><polygon class="f-r" points="152.7,346.8 171.4,336 171.4,329 152.7,339.8"/><polygon class="f-t" points="152.7,318.2 171.4,329 152.7,339.8 134,329"/></g><g class="tower tk-embodied" data-id="liqing" tabindex="0" role="img" aria-label="厘清智能，北京，估值≥1.5 亿（千里马）"><polygon class="f-l" points="196.4,336 215.1,346.8 215.1,307 196.4,296.2"/><polygon class="f-r" points="215.1,346.8 233.8,336 233.8,296.2 215.1,307"/><polygon class="f-t" points="215.1,285.4 233.8,296.2 215.1,307 196.4,296.2"/></g><g class="tower tower-ghost tk-world" data-id="qingxi" tabindex="0" role="img" aria-label="清析智研，北京，估值未披露"><polygon class="f-l" points="165.2,354 183.9,364.8 183.9,357.8 165.2,347"/><polygon class="f-r" points="183.9,364.8 202.6,354 202.6,347 183.9,357.8"/><polygon class="f-t" points="183.9,336.2 202.6,347 183.9,357.8 165.2,347"/></g><g class="tower tower-ghost tk-embodied" data-id="liberai" tabindex="0" role="img" aria-label="LiberAI，北京，估值未披露"><polygon class="f-l" points="196.4,372 215.1,382.8 215.1,375.8 196.4,365"/><polygon class="f-r" points="215.1,382.8 233.8,372 233.8,365 215.1,375.8"/><polygon class="f-t" points="215.1,354.2 233.8,365 215.1,375.8 196.4,365"/></g><text class="city-name" x="152.7" y="411" text-anchor="middle">北京</text><text class="city-sub" x="152.7" y="428" text-anchor="middle">16 家 · 估值合计 ≥75.1 亿美元</text></g><g class="city"><polygon class="slab-side-l" points="323.4,300 448.1,372 448.1,381 323.4,309"/><polygon class="slab-side-r" points="510.5,336 448.1,372 448.1,381 510.5,345"/><polygon class="slab-top" points="385.8,264 510.5,336 448.1,372 323.4,300"/><line class="slab-grid" x1="416.9" y1="282" x2="354.6" y2="318"/><line class="slab-grid" x1="448.1" y1="300" x2="385.8" y2="336"/><line class="slab-grid" x1="479.3" y1="318" x2="416.9" y2="354"/><line class="slab-grid" x1="354.6" y1="282" x2="479.3" y2="354"/><g class="tower tk-general" data-id="pragmatik" tabindex="0" role="img" aria-label="语用科技，上海，估值50 亿"><polygon class="f-l" points="367.1,282 385.8,292.8 385.8,63 367.1,52.2"/><polygon class="f-r" points="385.8,292.8 404.5,282 404.5,52.2 385.8,63"/><polygon class="f-t" points="385.8,41.4 404.5,52.2 385.8,63 367.1,52.2"/></g><g class="tower tower-ghost tk-general" data-id="hypervolve" tabindex="0" role="img" aria-label="超进化智能，上海，估值未披露"><polygon class="f-l" points="335.9,300 354.6,310.8 354.6,303.8 335.9,293"/><polygon class="f-r" points="354.6,310.8 373.3,300 373.3,293 354.6,303.8"/><polygon class="f-t" points="354.6,282.2 373.3,293 354.6,303.8 335.9,293"/></g><g class="tower tk-general" data-id="tokenrhythm" tabindex="0" role="img" aria-label="基元律动，上海，估值1 亿"><polygon class="f-l" points="398.2,300 416.9,310.8 416.9,278.3 398.2,267.5"/><polygon class="f-r" points="416.9,310.8 435.6,300 435.6,267.5 416.9,278.3"/><polygon class="f-t" points="416.9,256.7 435.6,267.5 416.9,278.3 398.2,267.5"/></g><g class="tower tower-ghost tk-world" data-id="aether" tabindex="0" role="img" aria-label="原识之智，上海，估值未披露"><polygon class="f-l" points="367.1,318 385.8,328.8 385.8,321.8 367.1,311"/><polygon class="f-r" points="385.8,328.8 404.5,318 404.5,311 385.8,321.8"/><polygon class="f-t" points="385.8,300.2 404.5,311 385.8,321.8 367.1,311"/></g><g class="tower tower-ghost tk-rsi" data-id="analemma" tabindex="0" role="img" aria-label="日行迹，上海，估值未披露"><polygon class="f-l" points="429.4,318 448.1,328.8 448.1,321.8 429.4,311"/><polygon class="f-r" points="448.1,328.8 466.8,318 466.8,311 448.1,321.8"/><polygon class="f-t" points="448.1,300.2 466.8,311 448.1,321.8 429.4,311"/></g><g class="tower tower-ghost tk-memory" data-id="evermind" tabindex="0" role="img" aria-label="EverMind，上海，估值未披露"><polygon class="f-l" points="398.2,336 416.9,346.8 416.9,339.8 398.2,329"/><polygon class="f-r" points="416.9,346.8 435.6,336 435.6,329 416.9,339.8"/><polygon class="f-t" points="416.9,318.2 435.6,329 416.9,339.8 398.2,329"/></g><g class="tower tower-ghost tk-rsi" data-id="metacircle" tabindex="0" role="img" aria-label="元环智能，上海，估值未披露"><polygon class="f-l" points="460.6,336 479.3,346.8 479.3,339.8 460.6,329"/><polygon class="f-r" points="479.3,346.8 498,336 498,329 479.3,339.8"/><polygon class="f-t" points="479.3,318.2 498,329 479.3,339.8 460.6,329"/></g><text class="city-name" x="417" y="411" text-anchor="middle">上海</text><text class="city-sub" x="417" y="428" text-anchor="middle">7 家 · 估值合计 51 亿美元</text></g><g class="city"><polygon class="slab-side-l" points="556.5,336 618.8,372 618.8,381 556.5,345"/><polygon class="slab-side-r" points="650,354 618.8,372 618.8,381 650,363"/><polygon class="slab-top" points="587.6,318 650,354 618.8,372 556.5,336"/><line class="slab-grid" x1="618.8" y1="336" x2="587.6" y2="354"/><g class="tower tk-embodied" data-id="winverse" tabindex="0" role="img" aria-label="Winverse AI，杭州，估值约 4 亿"><polygon class="f-l" points="568.9,336 587.6,346.8 587.6,281.8 568.9,271"/><polygon class="f-r" points="587.6,346.8 606.3,336 606.3,271 587.6,281.8"/><polygon class="f-t" points="587.6,260.2 606.3,271 587.6,281.8 568.9,271"/></g><g class="tower tower-ghost tk-embodied" data-id="kunteng" tabindex="0" role="img" aria-label="昆腾动力，杭州，估值未披露"><polygon class="f-l" points="600.1,354 618.8,364.8 618.8,357.8 600.1,347"/><polygon class="f-r" points="618.8,364.8 637.5,354 637.5,347 618.8,357.8"/><polygon class="f-t" points="618.8,336.2 637.5,347 618.8,357.8 600.1,347"/></g><text class="city-name" x="603.3" y="411" text-anchor="middle">杭州</text><text class="city-sub" x="603.3" y="428" text-anchor="middle">2 家 · 估值合计 4 亿美元</text></g><g class="city"><polygon class="slab-side-l" points="696,354 727.2,372 727.2,381 696,363"/><polygon class="slab-side-r" points="758.3,354 727.2,372 727.2,381 758.3,363"/><polygon class="slab-top" points="727.2,336 758.3,354 727.2,372 696,354"/><g class="tower tower-ghost tk-data" data-id="evolvent" tabindex="0" role="img" aria-label="Evolvent AI，香港，估值未披露"><polygon class="f-l" points="708.5,354 727.2,364.8 727.2,357.8 708.5,347"/><polygon class="f-r" points="727.2,364.8 745.9,354 745.9,347 727.2,357.8"/><polygon class="f-t" points="727.2,336.2 745.9,347 727.2,357.8 708.5,347"/></g><text class="city-name" x="727.2" y="411" text-anchor="middle">香港</text><text class="city-sub" x="727.2" y="428" text-anchor="middle">1 家</text></g><g class="tw-label" data-id="pragmatik"><text x="375.8" y="40.2"><tspan class="tw-name">语用科技</tspan><tspan class="tw-val" dx="5">50 亿</tspan></text></g><g class="tw-label" data-id="unipat"><text x="111.5" y="71.5"><tspan class="tw-name">UniPat AI</tspan><tspan class="tw-val" dx="5">25 亿</tspan></text></g><g class="tw-label" data-id="naive"><text x="142.7" y="129.5"><tspan class="tw-name">Naive AI</tspan><tspan class="tw-val" dx="5">14.2 亿</tspan></text></g><g class="tw-label" data-id="kunlunxing"><text x="173.9" y="167.2"><tspan class="tw-name">昆仑行</tspan><tspan class="tw-val" dx="5">10 亿</tspan></text></g><g class="tw-label" data-id="physis"><text x="205.1" y="199.6"><tspan class="tw-name">逆矩阵科技</tspan><tspan class="tw-val" dx="5">7.4 亿</tspan></text></g><g class="tw-label" data-id="tensorworld"><text x="236.2" y="226.4"><tspan class="tw-name">物原科技</tspan><tspan class="tw-val" dx="5">6 亿</tspan></text></g><g class="tw-label" data-id="winverse"><text x="577.6" y="259"><tspan class="tw-name">Winverse AI</tspan><tspan class="tw-val" dx="5">4 亿</tspan></text></g></svg></div>
+    <figcaption class="board-cap">
+      <p>一座楼就是一家公司：楼越高估值越高（按估值的平方根算），颜色代表赛道，虚线空心楼是估值还没公开的。鼠标放上去看详情，点一下跳到榜单。</p>
+      <div class="legend" id="legend-sandbox"></div>
+    </figcaption>
+  </figure>
+  <div class="findings" id="findings"></div>
+</div>
+
+<section id="list" class="wrap">
+  <div class="sec-head">
+    <div><div class="no">01 · 主表</div><h2>中国 NeoLab 榜单</h2></div>
+    <p>估值统一为美元投后口径，多数来自媒体援引知情人。<br>“千里马”是 IT 桔子对估值 10 亿元以上公司的标记，记为不低于 1.5 亿美元。估值未披露的公司排在后面，按已披露融资额排序。</p>
+  </div>
+  <div class="controls" role="group" aria-label="筛选与排序">
+   <div class="ctl-line">
+    <span class="ctl-label">排序</span>
+    <div class="seg" id="sort">
+      <button type="button" data-k="val" aria-pressed="true">估值</button>
+      <button type="button" data-k="tech" aria-pressed="false">技术水平</button>
+      <button type="button" data-k="fund" aria-pressed="false">融资规模</button>
+      <button type="button" data-k="date" aria-pressed="false">成立时间</button>
+    </div>
+    <input id="q" class="search" type="search" placeholder="搜索公司、创始人、资方" aria-label="搜索公司、创始人、资方">
+    <label class="ctl-label" for="f-city">城市</label>
+    <select id="f-city" class="sel"><option value="">全部</option></select>
+    <span class="count" id="count"></span>
+   </div>
+   <div class="ctl-line">
+    <span class="ctl-label">赛道</span><div class="chips" id="f-track"></div>
+    </div>
+  <div class="ctl-line">
+    <span class="ctl-label">NeoLab 判定</span><div class="chips" id="f-verdict"></div>
+   </div>
+  </div>
+  <div class="lb">
+    <div class="lb-head" aria-hidden="true">
+      <span class="rk" id="rk-head">#</span><span>公司</span><span>估值（美元）</span><span class="c-fu">融资（美元）</span><span>赛道</span><span>NeoLab 判定</span><span>城市</span><span class="c-fd">成立时间</span><span title="团队 / 公开产出 / 路线，折算百分制">技术水平 · 证据等级</span><span></span>
+    </div>
+    <div id="rows"></div>
+  </div>
+  <p class="note">技术水平按团队（满分 25）、公开产出（35）、路线（25）三项相加、折算成百分制，三根小柱依次对应这三项；字母是证据等级：A 公司名义开放权重，B 公司名义论文、代码或基准，C 发布会、演示或自报结果，D 暂无公司名义产出。</p>
+</section>
+
+<section id="matrix" class="wrap">
+  <div class="sec-head">
+    <div><div class="no">02 · 估值 × 技术</div><h2>估值与技术水平</h2></div>
+    <p>越往右技术水平越高，越往上估值越高。<br>右上角（浅色底）是两项都领先的公司；左上角估值高、技术一般；右下角技术强、估值还没跟上。<br>最底下一排是还没公开估值的公司。</p>
+  </div>
+  <div class="panel">
+    <div class="legend" id="legend-scatter" style="margin-bottom:8px"></div>
+    <div class="chart-scroll"><svg class="scatter" viewBox="0 0 960 574" role="img" aria-label="估值与技术水平散点图"><rect class="quad-hi" x="504" y="34" width="428" height="212"/><line class="grid" x1="137.1" y1="34" x2="137.1" y2="516"/><text class="tick" x="137.1" y="536" text-anchor="middle">30</text><line class="grid" x1="259.4" y1="34" x2="259.4" y2="516"/><text class="tick" x="259.4" y="536" text-anchor="middle">40</text><line class="grid" x1="381.7" y1="34" x2="381.7" y2="516"/><text class="tick" x="381.7" y="536" text-anchor="middle">50</text><line class="grid" x1="504" y1="34" x2="504" y2="516"/><text class="tick" x="504" y="536" text-anchor="middle">60</text><line class="grid" x1="626.3" y1="34" x2="626.3" y2="516"/><text class="tick" x="626.3" y="536" text-anchor="middle">70</text><line class="grid" x1="748.6" y1="34" x2="748.6" y2="516"/><text class="tick" x="748.6" y="536" text-anchor="middle">80</text><line class="grid" x1="870.9" y1="34" x2="870.9" y2="516"/><text class="tick" x="870.9" y="536" text-anchor="middle">90</text><line class="grid" x1="76" y1="375.3" x2="932" y2="375.3"/><text class="tick" x="66" y="379.3" text-anchor="end">1 亿</text><line class="grid" x1="76" y1="319.7" x2="932" y2="319.7"/><text class="tick" x="66" y="323.7" text-anchor="end">2 亿</text><line class="grid" x1="76" y1="246" x2="932" y2="246"/><text class="tick" x="66" y="250" text-anchor="end">5 亿</text><line class="grid" x1="76" y1="190.3" x2="932" y2="190.3"/><text class="tick" x="66" y="194.3" text-anchor="end">10 亿</text><line class="grid" x1="76" y1="134.7" x2="932" y2="134.7"/><text class="tick" x="66" y="138.7" text-anchor="end">20 亿</text><line class="grid" x1="76" y1="61" x2="932" y2="61"/><text class="tick" x="66" y="65" text-anchor="end">50 亿</text><rect class="strip" x="76" y="428" width="856" height="102" rx="6"/><text class="tick" x="66" y="484" text-anchor="end">未披露</text><text class="axis-t" x="932" y="556" text-anchor="end">技术水平（满分 100）→</text><text class="axis-t" x="8" y="18">估值（美元，对数）↑</text><line class="quad" x1="504" y1="34" x2="504" y2="522"/><line class="quad" x1="76" y1="246" x2="932" y2="246"/><text class="quad-t" x="88" y="52" text-anchor="start">估值高 · 技术水平低</text><text class="quad-s" x="88" y="67" text-anchor="start">市场先押注创始人</text><text class="quad-t hi" x="920" y="52" text-anchor="end">估值高 · 技术水平高</text><text class="quad-s" x="920" y="67" text-anchor="end">两项都领先</text><text class="quad-t" x="920" y="416" text-anchor="end">技术水平高 · 估值低</text><text class="quad-s" x="920" y="431" text-anchor="end">技术跑在估值前面</text><text class="quad-t" x="88" y="416" text-anchor="start">估值低 · 技术水平低</text><text class="quad-s" x="88" y="431" text-anchor="start">还在早期</text><circle class="pt tk-world pt-ghost" cx="149.4" cy="448" r="7" data-id="qingxi" tabindex="0"><title>清析智研</title></circle><circle class="pt tk-embodied pt-ghost" cx="161.6" cy="480" r="7" data-id="kunteng" tabindex="0"><title>昆腾动力</title></circle><circle class="pt tk-world pt-ghost" cx="283.9" cy="464" r="7" data-id="miji" tabindex="0"><title>幂级智能</title></circle><circle class="pt tk-memory pt-ghost" cx="406.2" cy="448" r="7" data-id="norizon" tabindex="0"><title>无涯智远</title></circle><circle class="pt tk-data pt-ghost" cx="406.2" cy="480" r="7" data-id="evolvent" tabindex="0"><title>Evolvent AI</title></circle><circle class="pt tk-general pt-ghost" cx="430.6" cy="464" r="7" data-id="hypervolve" tabindex="0"><title>超进化智能</title></circle><circle class="pt tk-embodied pt-ghost" cx="430.6" cy="448" r="7" data-id="liberai" tabindex="0"><title>LiberAI</title></circle><circle class="pt tk-memory pt-ghost" cx="528.5" cy="448" r="7" data-id="evermind" tabindex="0"><title>EverMind</title></circle><circle class="pt tk-world pt-ghost" cx="552.9" cy="480" r="7" data-id="aether" tabindex="0"><title>原识之智</title></circle><circle class="pt tk-rsi pt-ghost" cx="565.1" cy="464" r="7" data-id="metacircle" tabindex="0"><title>元环智能</title></circle><circle class="pt tk-general pt-ghost" cx="687.4" cy="448" r="7" data-id="apex" tabindex="0"><title>超衍智能</title></circle><circle class="pt tk-rsi pt-ghost" cx="748.6" cy="480" r="7" data-id="analemma" tabindex="0"><title>日行迹</title></circle><circle class="pt-halo" cx="393.9" cy="61" r="13"/><circle class="pt tk-general pt-hi" cx="393.9" cy="61" r="8.5" data-id="pragmatik" tabindex="0"><title>语用科技</title></circle><circle class="pt-halo" cx="369.5" cy="116.7" r="13"/><circle class="pt tk-data pt-hi" cx="369.5" cy="107.6" r="8.5" data-id="unipat" tabindex="0"><title>UniPat AI</title></circle><circle class="pt-halo" cx="846.4" cy="162.2" r="13"/><circle class="pt tk-general pt-hi" cx="846.4" cy="162.2" r="8.5" data-id="naive" tabindex="0"><title>Naive AI</title></circle><line class="floor-tick tk-embodied" x1="308.3" y1="182.3" x2="308.3" y2="170.3"/><path class="floor-head tk-embodied" d="M304.3,174.3 L308.3,168.3 L312.3,174.3"/><circle class="pt tk-embodied" cx="308.3" cy="190.3" r="7" data-id="kunlunxing" tabindex="0"><title>昆仑行</title></circle><line class="floor-tick tk-world" x1="528.5" y1="206.5" x2="528.5" y2="194.5"/><path class="floor-head tk-world" d="M524.5,198.5 L528.5,192.5 L532.5,198.5"/><circle class="pt-halo" cx="528.5" cy="214.5" r="13"/><circle class="pt tk-world pt-hi" cx="528.5" cy="214.5" r="8.5" data-id="physis" tabindex="0"><title>逆矩阵科技</title></circle><circle class="pt-halo" cx="442.9" cy="231.4" r="13"/><circle class="pt tk-world pt-hi" cx="442.9" cy="231.4" r="8.5" data-id="tensorworld" tabindex="0"><title>物原科技</title></circle><circle class="pt tk-embodied" cx="308.3" cy="264" r="7" data-id="winverse" tabindex="0"><title>Winverse AI</title></circle><circle class="pt tk-world" cx="357.3" cy="319.7" r="7" data-id="lanzhitan" tabindex="0"><title>彼方无隅</title></circle><line class="floor-tick tk-embodied" x1="430.6" y1="334.8" x2="430.6" y2="322.8"/><path class="floor-head tk-embodied" d="M426.6,326.8 L430.6,320.8 L434.6,326.8"/><circle class="pt tk-embodied" cx="430.6" cy="342.8" r="7" data-id="pokebot" tabindex="0"><title>破壳机器人</title></circle><line class="floor-tick tk-embodied" x1="357.3" y1="334.8" x2="357.3" y2="322.8"/><path class="floor-head tk-embodied" d="M353.3,326.8 L357.3,320.8 L361.3,326.8"/><circle class="pt tk-embodied" cx="357.3" cy="342.8" r="7" data-id="zhengxing" tabindex="0"><title>正行创新</title></circle><line class="floor-tick tk-world" x1="368.3" y1="334.8" x2="368.3" y2="322.8"/><path class="floor-head tk-world" d="M364.3,326.8 L368.3,320.8 L372.3,326.8"/><circle class="pt tk-world" cx="368.3" cy="342.8" r="7" data-id="primalverse" tabindex="0"><title>元昊动力</title></circle><line class="floor-tick tk-embodied" x1="259.4" y1="334.8" x2="259.4" y2="322.8"/><path class="floor-head tk-embodied" d="M255.4,326.8 L259.4,320.8 L263.4,326.8"/><circle class="pt tk-embodied" cx="259.4" cy="342.8" r="7" data-id="liqing" tabindex="0"><title>厘清智能</title></circle><line class="floor-tick tk-embodied" x1="198.3" y1="334.8" x2="198.3" y2="322.8"/><path class="floor-head tk-embodied" d="M194.3,326.8 L198.3,320.8 L202.3,326.8"/><circle class="pt tk-embodied" cx="198.3" cy="342.8" r="7" data-id="deta" tabindex="0"><title>德塔智能</title></circle><circle class="pt tk-general" cx="577.4" cy="375.3" r="7" data-id="tokenrhythm" tabindex="0"><title>基元律动</title></circle><text class="pt-label hi" x="404.9" y="65" text-anchor="start" data-id="pragmatik">语用科技<tspan class="pt-badge"> · 估值第一</tspan></text><text class="pt-label hi" x="380.5" y="120.7" text-anchor="start" data-id="unipat">UniPat AI</text><text class="pt-label hi" x="835.4" y="166.2" text-anchor="end" data-id="naive">Naive AI<tspan class="pt-badge"> · 技术第一</tspan></text><text class="pt-label hi" x="539.5" y="218.5" text-anchor="start" data-id="physis">逆矩阵科技</text><text class="pt-label hi" x="453.9" y="235.4" text-anchor="start" data-id="tensorworld">物原科技</text><text class="pt-label" x="319.3" y="194.3" text-anchor="start" data-id="kunlunxing">昆仑行</text><text class="pt-label" x="319.3" y="268" text-anchor="start" data-id="winverse">Winverse AI</text><text class="pt-label" x="368.3" y="323.7" text-anchor="start" data-id="lanzhitan">彼方无隅</text><text class="pt-label" x="441.6" y="346.8" text-anchor="start" data-id="pokebot">破壳机器人</text><text class="pt-label" x="346.3" y="346.8" text-anchor="end" data-id="zhengxing">正行创新</text><text class="pt-label" x="368.3" y="363.8" text-anchor="middle" data-id="primalverse">元昊动力</text><text class="pt-label" x="259.4" y="330.8" text-anchor="middle" data-id="liqing">厘清智能</text><text class="pt-label" x="187.3" y="346.8" text-anchor="end" data-id="deta">德塔智能</text><text class="pt-label" x="588.4" y="379.3" text-anchor="start" data-id="tokenrhythm">基元律动</text><text class="pt-label" x="759.6" y="484" text-anchor="start" data-id="analemma">日行迹</text><text class="pt-label" x="698.4" y="452" text-anchor="start" data-id="apex">超衍智能</text><text class="pt-label" x="576.1" y="468" text-anchor="start" data-id="metacircle">元环智能</text><text class="pt-label" x="563.9" y="484" text-anchor="start" data-id="aether">原识之智</text><text class="pt-label" x="539.5" y="452" text-anchor="start" data-id="evermind">EverMind</text><text class="pt-label" x="441.6" y="468" text-anchor="start" data-id="hypervolve">超进化智能</text><text class="pt-label" x="417.2" y="452" text-anchor="start" data-id="norizon">无涯智远</text><text class="pt-label" x="417.2" y="484" text-anchor="start" data-id="evolvent">Evolvent AI</text><text class="pt-label" x="294.9" y="468" text-anchor="start" data-id="miji">幂级智能</text><text class="pt-label" x="172.6" y="484" text-anchor="start" data-id="kunteng">昆腾动力</text><text class="pt-label" x="160.4" y="452" text-anchor="start" data-id="qingxi">清析智研</text></svg></div>
+  </div>
+</section>
+
+<section id="capital" class="wrap">
+  <div class="sec-head">
+    <div><div class="no">03 · 资方结构</div><h2>谁在押注中国 NeoLab</h2></div>
+    <p id="cap-intro"></p>
+  </div>
+  <nav class="cp-nav" aria-label="资方专题目录">
+    <a href="#cp-llm"><b>1</b>大模型的金主还投了谁</a>
+    <a href="#cp-vc"><b>2</b>五大 VC 都投了谁</a>
+    <a href="#cp-trk"><b>3</b>每条赛道是谁在投</a>
+  </nav>
+  <div class="legend cp-legend" id="legend-cap"></div>
+
+  <div class="cp-topic" id="cp-llm">
+    <div class="cp-h"><div><div class="k">专题 1 · 跟着大模型的钱走</div><h3>投 Kimi、DeepSeek、智谱、MiniMax、阶跃的资方，还投了哪些 NeoLab？</h3></div><p id="cp-llm-take"></p></div>
+    <div class="panel sk-panel">
+      <p class="sk-how">每条线代表一笔投资，粗细不代表金额。左半边线的颜色是资方类型，右半边是 NeoLab 的赛道。资方名字旁的数字是它投了几家 NeoLab。</p>
+      <div class="chart-scroll" id="sk-llm"></div>
+    </div>
+    <p class="note" id="cp-llm-note"></p>
+  </div>
+
+  <div class="cp-topic" id="cp-vc">
+    <div class="cp-h"><div><div class="k">专题 2 · 头部 VC</div><h3>中国五大 VC，都投了哪些 NeoLab？</h3></div><p id="cp-vc-take"></p></div>
+    <div class="panel sk-panel">
+      <p class="sk-how">每条线代表一笔投资，粗细不代表金额。线的颜色是被投公司的赛道，灰线连到大模型公司，作对照。右边节点越高，说明被越多家同时投了。</p>
+      <div class="chart-scroll" id="sk-vc"></div>
+    </div>
+    <p class="note" id="cp-vc-note"></p>
+  </div>
+
+  <div class="cp-topic" id="cp-trk">
+    <div class="cp-h"><div><div class="k">专题 3 · 赛道</div><h3>每条赛道，都是谁在投</h3></div><p id="cp-trk-take"></p></div>
+    <div class="sk-acc-bar"><span>点开一条赛道，看它的资方桑基图</span><button type="button" id="sk-all" aria-expanded="false">全部展开</button></div>
+    <div class="sk-acc" id="sk-trk"></div>
+  </div>
+</section>
+
+<section id="talent" class="wrap">
+  <div class="sec-head">
+    <div><div class="no">04 · 人才谱系</div><h2>创始人从哪里来</h2></div>
+    <p>清华出身最多，阿里系（千问、通义、阿里云与菜鸟）是最大的大厂来源。</p>
+  </div>
+  <div class="panel"><div class="chart-scroll"><svg class="sankey " viewBox="0 0 1180 760" role="img" aria-label="人才谱系：创始人出身机构"><g class="links"><path class="lk lt-0" d="M131,61.36470588235294C252.85,61.36470588235294,252.85,31.3202614379085,374.7,31.3202614379085" style="stroke-width:15.5px" data-s="T:大厂与产业" data-t="S:阿里千问"><title>大厂与产业 → 阿里千问</title></path><path class="lk lt-0" d="M131,76.89411764705882C252.85,76.89411764705882,252.85,58.40522875816994,374.7,58.40522875816994" style="stroke-width:15.5px" data-s="T:大厂与产业" data-t="S:阿里通义"><title>大厂与产业 → 阿里通义</title></path><path class="lk lt-0" d="M131,100.18823529411765C252.85,100.18823529411765,252.85,93.25490196078432,374.7,93.25490196078432" style="stroke-width:31.1px" data-s="T:大厂与产业" data-t="S:阿里云 / 菜鸟"><title>大厂与产业 → 阿里云 / 菜鸟</title></path><path class="lk lt-0" d="M131,123.48235294117647C252.85,123.48235294117647,252.85,128.1045751633987,374.7,128.1045751633987" style="stroke-width:15.5px" data-s="T:大厂与产业" data-t="S:腾讯混元"><title>大厂与产业 → 腾讯混元</title></path><path class="lk lt-0" d="M131,139.01176470588234C252.85,139.01176470588234,252.85,155.18954248366012,374.7,155.18954248366012" style="stroke-width:15.5px" data-s="T:大厂与产业" data-t="S:华为诺亚"><title>大厂与产业 → 华为诺亚</title></path><path class="lk lt-0" d="M131,154.54117647058823C252.85,154.54117647058823,252.85,182.27450980392157,374.7,182.27450980392157" style="stroke-width:15.5px" data-s="T:大厂与产业" data-t="S:字节"><title>大厂与产业 → 字节</title></path><path class="lk lt-0" d="M131,177.83529411764707C252.85,177.83529411764707,252.85,217.12418300653596,374.7,217.12418300653596" style="stroke-width:31.1px" data-s="T:大厂与产业" data-t="S:微软亚研"><title>大厂与产业 → 微软亚研</title></path><path class="lk lt-0" d="M131,201.12941176470588C252.85,201.12941176470588,252.85,251.9738562091503,374.7,251.9738562091503" style="stroke-width:15.5px" data-s="T:大厂与产业" data-t="S:理想汽车"><title>大厂与产业 → 理想汽车</title></path><path class="lk lt-0" d="M131,216.65882352941176C252.85,216.65882352941176,252.85,279.05882352941177,374.7,279.05882352941177" style="stroke-width:15.5px" data-s="T:大厂与产业" data-t="S:盛大"><title>大厂与产业 → 盛大</title></path><path class="lk lt-1" d="M131,281.55294117647054C252.85,281.55294117647054,252.85,313.90849673202615,374.7,313.90849673202615" style="stroke-width:31.1px" data-s="T:研究院所" data-t="S:商汤 / 上海 AI Lab"><title>研究院所 → 商汤 / 上海 AI Lab</title></path><path class="lk lt-1" d="M131,304.8470588235294C252.85,304.8470588235294,252.85,348.75816993464053,374.7,348.75816993464053" style="stroke-width:15.5px" data-s="T:研究院所" data-t="S:智源研究院"><title>研究院所 → 智源研究院</title></path><path class="lk lt-2" d="M131,431.8588235294118C252.85,431.8588235294118,252.85,445.72549019607845,374.7,445.72549019607845" style="stroke-width:155.3px" data-s="T:高校" data-t="S:清华"><title>高校 → 清华</title></path><path class="lk lt-2" d="M131,532.8C252.85,532.8,252.85,558.2222222222222,374.7,558.2222222222222" style="stroke-width:46.6px" data-s="T:高校" data-t="S:北大"><title>高校 → 北大</title></path><path class="lk lt-2" d="M131,563.8588235294118C252.85,563.8588235294118,252.85,600.8366013071895,374.7,600.8366013071895" style="stroke-width:15.5px" data-s="T:高校" data-t="S:复旦 / 上海创智"><title>高校 → 复旦 / 上海创智</title></path><path class="lk lt-2" d="M131,579.3882352941176C252.85,579.3882352941176,252.85,627.921568627451,374.7,627.921568627451" style="stroke-width:15.5px" data-s="T:高校" data-t="S:港大 / NUS"><title>高校 → 港大 / NUS</title></path><path class="lk lt-3" d="M131,652.0470588235294C252.85,652.0470588235294,252.85,670.5359477124183,374.7,670.5359477124183" style="stroke-width:46.6px" data-s="T:海外机构" data-t="S:海外实验室"><title>海外机构 → 海外实验室</title></path><path class="lk lt-3" d="M131,690.8705882352941C252.85,690.8705882352941,252.85,720.9150326797386,374.7,720.9150326797386" style="stroke-width:31.1px" data-s="T:海外机构" data-t="S:海外高校"><title>海外机构 → 海外高校</title></path><path class="lk ll-general" d="M385.7,31.3202614379085C677.35,31.3202614379085,677.35,27.76470588235296,969,27.76470588235296" style="stroke-width:15.5px" data-s="S:阿里千问" data-t="C:pragmatik"><title>阿里千问 → 语用科技</title></path><path class="lk ll-data" d="M385.7,58.40522875816994C677.35,58.40522875816994,677.35,51.29411764705886,969,51.29411764705886" style="stroke-width:15.5px" data-s="S:阿里通义" data-t="C:unipat"><title>阿里通义 → UniPat AI</title></path><path class="lk ll-embodied" d="M385.7,85.49019607843138C677.35,85.49019607843138,677.35,74.82352941176477,969,74.82352941176477" style="stroke-width:15.5px" data-s="S:阿里云 / 菜鸟" data-t="C:kunlunxing"><title>阿里云 / 菜鸟 → 昆仑行</title></path><path class="lk ll-embodied" d="M385.7,101.01960784313727C677.35,101.01960784313727,677.35,113.88235294117655,969,113.88235294117655" style="stroke-width:15.5px" data-s="S:阿里云 / 菜鸟" data-t="C:kunteng"><title>阿里云 / 菜鸟 → 昆腾动力</title></path><path class="lk ll-embodied" d="M385.7,128.1045751633987C677.35,128.1045751633987,677.35,137.41176470588243,969,137.41176470588243" style="stroke-width:15.5px" data-s="S:腾讯混元" data-t="C:winverse"><title>腾讯混元 → Winverse AI</title></path><path class="lk ll-general" d="M385.7,155.18954248366012C677.35,155.18954248366012,677.35,176.47058823529423,969,176.47058823529423" style="stroke-width:15.5px" data-s="S:华为诺亚" data-t="C:tokenrhythm"><title>华为诺亚 → 基元律动</title></path><path class="lk ll-world" d="M385.7,182.27450980392157C677.35,182.27450980392157,677.35,200.0000000000001,969,200.0000000000001" style="stroke-width:15.5px" data-s="S:字节" data-t="C:lanzhitan"><title>字节 → 彼方无隅</title></path><path class="lk ll-embodied" d="M385.7,209.359477124183C677.35,209.359477124183,677.35,152.94117647058832,969,152.94117647058832" style="stroke-width:15.5px" data-s="S:微软亚研" data-t="C:winverse"><title>微软亚研 → Winverse AI</title></path><path class="lk ll-general" d="M385.7,224.88888888888889C677.35,224.88888888888889,677.35,239.0588235294119,969,239.0588235294119" style="stroke-width:15.5px" data-s="S:微软亚研" data-t="C:naive"><title>微软亚研 → Naive AI</title></path><path class="lk ll-embodied" d="M385.7,251.9738562091503C677.35,251.9738562091503,677.35,90.35294117647065,969,90.35294117647065" style="stroke-width:15.5px" data-s="S:理想汽车" data-t="C:kunlunxing"><title>理想汽车 → 昆仑行</title></path><path class="lk ll-memory" d="M385.7,279.05882352941177C677.35,279.05882352941177,677.35,293.64705882352956,969,293.64705882352956" style="stroke-width:15.5px" data-s="S:盛大" data-t="C:evermind"><title>盛大 → EverMind</title></path><path class="lk ll-general" d="M385.7,306.1437908496732C677.35,306.1437908496732,677.35,254.5882352941178,969,254.5882352941178" style="stroke-width:15.5px" data-s="S:商汤 / 上海 AI Lab" data-t="C:naive"><title>商汤 / 上海 AI Lab → Naive AI</title></path><path class="lk ll-general" d="M385.7,321.6732026143791C677.35,321.6732026143791,677.35,317.1764705882354,969,317.1764705882354" style="stroke-width:15.5px" data-s="S:商汤 / 上海 AI Lab" data-t="C:hypervolve"><title>商汤 / 上海 AI Lab → 超进化智能</title></path><path class="lk ll-world" d="M385.7,348.75816993464053C677.35,348.75816993464053,677.35,340.7058823529413,969,340.7058823529413" style="stroke-width:15.5px" data-s="S:智源研究院" data-t="C:physis"><title>智源研究院 → 逆矩阵科技</title></path><path class="lk ll-general" d="M385.7,375.843137254902C677.35,375.843137254902,677.35,270.11764705882365,969,270.11764705882365" style="stroke-width:15.5px" data-s="S:清华" data-t="C:naive"><title>清华 → Naive AI</title></path><path class="lk ll-world" d="M385.7,391.37254901960785C677.35,391.37254901960785,677.35,379.7647058823531,969,379.7647058823531" style="stroke-width:15.5px" data-s="S:清华" data-t="C:tensorworld"><title>清华 → 物原科技</title></path><path class="lk ll-embodied" d="M385.7,406.9019607843137C677.35,406.9019607843137,677.35,403.29411764705895,969,403.29411764705895" style="stroke-width:15.5px" data-s="S:清华" data-t="C:pokebot"><title>清华 → 破壳机器人</title></path><path class="lk ll-embodied" d="M385.7,422.43137254901956C677.35,422.43137254901956,677.35,426.8235294117648,969,426.8235294117648" style="stroke-width:15.5px" data-s="S:清华" data-t="C:zhengxing"><title>清华 → 正行创新</title></path><path class="lk ll-world" d="M385.7,437.9607843137254C677.35,437.9607843137254,677.35,450.3529411764707,969,450.3529411764707" style="stroke-width:15.5px" data-s="S:清华" data-t="C:primalverse"><title>清华 → 元昊动力</title></path><path class="lk ll-embodied" d="M385.7,453.49019607843127C677.35,453.49019607843127,677.35,473.8823529411766,969,473.8823529411766" style="stroke-width:15.5px" data-s="S:清华" data-t="C:liqing"><title>清华 → 厘清智能</title></path><path class="lk ll-general" d="M385.7,469.0196078431371C677.35,469.0196078431371,677.35,497.41176470588243,969,497.41176470588243" style="stroke-width:15.5px" data-s="S:清华" data-t="C:apex"><title>清华 → 超衍智能</title></path><path class="lk ll-rsi" d="M385.7,484.549019607843C677.35,484.549019607843,677.35,536.4705882352943,969,536.4705882352943" style="stroke-width:15.5px" data-s="S:清华" data-t="C:metacircle"><title>清华 → 元环智能</title></path><path class="lk ll-world" d="M385.7,500.07843137254883C677.35,500.07843137254883,677.35,575.529411764706,969,575.529411764706" style="stroke-width:15.5px" data-s="S:清华" data-t="C:miji"><title>清华 → 幂级智能</title></path><path class="lk ll-world" d="M385.7,515.6078431372547C677.35,515.6078431372547,677.35,599.0588235294118,969,599.0588235294118" style="stroke-width:15.5px" data-s="S:清华" data-t="C:qingxi"><title>清华 → 清析智研</title></path><path class="lk ll-world" d="M385.7,542.6928104575163C677.35,542.6928104575163,677.35,215.529411764706,969,215.529411764706" style="stroke-width:15.5px" data-s="S:北大" data-t="C:lanzhitan"><title>北大 → 彼方无隅</title></path><path class="lk ll-world" d="M385.7,558.2222222222222C677.35,558.2222222222222,677.35,356.23529411764713,969,356.23529411764713" style="stroke-width:15.5px" data-s="S:北大" data-t="C:physis"><title>北大 → 逆矩阵科技</title></path><path class="lk ll-memory" d="M385.7,573.751633986928C677.35,573.751633986928,677.35,622.5882352941177,969,622.5882352941177" style="stroke-width:15.5px" data-s="S:北大" data-t="C:norizon"><title>北大 → 无涯智远</title></path><path class="lk ll-rsi" d="M385.7,600.8366013071895C677.35,600.8366013071895,677.35,661.6470588235294,969,661.6470588235294" style="stroke-width:15.5px" data-s="S:复旦 / 上海创智" data-t="C:analemma"><title>复旦 / 上海创智 → 日行迹</title></path><path class="lk ll-data" d="M385.7,627.921568627451C677.35,627.921568627451,677.35,685.1764705882354,969,685.1764705882354" style="stroke-width:15.5px" data-s="S:港大 / NUS" data-t="C:evolvent"><title>港大 / NUS → Evolvent AI</title></path><path class="lk ll-general" d="M385.7,655.0065359477125C677.35,655.0065359477125,677.35,512.9411764705883,969,512.9411764705883" style="stroke-width:15.5px" data-s="S:海外实验室" data-t="C:apex"><title>海外实验室 → 超衍智能</title></path><path class="lk ll-rsi" d="M385.7,670.5359477124183C677.35,670.5359477124183,677.35,552.0000000000001,969,552.0000000000001" style="stroke-width:15.5px" data-s="S:海外实验室" data-t="C:metacircle"><title>海外实验室 → 元环智能</title></path><path class="lk ll-memory" d="M385.7,686.0653594771242C677.35,686.0653594771242,677.35,638.1176470588235,969,638.1176470588235" style="stroke-width:15.5px" data-s="S:海外实验室" data-t="C:norizon"><title>海外实验室 → 无涯智远</title></path><path class="lk ll-embodied" d="M385.7,713.1503267973857C677.35,713.1503267973857,677.35,708.7058823529412,969,708.7058823529412" style="stroke-width:15.5px" data-s="S:海外高校" data-t="C:deta"><title>海外高校 → 德塔智能</title></path><path class="lk ll-world" d="M385.7,728.6797385620915C677.35,728.6797385620915,677.35,732.2352941176471,969,732.2352941176471" style="stroke-width:15.5px" data-s="S:海外高校" data-t="C:aether"><title>海外高校 → 原识之智</title></path></g><g class="nodes"><rect class="nd lt-0" x="120" y="53.6" width="11" height="170.8" rx="2" data-node="T:大厂与产业"><title>大厂与产业</title></rect><rect class="nd lt-1" x="120" y="266" width="11" height="46.6" rx="2" data-node="T:研究院所"><title>研究院所</title></rect><rect class="nd lt-2" x="120" y="354.2" width="11" height="232.9" rx="2" data-node="T:高校"><title>高校</title></rect><rect class="nd lt-3" x="120" y="628.8" width="11" height="77.6" rx="2" data-node="T:海外机构"><title>海外机构</title></rect><rect class="nd lt-0" x="374.7" y="23.6" width="11" height="15.5" rx="2" data-node="S:阿里千问"><title>阿里千问：1 家 NeoLab 的创始人出自这里</title></rect><rect class="nd lt-0" x="374.7" y="50.6" width="11" height="15.5" rx="2" data-node="S:阿里通义"><title>阿里通义：1 家 NeoLab 的创始人出自这里</title></rect><rect class="nd lt-0" x="374.7" y="77.7" width="11" height="31.1" rx="2" data-node="S:阿里云 / 菜鸟"><title>阿里云 / 菜鸟：2 家 NeoLab 的创始人出自这里</title></rect><rect class="nd lt-0" x="374.7" y="120.3" width="11" height="15.5" rx="2" data-node="S:腾讯混元"><title>腾讯混元：1 家 NeoLab 的创始人出自这里</title></rect><rect class="nd lt-0" x="374.7" y="147.4" width="11" height="15.5" rx="2" data-node="S:华为诺亚"><title>华为诺亚：1 家 NeoLab 的创始人出自这里</title></rect><rect class="nd lt-0" x="374.7" y="174.5" width="11" height="15.5" rx="2" data-node="S:字节"><title>字节：1 家 NeoLab 的创始人出自这里</title></rect><rect class="nd lt-0" x="374.7" y="201.6" width="11" height="31.1" rx="2" data-node="S:微软亚研"><title>微软亚研：2 家 NeoLab 的创始人出自这里</title></rect><rect class="nd lt-0" x="374.7" y="244.2" width="11" height="15.5" rx="2" data-node="S:理想汽车"><title>理想汽车：1 家 NeoLab 的创始人出自这里</title></rect><rect class="nd lt-0" x="374.7" y="271.3" width="11" height="15.5" rx="2" data-node="S:盛大"><title>盛大：1 家 NeoLab 的创始人出自这里</title></rect><rect class="nd lt-1" x="374.7" y="298.4" width="11" height="31.1" rx="2" data-node="S:商汤 / 上海 AI Lab"><title>商汤 / 上海 AI Lab：2 家 NeoLab 的创始人出自这里</title></rect><rect class="nd lt-1" x="374.7" y="341" width="11" height="15.5" rx="2" data-node="S:智源研究院"><title>智源研究院：1 家 NeoLab 的创始人出自这里</title></rect><rect class="nd lt-2" x="374.7" y="368.1" width="11" height="155.3" rx="2" data-node="S:清华"><title>清华：10 家 NeoLab 的创始人出自这里</title></rect><rect class="nd lt-2" x="374.7" y="534.9" width="11" height="46.6" rx="2" data-node="S:北大"><title>北大：3 家 NeoLab 的创始人出自这里</title></rect><rect class="nd lt-2" x="374.7" y="593.1" width="11" height="15.5" rx="2" data-node="S:复旦 / 上海创智"><title>复旦 / 上海创智：1 家 NeoLab 的创始人出自这里</title></rect><rect class="nd lt-2" x="374.7" y="620.2" width="11" height="15.5" rx="2" data-node="S:港大 / NUS"><title>港大 / NUS：1 家 NeoLab 的创始人出自这里</title></rect><rect class="nd lt-3" x="374.7" y="647.2" width="11" height="46.6" rx="2" data-node="S:海外实验室"><title>海外实验室：3 家 NeoLab 的创始人出自这里</title></rect><rect class="nd lt-3" x="374.7" y="705.4" width="11" height="31.1" rx="2" data-node="S:海外高校"><title>海外高校：2 家 NeoLab 的创始人出自这里</title></rect><rect class="nd tk-general" x="969" y="20" width="11" height="15.5" rx="2" data-node="C:pragmatik"><title>语用科技｜林俊旸</title></rect><rect class="nd tk-data" x="969" y="43.5" width="11" height="15.5" rx="2" data-node="C:unipat"><title>UniPat AI｜李宽、尹汇锋</title></rect><rect class="nd tk-embodied" x="969" y="67.1" width="11" height="31.1" rx="2" data-node="C:kunlunxing"><title>昆仑行｜任庚、郎咸朋</title></rect><rect class="nd tk-embodied" x="969" y="106.1" width="11" height="15.5" rx="2" data-node="C:kunteng"><title>昆腾动力｜李强</title></rect><rect class="nd tk-embodied" x="969" y="129.6" width="11" height="31.1" rx="2" data-node="C:winverse"><title>Winverse AI｜胡瀚</title></rect><rect class="nd tk-general" x="969" y="168.7" width="11" height="15.5" rx="2" data-node="C:tokenrhythm"><title>基元律动｜王云鹤、韩凯</title></rect><rect class="nd tk-world" x="969" y="192.2" width="11" height="31.1" rx="2" data-node="C:lanzhitan"><title>彼方无隅｜田柯宇</title></rect><rect class="nd tk-general" x="969" y="231.3" width="11" height="46.6" rx="2" data-node="C:naive"><title>Naive AI｜代季峰</title></rect><rect class="nd tk-memory" x="969" y="285.9" width="11" height="15.5" rx="2" data-node="C:evermind"><title>EverMind｜邓亚峰</title></rect><rect class="nd tk-general" x="969" y="309.4" width="11" height="15.5" rx="2" data-node="C:hypervolve"><title>超进化智能｜陈恺</title></rect><rect class="nd tk-world" x="969" y="332.9" width="11" height="31.1" rx="2" data-node="C:physis"><title>逆矩阵科技｜陈博远、吉嘉铭</title></rect><rect class="nd tk-world" x="969" y="372" width="11" height="15.5" rx="2" data-node="C:tensorworld"><title>物原科技｜吴海旭</title></rect><rect class="nd tk-embodied" x="969" y="395.5" width="11" height="15.5" rx="2" data-node="C:pokebot"><title>破壳机器人｜许华哲</title></rect><rect class="nd tk-embodied" x="969" y="419.1" width="11" height="15.5" rx="2" data-node="C:zhengxing"><title>正行创新｜姚颂、于超</title></rect><rect class="nd tk-world" x="969" y="442.6" width="11" height="15.5" rx="2" data-node="C:primalverse"><title>元昊动力｜赵昊</title></rect><rect class="nd tk-embodied" x="969" y="466.1" width="11" height="15.5" rx="2" data-node="C:liqing"><title>厘清智能｜李一鸣</title></rect><rect class="nd tk-general" x="969" y="489.6" width="11" height="31.1" rx="2" data-node="C:apex"><title>超衍智能｜陈勇超</title></rect><rect class="nd tk-rsi" x="969" y="528.7" width="11" height="31.1" rx="2" data-node="C:metacircle"><title>元环智能｜刘子鸣、Ruiheng Deng</title></rect><rect class="nd tk-world" x="969" y="567.8" width="11" height="15.5" rx="2" data-node="C:miji"><title>幂级智能｜封硕</title></rect><rect class="nd tk-world" x="969" y="591.3" width="11" height="15.5" rx="2" data-node="C:qingxi"><title>清析智研｜清华、斯坦福背景团队（未具名）</title></rect><rect class="nd tk-memory" x="969" y="614.8" width="11" height="31.1" rx="2" data-node="C:norizon"><title>无涯智远｜张牧涵</title></rect><rect class="nd tk-rsi" x="969" y="653.9" width="11" height="15.5" rx="2" data-node="C:analemma"><title>日行迹｜孙天祥</title></rect><rect class="nd tk-data" x="969" y="677.4" width="11" height="15.5" rx="2" data-node="C:evolvent"><title>Evolvent AI｜胡梦康、孟繁青</title></rect><rect class="nd tk-embodied" x="969" y="700.9" width="11" height="15.5" rx="2" data-node="C:deta"><title>德塔智能｜马晓健、刘航欣、黄思远</title></rect><rect class="nd tk-world" x="969" y="724.5" width="11" height="15.5" rx="2" data-node="C:aether"><title>原识之智｜黄碧薇</title></rect></g><g class="labels"><text class="nl nl-type" x="111" y="139" dy="0.35em" text-anchor="end" data-node="T:大厂与产业">大厂与产业</text><text class="nl nl-type" x="111" y="289.3" dy="0.35em" text-anchor="end" data-node="T:研究院所">研究院所</text><text class="nl nl-type" x="111" y="470.7" dy="0.35em" text-anchor="end" data-node="T:高校">高校</text><text class="nl nl-type" x="111" y="667.6" dy="0.35em" text-anchor="end" data-node="T:海外机构">海外机构</text><text class="nl nl-mid" x="391.7" y="31.3" dy="0.35em" data-node="S:阿里千问">阿里千问<tspan class="nl-sub" dx="4">1</tspan></text><text class="nl nl-mid" x="391.7" y="58.4" dy="0.35em" data-node="S:阿里通义">阿里通义<tspan class="nl-sub" dx="4">1</tspan></text><text class="nl nl-mid" x="391.7" y="93.3" dy="0.35em" data-node="S:阿里云 / 菜鸟">阿里云 / 菜鸟<tspan class="nl-sub" dx="4">2</tspan></text><text class="nl nl-mid" x="391.7" y="128.1" dy="0.35em" data-node="S:腾讯混元">腾讯混元<tspan class="nl-sub" dx="4">1</tspan></text><text class="nl nl-mid" x="391.7" y="155.2" dy="0.35em" data-node="S:华为诺亚">华为诺亚<tspan class="nl-sub" dx="4">1</tspan></text><text class="nl nl-mid" x="391.7" y="182.3" dy="0.35em" data-node="S:字节">字节<tspan class="nl-sub" dx="4">1</tspan></text><text class="nl nl-mid" x="391.7" y="217.1" dy="0.35em" data-node="S:微软亚研">微软亚研<tspan class="nl-sub" dx="4">2</tspan></text><text class="nl nl-mid" x="391.7" y="252" dy="0.35em" data-node="S:理想汽车">理想汽车<tspan class="nl-sub" dx="4">1</tspan></text><text class="nl nl-mid" x="391.7" y="279.1" dy="0.35em" data-node="S:盛大">盛大<tspan class="nl-sub" dx="4">1</tspan></text><text class="nl nl-mid" x="391.7" y="313.9" dy="0.35em" data-node="S:商汤 / 上海 AI Lab">商汤 / 上海 AI Lab<tspan class="nl-sub" dx="4">2</tspan></text><text class="nl nl-mid" x="391.7" y="348.8" dy="0.35em" data-node="S:智源研究院">智源研究院<tspan class="nl-sub" dx="4">1</tspan></text><text class="nl nl-mid" x="391.7" y="445.7" dy="0.35em" data-node="S:清华">清华<tspan class="nl-sub" dx="4">10</tspan></text><text class="nl nl-mid" x="391.7" y="558.2" dy="0.35em" data-node="S:北大">北大<tspan class="nl-sub" dx="4">3</tspan></text><text class="nl nl-mid" x="391.7" y="600.8" dy="0.35em" data-node="S:复旦 / 上海创智">复旦 / 上海创智<tspan class="nl-sub" dx="4">1</tspan></text><text class="nl nl-mid" x="391.7" y="627.9" dy="0.35em" data-node="S:港大 / NUS">港大 / NUS<tspan class="nl-sub" dx="4">1</tspan></text><text class="nl nl-mid" x="391.7" y="670.5" dy="0.35em" data-node="S:海外实验室">海外实验室<tspan class="nl-sub" dx="4">3</tspan></text><text class="nl nl-mid" x="391.7" y="720.9" dy="0.35em" data-node="S:海外高校">海外高校<tspan class="nl-sub" dx="4">2</tspan></text><text class="nl nl-tgt" x="988" y="27.8" dy="0.35em" data-node="C:pragmatik">语用科技</text><text class="nl nl-tgt" x="988" y="51.3" dy="0.35em" data-node="C:unipat">UniPat AI</text><text class="nl nl-tgt" x="988" y="82.6" dy="0.35em" data-node="C:kunlunxing">昆仑行</text><text class="nl nl-tgt" x="988" y="113.9" dy="0.35em" data-node="C:kunteng">昆腾动力</text><text class="nl nl-tgt" x="988" y="145.2" dy="0.35em" data-node="C:winverse">Winverse AI</text><text class="nl nl-tgt" x="988" y="176.5" dy="0.35em" data-node="C:tokenrhythm">基元律动</text><text class="nl nl-tgt" x="988" y="207.8" dy="0.35em" data-node="C:lanzhitan">彼方无隅</text><text class="nl nl-tgt" x="988" y="254.6" dy="0.35em" data-node="C:naive">Naive AI</text><text class="nl nl-tgt" x="988" y="293.6" dy="0.35em" data-node="C:evermind">EverMind</text><text class="nl nl-tgt" x="988" y="317.2" dy="0.35em" data-node="C:hypervolve">超进化智能</text><text class="nl nl-tgt" x="988" y="348.5" dy="0.35em" data-node="C:physis">逆矩阵科技</text><text class="nl nl-tgt" x="988" y="379.8" dy="0.35em" data-node="C:tensorworld">物原科技</text><text class="nl nl-tgt" x="988" y="403.3" dy="0.35em" data-node="C:pokebot">破壳机器人</text><text class="nl nl-tgt" x="988" y="426.8" dy="0.35em" data-node="C:zhengxing">正行创新</text><text class="nl nl-tgt" x="988" y="450.4" dy="0.35em" data-node="C:primalverse">元昊动力</text><text class="nl nl-tgt" x="988" y="473.9" dy="0.35em" data-node="C:liqing">厘清智能</text><text class="nl nl-tgt" x="988" y="505.2" dy="0.35em" data-node="C:apex">超衍智能</text><text class="nl nl-tgt" x="988" y="544.2" dy="0.35em" data-node="C:metacircle">元环智能</text><text class="nl nl-tgt" x="988" y="575.5" dy="0.35em" data-node="C:miji">幂级智能</text><text class="nl nl-tgt" x="988" y="599.1" dy="0.35em" data-node="C:qingxi">清析智研</text><text class="nl nl-tgt" x="988" y="630.4" dy="0.35em" data-node="C:norizon">无涯智远</text><text class="nl nl-tgt" x="988" y="661.6" dy="0.35em" data-node="C:analemma">日行迹</text><text class="nl nl-tgt" x="988" y="685.2" dy="0.35em" data-node="C:evolvent">Evolvent AI</text><text class="nl nl-tgt" x="988" y="708.7" dy="0.35em" data-node="C:deta">德塔智能</text><text class="nl nl-tgt" x="988" y="732.2" dy="0.35em" data-node="C:aether">原识之智</text></g></svg></div></div>
+</section>
+
+<section id="tracks" class="wrap">
+  <div class="sec-head">
+    <div><div class="no">05 · 赛道详解</div><h2>六个赛道，各在做什么</h2></div>
+    <p>只问一个问题：这家公司最终拿出来给人用的是什么。按这个标准分成六个赛道，归在三大方向下。<br>分界规则：交付基座模型或 Agent 的算「基座模型与 Agent」，交付做研究的系统的算「自动化科研」；交付物不绑定机器人本体的算「世界模型」，输出机器人动作或自造整机的算「具身智能」。</p>
+  </div>
+  <div id="trk"></div>
+</section>
+
+<section id="ai4ai" class="wrap">
+  <div class="sec-head">
+    <div><div class="no">06 · AI4AI</div><h2>谁在 AI 4 AI</h2></div>
+    <p>AI4AI（用 AI 来研发 AI）是下一代实验室的研发方式：基座、记忆、科研系统、数据评测各个赛道里都有公司在做，大厂和大模型公司也在做。下表看的是 AI 的改进作用在研发的哪一层。</p>
+  </div>
+  <div class="legend" style="margin-bottom:10px"><span><i class="ai-dot y"></i>已有公开成果（论文、代码或模型）</span><span><i class="ai-dot p"></i>公司自述或规划</span><span style="color:var(--ink-3)">灰色行是大厂和大模型公司，作参照</span></div>
+  <div class="panel"><div class="table-scroll"><table class="ai4" id="ai4"></table></div></div>
+  <h3 class="om-h" id="open-models">以公司名义开源的模型</h3>
+  <p class="om-intro" id="om-intro"></p>
+  <div class="om-grid" id="om"></div>
+</section>
+
+<section id="method" class="wrap">
+  <div class="sec-head">
+    <div><div class="no">07 · 标准与口径</div><h2>怎么入选，怎么打分</h2></div>
+  </div>
+  <div class="method">
+    <div>
+      <h3>纳入标准</h3>
+      <ol id="inclusion"></ol>
+      <h3 style="margin-top:22px">NeoLab 判定四档</h3>
+      <div id="verdict-list"></div>
+    </div>
+    <div>
+      <h3>RSI 闭环层级</h3>
+      <p>RSI 指 AI 自我改进。参照进化纪元团队的综述《The Last AI Built by Humans》，按 AI 自己能做主的程度分五级，级别越高越自主：</p>
+      <ol class="rsi-lv"></ol>
+      <p>按公开证据，榜单里目前没有一家超过 L2。</p>
+      <p class="ref-link">论文：<a href="https://arxiv.org/abs/2609.11873" target="_blank" rel="noopener">arXiv:2609.11873 ↗</a></p>
+      <h3 style="margin-top:22px">估值口径</h3>
+      <p id="valuation"></p>
+    </div>
+  </div>
+  <h3 style="font-family:var(--f-serif);font-size:20px;margin:40px 0 4px">技术水平怎么打分</h3>
+  <p class="rb-intro">团队、公开产出、路线三项相加（满分 85），再折算成百分制。每一项先按下面的标准定档，再在档内给分。只认公开、可查证的信息，公司自己宣称、外界无法核实的不算。融资规模已经单独作为一列展示，不再计入技术水平，免得“钱”和“实力”两个维度互相重叠。每家公司每一项的打分理由，展开榜单里的公司就能看到。</p>
+  <div class="rb-grid" id="rubric"></div>
+  <h3 style="font-family:var(--f-serif);font-size:20px;margin:40px 0 0">标签说明</h3>
+  <div class="glossary">
+    <div><h4>系别（如“清华系”）</h4><p>创始人之前在哪儿读书或工作，比如清华系、千问系。</p></div>
+    <div><h4>高校教职创业</h4><p>创始人是在职的大学老师，一边保留教职一边创业。</p></div>
+    <div><h4>学生创业</h4><p>创始人是在读或刚毕业的学生。</p></div>
+    <div><h4>国资入局</h4><p>资方里有政府背景的基金，比如上海未来产业基金、中关村科学城基金。</p></div>
+    <div><h4>大厂战投</h4><p>腾讯、阿里、美团等大公司以战略投资的身份入股。</p></div>
+    <div><h4>大模型公司投资</h4><p>有大模型公司投了这家 NeoLab，目前只有 DeepSeek 拟领投 Winverse AI 一例（交易尚未敲定）。</p></div>
+    <div><h4>基座（如“基座 Qwen3.6”）</h4><p>公司在哪个开源模型的基础上继续训练。本榜不因“改造别人的模型”扣分。</p></div>
+    <div><h4>开源权重</h4><p>公司公开发布了模型本身，任何人都能下载使用。</p></div>
+    <div><h4>已备案</h4><p>完成了生成式 AI 服务备案，这是在国内对外提供模型服务的前提。</p></div>
+    <div><h4>千里马</h4><p>IT 桔子给估值 10 亿元人民币以上公司打的标记；只有这个信息时，估值按不低于 1.5 亿美元算。</p></div>
+    <div><h4>估值未敲定</h4><p>报道说交易还在谈，或者工商登记还没变更。</p></div>
+    <div><h4>已被大厂入股</h4><p>大厂已经成了股东，或创始人回到了大厂，比如日行迹创始人加入百度、百度入股。</p></div>
+  </div>
+</section>
+
+<section id="watch" class="wrap">
+  <div class="sec-head">
+    <div><div class="no">08 · 其他</div><h2>参照系：大模型公司</h2></div>
+    <p>六家大模型公司是 NeoLab 最直接的对手，背后也有不少相同的资方。</p>
+  </div>
+  <div class="table-scroll"><table class="ref" id="llm-ref"></table></div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>中国 NeoLab 榜单 v1 · 信息截至 2026 年 12 月 2 日 · 根据公开资料整理，估值和融资多为媒体援引，引用前请核对原文</span>
+    <span>体例参考：The Ultimate Neolab List（Deedy Das）</span>
+  </div>
+</footer>
+<div class="tip" id="tip" role="tooltip"></div>
+
+<script src="./load-snapshot.js"></script>
+<script>
+loadSnapshot(['companies', 'scoring', 'meta', 'references'], (companies, scoring, meta, references) => {
+  const DATA = { ...meta, ...references, companies };
+  for (const company of companies) {
+    if (!scoring[company.id]) throw new Error(`Missing scores for ${company.id}`);
+    company.tech.why = scoring[company.id];
+  }
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const esc = s => String(s ?? '').replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
+  const T = Object.fromEntries(DATA.tracks.map(t => [t.id, t]));
+  const V = Object.fromEntries(DATA.verdicts.map(v => [v.id, v]));
+  const C = DATA.companies;
+  const byId = Object.fromEntries(C.map(c => [c.id, c]));
+  const yi = m => { const v = m / 100; return (Number.isInteger(v) ? String(v) : v.toFixed(1).replace(/\.0$/, '')) + ' 亿'; };
+  const typeName = Object.fromEntries(DATA.investorTypes.map(t => [t.id, t.name]));
+  const llmById = Object.fromEntries(DATA.llm.map(l => [l.id, l]));
+  const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
+
+  /* 统计 */
+  const valSum = C.reduce((s, c) => s + (c.val || 0), 0);
+  const cities = {}; C.forEach(c => cities[c.city] = (cities[c.city] || 0) + 1);
+  const clean = C.filter(c => c.verdict === '典型').length;
+  const nInv = DATA.invStats.filter(s => s.neo > 0).length;
+  const openW = C.filter(c => c.tags.includes('开源权重')).sort((x, y) => y.total - x.total);
+  $('#stats').innerHTML = [
+    [C.length + '<small>家</small>', '入榜公司，' + clean + ' 家判为典型 NeoLab'],
+    ['≥' + Math.round(valSum / 100) + '<small>亿美元</small>', '已公开估值加起来（只知道下限的按下限算）'],
+    [nInv + '<small>家</small>', '投过这些公司的资方'],
+    [cities['北京'] + ' / ' + cities['上海'], '总部在北京 / 上海的家数'],
+    [openW.length + '<small>家</small>', '以公司名义开源了模型']
+  ].map(([v, k]) => `<div class="stat"><div class="v">${v}</div><div class="k">${k}</div></div>`).join('');
+
+  const legendTracks = DATA.tracks.map(t => `<span><i class="sw tk-${t.id}"></i>${esc(t.name)}</span>`).join('');
+  $('#legend-sandbox').innerHTML = legendTracks + '<span><i class="sw ghost"></i>估值未披露</span>';
+  $('#legend-scatter').innerHTML = legendTracks + '<span><i class="sw ghost" style="border-radius:50%"></i>估值未披露（底部条带）</span><span><i class="sw" style="border-radius:50%;background:var(--surface);border:1.5px solid var(--ink)"></i>带圈加粗：估值和技术水平都靠前的前 5 家</span><span><b style="font-weight:500;margin-right:5px;color:var(--ink-2)">↑</b>只知道估值下限，实际可能更高</span>';
+  $('#legend-cap').innerHTML = '<div class="lg-row"><span class="lg-k">赛道：</span>' + legendTracks + '</div><div class="lg-row"><span class="lg-k">资方类型：</span>' +
+    ['vc', 'corp', 'gov', 'llm', 'own'].map(t => `<span><i class="sw it-${t}"></i>${esc(typeName[t])}</span>`).join('') + '</div>';
+
+  /* 核心发现 */
+  const top3 = C.slice(0, 3).reduce((s, c) => s + c.val, 0);
+  const sequoia = DATA.invStats.find(s => s.name === '红杉中国');
+  const govCos = C.filter(c => c.investors.some(([n]) => DATA.investorType[n] === 'gov')).length;
+  const techTop = [...C].sort((a, b) => b.total - a.total).slice(0, 3);
+  const thu = C.filter(c => c.lineage.includes('清华')).length;
+  const prof = C.filter(c => c.tags.includes('高校教职创业')).length;
+  const ali = C.filter(c => c.lineage.some(s => s.startsWith('阿里'))).length;
+  $('#findings').innerHTML = [
+    ['估值高度集中', `语用科技一家就占了已公开估值的 ${Math.round(C[0].val / valSum * 100)}%；前三名（语用、UniPat、Naive AI）加起来占 ${Math.round(top3 / valSum * 100)}%。`],
+    ['技术与估值不匹配', `技术水平前三的 ${techTop.map(c => `${c.cn}（${c.total}）`).join('、')}里，${techTop.filter(c => c.val == null).length} 家还没公开估值；估值最高的语用科技（50 亿美元）和 UniPat（约 28 亿美元），技术水平${C[0].total === C[1].total ? `都只有 ${C[0].total} 分` : `只有 ${C[0].total} 和 ${C[1].total} 分`}。`],
+    ['红杉投得最多', `红杉中国投了 ${sequoia.neo} 家 NeoLab，还投了${sequoia.llmList.map(id => DATA.llm.find(l => l.id === id).cn).join('、')}这 ${sequoia.llm} 家大模型公司；有国资背景的基金投了 ${govCos} 家（${C.filter(c => c.investors.some(([n]) => DATA.investorType[n] === 'gov')).map(c => c.cn).join('、')}）。`],
+    ['清华背景的创始人最多', `${C.length} 家里有 ${thu} 家的创始人有清华背景，${prof} 家是高校老师带队创业。另有 ${ali} 家的创始人来自阿里，估值最高的语用科技和 UniPat 都在其中。`]
+  ].map(([h, p]) => `<div><h3>${h}</h3><p>${p}</p></div>`).join('');
+
+  /* 榜单 */
+  const st = { sort: 'val', tracks: new Set(), verdicts: new Set(), city: '', q: '', open: new Set() };
+  $('#f-track').innerHTML = DATA.tracks.map(t => `<button type="button" class="chip" data-v="${t.id}" aria-pressed="false"><i class="sw tk-${t.id}" style="border-radius:50%;width:8px;height:8px"></i>${esc(t.short)}</button>`).join('');
+  $('#f-verdict').innerHTML = DATA.verdicts.map(v => `<button type="button" class="chip" data-v="${v.id}" aria-pressed="false">${v.id}</button>`).join('');
+  $('#f-city').innerHTML += Object.keys(cities).sort((a, b) => cities[b] - cities[a]).map(c => `<option value="${esc(c)}">${esc(c)}（${cities[c]}）</option>`).join('');
+
+  const lg = v => Math.max(0, Math.min(1, Math.log(v / 50) / Math.log(6000 / 50)));
+  const caret = '<svg class="caret" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  const meter = lvl => `<span class="meter" aria-hidden="true">${[1, 2, 3, 4].map(i => `<i class="${i <= lvl ? 'on' : ''}"></i>`).join('')}</span>`;
+  const fp = t => `<span class="fp" aria-hidden="true">${meta.rubric.map(({k, max}) => `<i><b style="height:${Math.round(t[k] / max * 100)}%"></b></i>`).join('')}</span>`;
+  const badge = c => c.tags.includes('已被大厂入股') ? '大厂持股' : c.tags.includes('11 月新上榜') ? '新上榜' : c.tags.includes('11 月新融资') ? '新融资' : c.isNewVal ? '新估值' : '';
+
+  function sorted() {
+    const arr = C.filter(c => {
+      if (st.tracks.size && !st.tracks.has(c.track)) return false;
+      if (st.verdicts.size && !st.verdicts.has(c.verdict)) return false;
+      if (st.city && c.city !== st.city) return false;
+      if (st.q) {
+        const hay = [c.cn, c.en, c.founders, ...c.investors.map(i => i[0]), ...c.tags, T[c.track].name, c.city].join(' ').toLowerCase();
+        if (!hay.includes(st.q.toLowerCase())) return false;
+      }
+      return true;
+    });
+    const k = st.sort;
+    if (k === 'val') arr.sort((a, b) => a.rank - b.rank);
+    if (k === 'tech') arr.sort((a, b) => b.total - a.total || a.rank - b.rank);
+    if (k === 'fund') arr.sort((a, b) => b.fundEst - a.fundEst || a.rank - b.rank);
+    if (k === 'date') arr.sort((a, b) => (b.founded.length < 7 ? b.founded + '-06' : b.founded).localeCompare(a.founded.length < 7 ? a.founded + '-06' : a.founded) || a.rank - b.rank);
+    return arr;
+  }
+  const MED = Object.fromEntries(meta.rubric.map(({k}) => { const a = C.map(c => c.tech[k]).sort((x, y) => x - y), m = a.length >> 1; return [k, a.length % 2 ? a[m] : (a[m - 1] + a[m]) / 2]; }));
+  const GRADE = meta.grades;
+  const TSHORT = { vc: '财务投资', corp: '大厂与产业', gov: '国资', llm: '大模型公司', own: '创始人与集团' };
+  function detail(c) {
+    const T0 = T[c.track], Vd = V[c.verdict];
+    const rmb = (c.valText.match(/（([^）]*元[^）]*)）/) || [])[1];
+    const valBig = c.val == null ? '未公开' : `${c.valFloor ? '≥' : ''}${yi(c.val)}<small>美元</small>`;
+    const valSub = [rmb, c.valDate, c.valStatus].filter(Boolean).map(esc).join(' · ');
+    const fm = c.fundText.match(/^([^（]+)（(.+)）$/);
+    const fundBig = esc(fm ? fm[1].trim() : c.fundText) + (/元|未披露/.test(fm ? fm[1] : c.fundText) ? '' : '<small>美元</small>');
+    const fundSub = fm ? esc(fm[2]) : '';
+    const types = c.investors.map(([n]) => DATA.investorType[n] || 'vc');
+    const tc = {}; types.forEach(t => tc[t] = (tc[t] || 0) + 1);
+    const tOrder = ['vc', 'corp', 'gov', 'llm', 'own'].filter(t => tc[t]);
+    const mix = c.investors.length ? `<div class="mix">${tOrder.map(t => `<i style="flex:${tc[t]};background:var(--i-${t})"></i>`).join('')}</div>
+      <div class="mix-l">${tOrder.map(t => `<span><i style="background:var(--i-${t})"></i>${TSHORT[t]} ${tc[t]}</span>`).join('')}</div>
+      <div class="chips2">${c.investors.map(([n, l]) => `<span class="chip2${l ? ' lead' : ''}"><i style="background:var(--i-${DATA.investorType[n] || 'vc'})"></i>${esc(n)}${l ? '<small>领投</small>' : ''}</span>`).join('')}</div>` : '<p style="color:var(--ink-3)">资方未披露</p>';
+    const nm = c.latest.match(/^(\d{4}-\d{2}(?:-\d{2})?)：([\s\S]*)$/);
+    const news = nm ? `<div class="news"><span class="date">${nm[1]}</span><span>${esc(nm[2])}</span></div>` : `<p>${esc(c.latest)}</p>`;
+    const selfImp = c.tech.target && ['rsi', 'memory', 'general'].includes(c.track) ? esc(c.tech.target.replace(/^目标：/, '')) : '';
+    const rows = meta.rubric.map(({name: k, k: f, max: m}) =>
+      `<span class="dim"><b>${k}</b><small>满分 ${m}</small></span><span class="tr" title="榜单中位数 ${MED[f]}/${m}"><i style="width:${c.tech[f] / m * 100}%"></i><u style="left:${MED[f] / m * 100}%"></u></span><span class="num">${c.tech[f]}</span><span class="rs">${esc((c.tech.why || {})[f] || '')}</span>`).join('');
+    return `<div class="dx tk-${c.track}">
+      <section class="card dx-lead">
+        <div>
+          <div class="dx-k">一句话看懂</div>
+          <p class="dx-plain">${esc(c.plain)}</p>
+          <p class="dx-hook"><b>亮点</b><span>${esc(c.hook)}</span></p>
+        </div>
+        <div class="dx-side">
+          <div class="dx-meta"><span><i></i>${esc(T0.name)}</span><span>${esc(c.city)}${c.district ? ' ' + esc(c.district) : ''}</span><span>${esc(c.founded)} 成立</span></div>
+          <p class="dx-pro">${esc(c.what)}</p>
+          ${c.tags.length ? `<div class="tags">${c.tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>` : ''}
+        </div>
+      </section>
+      <section class="card dx-tech">
+        <div class="ch"><h5>技术水平</h5><span class="aside">三项满分 85，折算成百分制 · ${C.length} 家中第 ${c.techRank} · 竖线是榜单中位数</span></div>
+        <div class="big"><span class="n">${c.total}</span><small>/ 100</small><span class="gr"><span class="grade g-${c.tech.grade}">${c.tech.grade}</span><span class="gx">证据等级 ${c.tech.grade}：${esc(GRADE[c.tech.grade])}</span></span></div>
+        <div class="why">${rows}</div>
+        <div class="dx-ev">
+          <div><div class="dx-sub">最硬的公开产出</div><p>${esc(c.tech.best)}</p></div>
+          <div><div class="dx-sub">${selfImp ? 'AI 自我改进作用于' : '以什么出名'}</div><p>${selfImp || esc(c.known)}</p></div>
+        </div>
+      </section>
+      <div class="dx-cols">
+        <section class="card">
+          <div class="ch"><h5>估值与融资</h5><span class="aside">${c.investors.length ? c.investors.length + ' 家资方' : ''}</span></div>
+          <div class="kpi2">
+            <div><span class="l">估值</span><span class="v">${valBig}</span><span class="s">${valSub}</span></div>
+            <div><span class="l">累计融资</span><span class="v">${fundBig}</span><span class="s">${fundSub}</span></div>
+          </div>
+          <div class="push"><div class="dx-sub">钱从哪来</div>${mix}</div>
+        </section>
+        <section class="card">
+          <div class="ch"><h5>NeoLab 判定</h5><span class="aside">${esc(Vd.en)}</span></div>
+          <div class="vd">${meter(Vd.level)}<b>${esc(c.verdict)}</b></div>
+          <p class="vd-why">${esc(c.reason)}</p>
+          <p class="vd-std push">“${esc(c.verdict)}”的标准：${esc(Vd.desc)}</p>
+        </section>
+        <section class="card">
+          <div class="ch"><h5>创始团队</h5><span class="aside">${c.lineage.map(x => esc(x) + '系').join(' · ')}</span></div>
+          <p class="fd-name">${esc(c.founders)}</p>
+          <ul class="fd-list">${c.bg.map(b => `<li>${esc(b)}</li>`).join('')}</ul>
+          ${selfImp ? `<div class="push"><div class="dx-sub">以什么出名</div><p>${esc(c.known)}</p></div>` : ''}
+        </section>
+        <section class="card">
+          <div class="ch"><h5>最新动态</h5></div>${news}
+          <div class="push"><div class="dx-sub">来源</div><div class="srcs">${c.sources.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join('')}</div></div>
+        </section>
+      </div>
+    </div>`;
+  }
+  function render() {
+    const arr = sorted();
+    $('#rk-head').textContent = '#';
+    $('#rows').innerHTML = arr.map((c, i) => {
+      const t = T[c.track];
+      const vb = c.val != null ? `<div class="bar2 tk-${c.track}"><i style="width:${(lg(c.val) * 100).toFixed(1)}%"></i></div>` : `<div class="bar2 none"></div>`;
+      const b = badge(c);
+      const open = st.open.has(c.id);
+      return `<div class="lb-item${open ? ' open' : ''}" id="row-${c.id}">
+        <button type="button" class="lb-row" aria-expanded="${open}" aria-controls="d-${c.id}" data-id="${c.id}">
+          <span class="rk">${st.sort === 'val' ? c.rank : i + 1}</span>
+          <span class="co"><b>${esc(c.cn)}</b>${b ? `<span class="badge">${b}</span>` : ''}<span class="en">${esc(c.en)}</span></span>
+          <span class="vl"><span class="t">${c.val != null ? esc(c.valText) : '<span style="color:var(--ink-3)">未披露</span>'}${['未敲定', '口径不一'].includes(c.valStatus) ? `<span class="pend">${c.valStatus}</span>` : ''}</span>${vb}</span>
+          <span class="c-fu" title="${esc(c.fundText)}"><span class="t2${c.fundShort === '未披露' ? ' na' : ''}">${esc(c.fundShort)}</span></span>
+          <span class="c-tr"><span class="trk"><i class="sw tk-${c.track}"></i>${esc(t.short)}</span></span>
+          <span class="c-vd"><span class="vd">${meter(V[c.verdict].level)}${esc(c.verdict)}</span></span>
+          <span class="c-ci cell-sm">${esc(c.city)}</span>
+          <span class="c-fd cell-sm num">${esc(c.founded)}</span>
+          <span class="tc"><span class="n">${c.total}</span>${fp(c.tech)}<span class="grade g-${c.tech.grade}" title="证据等级 ${c.tech.grade}">${c.tech.grade}</span></span>
+          ${caret}
+          <span class="meta cell-sm"><span class="trk"><i class="sw tk-${c.track}"></i>${esc(t.short)}</span><span class="vd">${meter(V[c.verdict].level)}${esc(c.verdict)}</span><span>${esc(c.city)} · ${esc(c.founded)}</span><span>融资 ${esc(c.fundShort)}</span></span>
+        </button>
+        <div class="lb-detail" id="d-${c.id}" ${open ? '' : 'hidden'}>${open ? detail(c) : ''}</div>
+      </div>`;
+    }).join('');
+    $('#count').textContent = `显示 ${arr.length} / ${C.length} 家`;
+  }
+  function toggle(id, force) {
+    const open = force ?? !st.open.has(id);
+    open ? st.open.add(id) : st.open.delete(id);
+    const item = $('#row-' + id); if (!item) return;
+    const d = $('#d-' + id);
+    item.classList.toggle('open', open);
+    $('.lb-row', item).setAttribute('aria-expanded', open);
+    d.hidden = !open;
+    if (open && !d.innerHTML) d.innerHTML = detail(byId[id]);
+  }
+  $('#rows').addEventListener('click', e => { const b = e.target.closest('.lb-row'); if (b) toggle(b.dataset.id); });
+  $('#sort').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    st.sort = b.dataset.k; $$('#sort button').forEach(x => x.setAttribute('aria-pressed', x === b)); render(); store.set('nl-sort', st.sort);
+  });
+  const chipToggle = (sel, set) => $(sel).addEventListener('click', e => {
+    const b = e.target.closest('.chip'); if (!b) return;
+    const v = b.dataset.v; set.has(v) ? set.delete(v) : set.add(v); b.setAttribute('aria-pressed', set.has(v)); render();
+  });
+  chipToggle('#f-track', st.tracks); chipToggle('#f-verdict', st.verdicts);
+  $('#f-city').addEventListener('change', e => { st.city = e.target.value; render(); });
+  $('#q').addEventListener('input', e => { st.q = e.target.value.trim(); render(); });
+  const saved = store.get('nl-sort');
+  if (saved && ['val', 'tech', 'fund', 'date'].includes(saved)) { st.sort = saved; $$('#sort button').forEach(x => x.setAttribute('aria-pressed', x.dataset.k === saved)); }
+  render();
+
+  /* 浮层 */
+  const tip = $('#tip');
+  function showTip(html, x, y) {
+    tip.innerHTML = html; tip.classList.add('show');
+    const r = tip.getBoundingClientRect();
+    let left = x + 14, top = y + 14;
+    if (left + r.width > innerWidth - 8) left = x - r.width - 14;
+    if (top + r.height > innerHeight - 8) top = y - r.height - 14;
+    tip.style.left = Math.max(8, left) + 'px'; tip.style.top = Math.max(8, top) + 'px';
+  }
+  const hideTip = () => tip.classList.remove('show');
+  const coTip = c => `<b>${esc(c.cn)}</b> <span style="color:var(--ink-3)">${esc(c.en)}</span>
+    <div class="row"><span>赛道</span><span style="font-family:var(--f-sans)">${esc(T[c.track].name)}</span></div>
+    <div class="row"><span>估值（美元）</span><span>${esc(c.valText)}</span></div>
+    <div class="row"><span>技术水平 · 证据等级</span><span>${c.total} · ${c.tech.grade}</span></div>
+    <div class="row"><span>NeoLab 判定</span><span style="font-family:var(--f-sans)">${esc(c.verdict)}</span></div>
+    <div class="row"><span>城市 · 成立</span><span style="font-family:var(--f-sans)">${esc(c.city)} · ${esc(c.founded)}</span></div>
+    <div style="margin-top:6px;color:var(--ink-2)">${esc(c.founders)}</div>`;
+  function jump(id) {
+    st.tracks.clear(); st.verdicts.clear(); st.city = ''; st.q = ''; $('#q').value = ''; $('#f-city').value = '';
+    $$('.chip').forEach(b => b.setAttribute('aria-pressed', 'false')); st.open.add(id); render();
+    const el = $('#row-' + id); if (el) el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+  }
+  $$('.sandbox [data-id], .scatter [data-id]').forEach(el => {
+    const c = byId[el.dataset.id]; if (!c) return;
+    el.addEventListener('mouseenter', e => showTip(coTip(c), e.clientX, e.clientY));
+    el.addEventListener('mousemove', e => showTip(coTip(c), e.clientX, e.clientY));
+    el.addEventListener('mouseleave', hideTip);
+    el.addEventListener('focus', () => { const r = el.getBoundingClientRect(); showTip(coTip(c), r.right, r.top); });
+    el.addEventListener('blur', hideTip);
+    el.addEventListener('click', () => { hideTip(); jump(c.id); });
+    el.addEventListener('keydown', e => { if (e.key === 'Enter') { hideTip(); jump(c.id); } });
+  });
+  $$('.scatter title, .sankey title').forEach(t => { t.parentNode.dataset.title = t.textContent; t.remove(); });
+
+  /* 桑基交互 */
+  $$('.sankey:not(.sk)').forEach(svg => {
+    const links = $$('.lk', svg);
+    const adj = {};
+    links.forEach(l => { (adj[l.dataset.s] = adj[l.dataset.s] || []).push(l); (adj[l.dataset.t] = adj[l.dataset.t] || []).push(l); });
+    const clear = () => { svg.classList.remove('focus'); $$('.on', svg).forEach(x => x.classList.remove('on')); hideTip(); };
+    const focus = (id, e) => {
+      clear(); svg.classList.add('focus');
+      const set = new Set([id]);
+      (adj[id] || []).forEach(l => { l.classList.add('on'); set.add(l.dataset.s); set.add(l.dataset.t); });
+      $$('[data-node]', svg).forEach(n => { if (set.has(n.dataset.node)) n.classList.add('on'); });
+      const nd = $(`rect[data-node="${CSS.escape(id)}"]`, svg);
+      if (nd && e) showTip(`<div>${esc(nd.dataset.title || '').split('｜').join('<br>')}</div>`, e.clientX, e.clientY);
+    };
+    svg.addEventListener('mouseover', e => { const n = e.target.closest('[data-node]'); if (n) focus(n.dataset.node, e); else if (e.target.closest('.lk')) { const l = e.target.closest('.lk'); clear(); svg.classList.add('focus'); l.classList.add('on'); showTip(esc(l.dataset.title || ''), e.clientX, e.clientY); } });
+    svg.addEventListener('mouseleave', clear);
+  });
+  /* 资方结构：三张桑基图 */
+  const itype = n => DATA.investorType[n] || 'vc';
+  const f1 = v => Math.round(v * 10) / 10;
+  const funded = C.filter(c => c.investors.length);
+  const valShort = c => c.val == null ? '' : (c.valFloor ? '≥' : '') + yi(c.val);
+  const isLead = (c, n) => c.investors.some(([x, l]) => x === n && l);
+  const neoOf = n => C.filter(c => c.investors.some(([x]) => x === n)).map(c => c.id);
+  const llmOf = n => DATA.llm.filter(l => l.investors.some(([x]) => x === n)).map(l => l.id);
+  const llmVal = l => /^(约|超)/.test(l.short) ? '估值' + l.short + '美元' : l.short === '未披露' ? '估值未披露' : l.short;
+  const cnList = ids => ids.map(id => esc(byId[id].cn)).join('、');
+  const llmList = ids => ids.map(id => esc(llmById[id].cn)).join('、');
+  const hr = '<div style="margin-top:6px;padding-top:6px;border-top:1px dashed var(--line);color:var(--ink-2)">';
+  const hint = '<div style="margin-top:5px;font-size:11.5px;color:var(--ink-3)">点击跳到榜单</div>';
+  const invTipHtml = (n, extra = '') => {
+    const neo = neoOf(n), llm = llmOf(n), leads = neo.filter(id => isLead(byId[id], n));
+    return `<b>${esc(n)}</b> <span style="color:var(--ink-3)">${esc(typeName[itype(n)] || '')}</span>
+      <div class="row"><span>投了 NeoLab</span><span>${neo.length} 家</span></div>
+      ${neo.length ? `<div style="color:var(--ink-2)">${cnList(neo)}</div>` : ''}
+      ${leads.length ? `<div style="color:var(--ink-3)">其中领投：${cnList(leads)}</div>` : ''}
+      ${llm.length ? `<div class="row" style="margin-top:6px"><span>投了大模型公司</span><span>${llm.length} 家</span></div><div style="color:var(--ink-2)">${llmList(llm)}</div>` : ''}${extra}`;
+  };
+
+  // 桑基布局：列固定，节点高度 = 进出线数的较大值；重心法排序减少交叉，再把节点往相连节点的中心拉
+  function sankeySVG(g) {
+    const o = Object.assign({ W: 1000, unit: 14, pad: 6, nodeW: 10, ml: 170, mr: 210, mt: 40, mb: 8, gGap: 36, heads: [], gLabels: {}, lc0: 'nl-type', label: '桑基图' }, g.opt || {});
+    const N = g.nodes, L = g.links, byN = {};
+    N.forEach((n, i) => { n.i = i; n.ins = []; n.outs = []; byN[n.id] = n; });
+    L.forEach((l, i) => { l.i = i; l.v = l.v || 1; l.S = byN[l.s]; l.T = byN[l.t]; l.S.outs.push(l); l.T.ins.push(l); });
+    const sum = ls => ls.reduce((a, l) => a + l.v, 0);
+    N.forEach(n => { n.v = Math.max(1, sum(n.ins), sum(n.outs)); n.h = n.v * o.unit; });
+    const nc = Math.max(...N.map(n => n.col)) + 1;
+    const cols = Array.from({ length: nc }, (_, c) => N.filter(n => n.col === c));
+    const gk = n => n.grp || 0;
+    const sep = (a, b) => gk(a) !== gk(b) ? o.gGap : o.pad;
+    const rel = col => { const tot = col.reduce((a, n) => a + n.v, 0) || 1; let y = 0; col.forEach(n => { n.p = (y + n.v / 2) / tot; y += n.v; }); };
+    cols.forEach(rel);
+    const reorder = (c, fwd) => {
+      const col = cols[c];
+      col.forEach(n => { const ls = fwd ? n.ins : n.outs; n.b = ls.length ? ls.reduce((a, l) => a + (fwd ? l.S : l.T).p * l.v, 0) / sum(ls) : n.p; });
+      col.sort((a, b) => gk(a) - gk(b) || (a.fix ?? 1e9) - (b.fix ?? 1e9) || a.b - b.b);
+      rel(col);
+    };
+    for (let it = 0; it < 8; it++) {
+      for (let c = 1; c < nc; c++) reorder(c, true);
+      for (let c = nc - 2; c >= 0; c--) reorder(c, false);
+    }
+    const ext = cols.map(col => col.reduce((a, n, k) => a + n.h + (k ? sep(col[k - 1], n) : 0), 0));
+    const H = Math.max(...ext), top = o.mt, bot = o.mt + H;
+    const xs = cols.map((_, c) => o.ml + (o.W - o.mr - o.nodeW - o.ml) * (o.xr ? o.xr[c] : c / (nc - 1)));
+    cols.forEach((col, c) => { let y = top + (H - ext[c]) / 2; col.forEach((n, k) => { if (k) y += sep(col[k - 1], n); n.x = xs[c]; n.y = y; y += n.h; }); });
+    const ctr = n => n.y + n.h / 2;
+    const resolve = col => {
+      let y = top;
+      col.forEach((n, k) => { if (k) y += sep(col[k - 1], n); if (n.y < y) n.y = y; y = n.y + n.h; });
+      y = bot;
+      for (let k = col.length - 1; k >= 0; k--) { const n = col[k]; if (k < col.length - 1) y -= sep(n, col[k + 1]); if (n.y + n.h > y) n.y = y - n.h; y = n.y; }
+    };
+    for (let it = 0; it < 36; it++) {
+      const a = 0.5 * Math.pow(0.94, it);
+      (it % 2 ? [...cols].reverse() : cols).forEach(col => {
+        col.forEach(n => { if (n.fix != null) { n.y = top; return; } const ls = n.ins.concat(n.outs); if (!ls.length) return; const t = ls.reduce((s, l) => s + ctr(l.S === n ? l.T : l.S) * l.v, 0) / sum(ls); n.y += (t - ctr(n)) * a; });
+        resolve(col);
+      });
+    }
+    N.forEach(n => {
+      n.outs.sort((a, b) => ctr(a.T) - ctr(b.T));
+      n.ins.sort((a, b) => ctr(a.S) - ctr(b.S));
+      let y = n.y + (n.h - sum(n.outs) * o.unit) / 2;
+      n.outs.forEach(l => { l.y0 = y + l.v * o.unit / 2; y += l.v * o.unit; });
+      y = n.y + (n.h - sum(n.ins) * o.unit) / 2;
+      n.ins.forEach(l => { l.y1 = y + l.v * o.unit / 2; y += l.v * o.unit; });
+    });
+    const P = L.map(l => {
+      const x0 = l.S.x + o.nodeW, x1 = l.T.x, xm = (x0 + x1) / 2;
+      return `<path class="lk ${l.cls || ''}" d="M${f1(x0)} ${f1(l.y0)}C${f1(xm)} ${f1(l.y0)} ${f1(xm)} ${f1(l.y1)} ${f1(x1)} ${f1(l.y1)}" style="stroke-width:${f1(l.v * o.unit)}px" data-l="${l.i}"/>`;
+    });
+    const R = N.map(n => `<rect class="nd ${n.cls}${n.co ? ' co' : ''}" x="${f1(n.x)}" y="${f1(n.y)}" width="${o.nodeW}" height="${f1(Math.max(2, n.h))}" rx="2" data-n="${n.i}"/>`);
+    const Tx = [];
+    N.forEach(n => {
+      const cy = f1(ctr(n)), sub = n.sub ? `<tspan class="nl-sub" dx="5">${esc(n.sub)}</tspan>` : '';
+      const cls = `nl${n.co ? ' co' : ''}${n.bold ? ' b' : ''}`;
+      if (n.col === 0) {
+        Tx.push(`<text class="${cls} ${o.lc0}" x="${f1(n.x - 8)}" y="${cy}" dy="${n.sub2 ? '-.2em' : '.35em'}" text-anchor="end" data-n="${n.i}">${esc(n.name)}${sub}</text>`);
+        if (n.sub2) Tx.push(`<text class="nl nl-sub" x="${f1(n.x - 8)}" y="${cy}" dy="1.2em" text-anchor="end" data-n="${n.i}">${esc(n.sub2)}</text>`);
+      } else if (n.col === nc - 1) {
+        Tx.push(`<text class="${cls} nl-tgt" x="${f1(n.x + o.nodeW + 7)}" y="${cy}" dy=".35em" data-n="${n.i}">${esc(n.name)}${sub}</text>`);
+      } else {
+        Tx.push(`<text class="${cls} nl-mid" x="${f1(n.x + o.nodeW + 5)}" y="${cy}" dy=".35em" data-n="${n.i}">${esc(n.name)}${sub}</text>`);
+      }
+    });
+    const Hd = o.heads.map((h, c) => h ? `<text class="sk-hd" x="${f1(c === 0 ? xs[c] + o.nodeW : xs[c])}" y="${o.mt - 18}" text-anchor="${c === 0 ? 'end' : 'start'}">${esc(h)}</text>` : '');
+    cols.forEach(col => col.forEach((n, k) => { if (k && gk(n) !== gk(col[k - 1]) && o.gLabels[gk(n)]) Hd.push(`<text class="sk-grp" x="${f1(n.x)}" y="${f1(n.y - 11)}">${esc(o.gLabels[gk(n)])}</text>`); }));
+    return `<svg class="sankey sk" viewBox="0 0 ${o.W} ${f1(bot + o.mb)}" role="img" aria-label="${esc(o.label)}">${Hd.join('')}<g>${P.join('')}</g><g>${R.join('')}</g><g>${Tx.join('')}</g></svg>`;
+  }
+
+  // 交互：悬停高亮整条投资链；点资方固定高亮；点公司跳到榜单（触屏先点一下高亮，再点一下跳转）
+  function wireSankey(svg, g) {
+    const lkEl = [], ndEl = g.nodes.map(() => []);
+    $$('[data-l]', svg).forEach(e => { lkEl[+e.dataset.l] = e; });
+    $$('[data-n]', svg).forEach(e => { ndEl[+e.dataset.n].push(e); });
+    let pin = null, cur = null, ptype = 'mouse';
+    const clear = () => { svg.classList.remove('focus'); $$('.on', svg).forEach(x => x.classList.remove('on')); };
+    const trace = n => {
+      const ns = new Set([n.i]), ls = new Set();
+      const walk = (m, fwd) => (fwd ? m.outs : m.ins).forEach(l => { if (ls.has(l)) return; ls.add(l); const k = fwd ? l.T : l.S; ns.add(k.i); walk(k, fwd); });
+      walk(n, true); walk(n, false);
+      return [ns, ls];
+    };
+    const mark = ([ns, ls]) => { clear(); svg.classList.add('focus'); ls.forEach(l => lkEl[l.i].classList.add('on')); ns.forEach(k => ndEl[k].forEach(e => e.classList.add('on'))); };
+    const focusOf = h => h.n ? trace(h.n) : [new Set([h.l.S.i, h.l.T.i]), new Set([h.l])];
+    const hit = e => {
+      const t = e.target.closest('[data-n],[data-l]'); if (!t) return null;
+      return t.dataset.n != null ? { n: g.nodes[+t.dataset.n], k: 'n' + t.dataset.n } : { l: g.links[+t.dataset.l], k: 'l' + t.dataset.l };
+    };
+    const tipOf = h => h.n ? h.n.tip : h.l.tip;
+    const rest = () => { cur = null; if (pin) mark(trace(pin)); else clear(); };
+    svg.addEventListener('pointerdown', e => { ptype = e.pointerType || 'mouse'; });
+    svg.addEventListener('pointermove', e => {
+      if (e.pointerType && e.pointerType !== 'mouse') return;
+      ptype = 'mouse';
+      const h = hit(e);
+      if (!h) { if (cur) { rest(); hideTip(); } return; }
+      if (h.k !== cur) { cur = h.k; mark(focusOf(h)); }
+      showTip(tipOf(h), e.clientX, e.clientY);
+    });
+    svg.addEventListener('pointerleave', e => { if (e.pointerType && e.pointerType !== 'mouse') return; rest(); hideTip(); });
+    svg.addEventListener('click', e => {
+      const h = hit(e);
+      if (h && h.n) {
+        if (h.n.co && (ptype === 'mouse' || pin === h.n)) { pin = null; rest(); hideTip(); jump(h.n.co); return; }
+        pin = pin === h.n ? null : h.n;
+        if (pin) { cur = null; mark(trace(pin)); showTip(h.n.tip, e.clientX, e.clientY); } else { rest(); hideTip(); }
+        return;
+      }
+      if (h && h.l && ptype !== 'mouse') { pin = null; mark(focusOf(h)); showTip(h.l.tip, e.clientX, e.clientY); return; }
+      pin = null; rest(); hideTip();
+    });
+  }
+  const drawSankey = (host, g) => { host.innerHTML = sankeySVG(g); wireSankey($('svg', host), g); };
+  addEventListener('scroll', () => { if (tip.classList.contains('show')) hideTip(); }, { passive: true });
+
+  // NeoLab 节点：图里连到它的资方
+  const coNode = (c, col, ctxName, sub) => ({ id: 'c:' + c.id, col, name: c.cn, sub: sub != null ? sub : valShort(c), cls: 'tk-' + c.track, co: c.id, ctxName, c });
+  const coTipIn = n => coTip(n.c) + (n.ins.length ? `${hr}${n.ctxName}：${[...new Set(n.ins.map(l => l.S.key || l.S.name))].map(x => esc(x) + (isLead(n.c, x) ? '（领投）' : '')).join('、')}</div>` : '') + hint;
+
+  $('#cap-intro').textContent = `${nInv} 家资方投了榜单里的 ${funded.length} 家公司。拆成三个问题看：大模型公司的金主还投了谁，中国五大 VC 都投了谁，每条赛道是谁在投。鼠标放到图里任意一个名字上，和它相连的整条投资链会亮起来；点公司名跳到榜单。`;
+
+  // 专题 1：大模型的金主还投了谁（左：大模型公司 → 中：它们的资方 → 右：这些资方投的 NeoLab）
+  {
+    const L5 = [['moonshot', '月之暗面 Kimi'], ['deepseek', 'DeepSeek'], ['zhipu', '智谱 GLM'], ['minimax', 'MiniMax'], ['stepfun', '阶跃星辰 StepFun']];
+    const nodes = [], links = [], mids = new Map(), cos = new Map();
+    const midNode = (key, extra = {}) => { if (!mids.has(key)) mids.set(key, Object.assign({ id: 'i:' + key, col: 1, key, name: key, sub: neoOf(key).length + ' 家', cls: 'it-' + itype(key) }, extra)); return mids.get(key); };
+    const restOf = {};
+    L5.forEach(([id, label]) => {
+      const l = llmById[id];
+      const ov = l.investors.filter(([n]) => neoOf(n).length);
+      const rest = restOf[id] = l.investors.filter(([n]) => !neoOf(n).length).map(x => x[0]);
+      const reach = new Set(ov.flatMap(([n]) => neoOf(n)));
+      nodes.push({ id: 'l:' + id, col: 0, name: label, sub2: llmVal(l), cls: 'it-llm',
+        tip: `<b>${esc(label)}</b>${label.includes(l.cn) ? '' : ` <span style="color:var(--ink-3)">${esc(l.cn)}</span>`}<div style="color:var(--ink-2)">${esc(l.status)}</div>
+          <div class="row" style="margin-top:4px"><span>资方</span><span>${l.investors.length} 家</span></div>
+          <div class="row"><span>其中也投了 NeoLab</span><span>${ov.length} 家</span></div>
+          <div class="row"><span>这些资方投的 NeoLab</span><span>${reach.size} 家</span></div>
+          ${rest.length ? `${hr}没投 NeoLab 的资方：${rest.map(esc).join('、')}</div>` : ''}` });
+      ov.forEach(([n, ld]) => { midNode(n); links.push({ s: 'l:' + id, t: 'i:' + n, cls: 'it-' + itype(n), tip: `<b>${esc(n)}</b> 投了 ${esc(label)}${ld ? '（领投）' : ''}` }); });
+    });
+    const dsCos = neoOf('DeepSeek');
+    if (dsCos.length) {
+      midNode('DeepSeek', { name: 'DeepSeek 自己', sub: '拟领投', cls: 'it-llm', self: true,
+        tip: `<b>DeepSeek 自己也下场了</b><div style="color:var(--ink-2)">据彭博报道，DeepSeek 拟领投 ${cnList(dsCos)} 的种子轮，交易尚未敲定。</div>` });
+      links.push({ s: 'l:deepseek', t: 'i:DeepSeek', cls: 'it-llm tbd', tip: 'DeepSeek 拟自己出手（彭博报道，未敲定）' });
+    }
+    const midArr = [...mids.values()].sort((a, b) => neoOf(b.key).length - neoOf(a.key).length);
+    midArr.forEach(m => {
+      if (!m.tip) m.tip = invTipHtml(m.key);
+      neoOf(m.key).forEach(cid => {
+        const c = byId[cid];
+        if (!cos.has(cid)) cos.set(cid, coNode(c, 2, '图里连到它的资方'));
+        links.push({ s: m.id, t: 'c:' + cid, cls: 'tk-' + c.track + (m.self ? ' tbd' : ''), tip: m.self ? `DeepSeek 拟领投 ${esc(c.cn)} 种子轮（彭博报道，未敲定）` : `<b>${esc(m.key)}</b> 投了 ${esc(c.cn)}${isLead(c, m.key) ? '（领投）' : ''}` });
+      });
+    });
+    const coArr = [...cos.values()].sort((a, b) => a.c.rank - b.c.rank);
+    coArr.forEach(n => { n.ctxName = '图里连到它的资方'; const k = ['pragmatik', 'unipat', 'naive'].indexOf(n.c.id); if (k >= 0) n.fix = k; });
+    const g = { nodes: [...nodes, ...midArr, ...coArr], links, opt: { W: 1000, unit: 14, pad: 7, ml: 168, mr: 200, xr: [0, 0.44, 1], heads: ['大模型公司', '它们的资方（也投了 NeoLab 的）', '这些资方投的 NeoLab'], label: '五家大模型公司的资方还投了哪些 NeoLab' } };
+    drawSankey($('#sk-llm'), g);
+    coArr.forEach(n => { n.tip = coTipIn(n); });
+
+    const real = midArr.filter(m => !m.self);
+    const reached = new Set(links.filter(l => l.t.startsWith('c:')).map(l => l.t));
+    const all5 = real.filter(m => L5.every(([id]) => llmById[id].investors.some(([x]) => x === m.key)));
+    const topM = real[0];
+    $('#cp-llm-take').innerHTML = `这五家大模型公司的资方里，有 <b>${real.length} 家</b>也投了榜单上的 NeoLab，一共投中 <b>${reached.size} 家</b>（榜单共 ${C.length} 家）。` +
+      (all5.length ? `${all5.map(m => `<b>${esc(m.key)}</b>`).join('、')}五家大模型全投了，NeoLab 投了 ${neoOf(all5[0].key).length} 家；` : '') +
+      `投 NeoLab 最多的是<b>${esc(topM.key)}</b>，${neoOf(topM.key).length} 家。`;
+    $('#cp-llm-note').innerHTML = '图里只画出也投了 NeoLab 的资方。其余资方：' +
+      L5.map(([id, label]) => restOf[id].length ? `${esc(label)}（${restOf[id].map(esc).join('、')}）` : '').filter(Boolean).join('；') +
+      (dsCos.length ? `。浅色线是 DeepSeek 拟领投 ${cnList(dsCos)} 种子轮，据彭博报道，交易尚未敲定。` : '。');
+  }
+
+  // 专题 2：中国五大 VC 都投了谁（左：五大 VC → 右：NeoLab，下方灰色是它们投的大模型公司）
+  {
+    const VC5 = [
+      ['红杉中国', '清科 2025 私募股权投资机构 50 强第 1；界面 2025 中国顶级风险投资机构第 2'],
+      ['IDG 资本', '清科 2025 创业投资机构 50 强第 1；界面第 1'],
+      ['深创投', '清科 2025 创业投资机构 50 强第 2；界面第 3'],
+      ['启明创投', '清科 2025 创业投资机构 50 强第 3；界面第 6'],
+      ['经纬创投', '界面 2025 中国顶级风险投资机构第 5；清科 2025 创业投资机构 50 强第 10']
+    ];
+    const nodes = [], links = [], cos = new Map(), lls = new Map();
+    VC5.forEach(([n, why]) => {
+      const neo = neoOf(n), llm = llmOf(n);
+      nodes.push({ id: 'i:' + n, col: 0, key: n, name: n, sub2: `NeoLab ${neo.length} 家 · 大模型 ${llm.length} 家`, cls: 'it-' + itype(n),
+        tip: invTipHtml(n, `${hr}为什么算五大：${esc(why)}</div>`) });
+      neo.forEach(cid => { const c = byId[cid]; if (!cos.has(cid)) cos.set(cid, coNode(c, 1, '五大 VC 里投了它的')); links.push({ s: 'i:' + n, t: 'c:' + cid, cls: 'tk-' + c.track, tip: `<b>${esc(n)}</b> 投了 ${esc(c.cn)}${isLead(c, n) ? '（领投）' : ''}` }); });
+      llm.forEach(lid => {
+        const l = llmById[lid], ld = l.investors.some(([x, f]) => x === n && f);
+        if (!lls.has(lid)) lls.set(lid, { id: 'm:' + lid, col: 1, grp: 1, name: l.cn, sub: llmVal(l), cls: 'it-llm', lid });
+        links.push({ s: 'i:' + n, t: 'm:' + lid, cls: 'it-llm ref', tip: `<b>${esc(n)}</b> 投了 ${esc(l.cn)}${ld ? '（领投）' : ''}` });
+      });
+    });
+    const coArr = [...cos.values()].sort((a, b) => a.c.rank - b.c.rank);
+    coArr.forEach(n => { const k = ['pragmatik', 'unipat', 'naive'].indexOf(n.c.id); if (k >= 0) n.fix = k; });
+    const llArr = [...lls.values()];
+    const g = { nodes: [...nodes, ...coArr, ...llArr], links, opt: { W: 1000, unit: 16, pad: 7, ml: 190, mr: 250, heads: ['五大 VC', '它们投的 NeoLab'], gLabels: { 1: '对照：它们投的大模型公司' }, label: '中国五大 VC 投了哪些 NeoLab' } };
+    drawSankey($('#sk-vc'), g);
+    coArr.forEach(n => { n.tip = coTipIn(n); });
+    llArr.forEach(n => {
+      const l = llmById[n.lid];
+      n.tip = `<b>${esc(l.cn)}</b> <span style="color:var(--ink-3)">大模型公司</span><div style="color:var(--ink-2)">${esc(l.status)}</div>${hr}五大 VC 里投了它的：${n.ins.map(x => esc(x.S.key) + (l.investors.some(([y, f]) => y === x.S.key && f) ? '（领投）' : '')).join('、')}</div>`;
+    });
+
+    const counts = VC5.map(([n]) => [n, neoOf(n).length]).sort((a, b) => b[1] - a[1]);
+    const zero = counts.filter(x => !x[1]).map(x => x[0]);
+    const clash = coArr.filter(n => n.ins.length >= 2);
+    $('#cp-vc-take').innerHTML = `五家一共投了 <b>${coArr.length} 家</b> NeoLab。<b>${esc(counts[0][0])}</b>投得最多，${counts[0][1]} 家。` +
+      (zero.length ? `${zero.map(n => `<b>${esc(n)}</b>`).join('、')}一家都没投，钱放在了${llmList(llmOf(zero[0]))}这样的大模型公司。` : '') +
+      (clash.length ? `被两家以上同时投的有 ${clash.length} 家：${clash.sort((a, b) => b.ins.length - a.ins.length).map(n => esc(n.name) + (n.ins.length >= 3 ? `（${n.ins.length} 家）` : '')).join('、')}。` : '五家之间没有撞车。');
+    const hh = '高瓴', hhNeo = neoOf(hh);
+    $('#cp-vc-note').innerHTML = `五大 VC 怎么定的：看两份 2025 年度风险投资榜单。界面新闻《中国顶级风险投资机构》前五是 IDG 资本、红杉中国、深创投、金沙江创投、经纬创投；清科《中国创业投资机构 50 强》前三是 IDG 资本、深创投、启明创投，经纬创投排第 10，红杉中国被清科归入私募股权榜（第 1）。金沙江创投不在清科前 10，所以换成清科第 3、界面第 6 的启明创投。` +
+      (hhNeo.length ? `${hh}在清科也算私募股权机构（第 2），没有计入；它投了 ${hhNeo.length} 家 NeoLab：${cnList(hhNeo)}。` : '') +
+      `<div class="sk-src">来源：<a href="https://news.pedaily.cn/202512/559270.shtml" target="_blank" rel="noopener">清科 2025 中国股权投资年度排名</a> · <a href="https://news.pedaily.cn/202512/559274.shtml" target="_blank" rel="noopener">清科 2025 创业投资机构 50 强</a> · <a href="https://finance.sina.com.cn/jjxw/2025-12-23/doc-inhctxhn8508101.shtml" target="_blank" rel="noopener">界面新闻 2025 中国顶级风险投资机构</a></div>`;
+  }
+
+  // 专题 3：每条赛道是谁在投（每条赛道一张桑基，默认收起，点开才画）
+  {
+    const trk = DATA.tracks.map(t => {
+      const cs = C.filter(c => c.track === t.id).sort((a, b) => b.investors.length - a.investors.length || a.rank - b.rank);
+      const cnt = {}; cs.forEach(c => c.investors.forEach(([n]) => { cnt[n] = (cnt[n] || 0) + 1; }));
+      const invs = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a] || neoOf(b).length - neoOf(a).length);
+      const deals = cs.reduce((a, c) => a + c.investors.length, 0);
+      const corp = cs.reduce((a, c) => a + c.investors.filter(([n]) => itype(n) === 'corp').length, 0);
+      return { t, cs, cnt, invs, deals, corp };
+    });
+    const takeOf = x => {
+      if (!x.deals) return '资方都还没公开';
+      const k = Math.max(...Object.values(x.cnt));
+      if (k < 2) return '每家资方都只投了 1 家，还没人押第二家';
+      const lead = x.invs.filter(n => x.cnt[n] === k);
+      if (lead.length > 3) return `${lead.slice(0, 3).map(n => `<b>${esc(n)}</b>`).join('、')}等 ${lead.length} 家资方各投了 ${k} 家`;
+      return `${lead.map(n => `<b>${esc(n)}</b>`).join('、')}${lead.length > 1 ? '各' : ''}投了 ${k} 家，押得最重`;
+    };
+    $('#sk-trk').innerHTML = trk.map(x => `<details class="sk-tk tk-${x.t.id}" data-t="${x.t.id}">
+      <summary><span class="tn">${esc(x.t.name)}</span><span class="ts">${takeOf(x)}</span><span class="tc">${x.cs.length} 家公司 · ${x.invs.length} 家资方</span><span class="chev" aria-hidden="true"></span></summary>
+      <div class="sk-body"><div class="chart-scroll"></div></div>
+    </details>`).join('');
+    const drawTrack = det => {
+      if (det.dataset.drawn) return;
+      const x = trk.find(y => y.t.id === det.dataset.t);
+      const nodes = x.invs.map(n => ({ id: 'i:' + n, col: 0, key: n, name: n, sub: x.cnt[n] > 1 ? '×' + x.cnt[n] : '', bold: x.cnt[n] > 1, cls: 'it-' + itype(n), tip: invTipHtml(n) }));
+      const cos = x.cs.map(c => coNode(c, 1, '资方', c.investors.length ? `${c.investors.length} 家资方${c.val != null ? ' · ' + valShort(c) : ''}` : '资方未披露'));
+      const links = x.cs.flatMap(c => c.investors.map(([n, ld]) => ({ s: 'i:' + n, t: 'c:' + c.id, cls: 'it-' + itype(n), tip: `<b>${esc(n)}</b> 投了 ${esc(c.cn)}${ld ? '（领投）' : ''}` })));
+      const g = { nodes: [...nodes, ...cos], links, opt: { W: 1000, unit: 13, pad: 5, mt: 36, ml: 210, mr: 280, lc0: 'nl-inv', heads: ['资方', x.t.name + ' 的公司'], label: x.t.name + '赛道的资方' } };
+      drawSankey($('.chart-scroll', det), g);
+      cos.forEach(n => { n.tip = coTipIn(n); });
+      det.dataset.drawn = '1';
+    };
+    const allBtn = $('#sk-all'), dets = $$('#sk-trk details');
+    const syncAll = () => { const all = dets.every(d => d.open); allBtn.textContent = all ? '全部收起' : '全部展开'; allBtn.setAttribute('aria-expanded', String(all)); };
+    dets.forEach(d => d.addEventListener('toggle', () => { if (d.open) drawTrack(d); syncAll(); }));
+    allBtn.addEventListener('click', () => { const open = !dets.every(d => d.open); dets.forEach(d => { d.open = open; if (open) drawTrack(d); }); syncAll(); });
+
+    const most = [...trk].sort((a, b) => b.invs.length - a.invs.length)[0];
+    const corpTop = trk.filter(x => x.deals >= 5).sort((a, b) => b.corp / b.deals - a.corp / a.deals)[0];
+    const heavy = trk.map(x => ({ x, k: x.invs.filter(n => x.cnt[n] > 1) })).filter(y => y.k.length).sort((a, b) => b.k.length - a.k.length)[0];
+    const corpPct = corpTop ? Math.round(corpTop.corp / corpTop.deals * 100) : 0;
+    $('#cp-trk-take').innerHTML = `资方最多的是<b>${esc(most.t.name)}</b>：${most.cs.length} 家公司背后有 ${most.invs.length} 家资方` +
+      (corpTop ? (corpTop === most ? `，约 ${corpPct}% 的投资来自大厂与产业资本，比例也是各赛道最高。` : `。大厂与产业资本占比最高的是<b>${esc(corpTop.t.name)}</b>，约 ${corpPct}%。`) : '。') +
+      (heavy ? `在同一条赛道里投了不止一家的资方，<b>${esc(heavy.x.t.name)}</b>${/[A-Za-z]$/.test(heavy.x.t.name) ? ' ' : ''}最多，有 ${heavy.k.length} 家：${heavy.k.map(esc).join('、')}。` : '');
+  }
+
+  /* 赛道详解 */
+  const fmtVal = c => c.val == null ? '估值未公开' : (c.valFloor ? '≥' : '') + yi(c.val) + '美元';
+  $('#trk').innerHTML = DATA.camps.map(cp => {
+    const tks = DATA.tracks.filter(t => t.camp === cp.name);
+    const nCo = C.filter(c => tks.some(t => t.id === c.track)).length;
+    return `<div class="trk-camp"><header><h3>${esc(cp.name)}</h3><span>${esc(cp.desc)}</span><em>${tks.length} 个赛道 · ${nCo} 家</em></header>${tks.map(t => {
+      const cs = C.filter(c => c.track === t.id);
+      const vs = cs.filter(c => c.val != null), sum = vs.reduce((n, c) => n + c.val, 0), floor = vs.some(c => c.valFloor);
+      const typ = cs.filter(c => c.verdict === '典型').length;
+      return `<article class="tcard tk-${t.id}">
+        <div><h4>${esc(t.name)}</h4><div class="trk-stats">
+          <div><b>${cs.length}</b>家公司</div>
+          <div>${vs.length ? `<b>${floor ? '≥' : ''}${yi(sum).replace(' 亿', '')}</b>亿美元已披露估值` : '<b>—</b>估值都未公开'}</div>
+          <div><b>${typ}</b>家典型 NeoLab</div></div></div>
+        <div class="trk-body"><h5>在做什么</h5><p>${esc(t.plain)}</p><h5>打个比方</h5><p class="an">${esc(t.analogy)}</p><div class="trk-note"><b>看点</b>${esc(t.note)}</div></div>
+        <div><h5>榜单里的公司</h5><div class="trk-cos">${cs.map(c => `<button type="button" class="trk-co" data-id="${c.id}"><span class="nm">${esc(c.cn)}</span><span class="v">${fmtVal(c)}</span></button>`).join('')}</div></div>
+      </article>`;
+    }).join('')}</div>`;
+  }).join('');
+  document.querySelectorAll('#trk .trk-co').forEach(b => b.addEventListener('click', () => jump(b.dataset.id)));
+
+  /* 技术水平评分细则 */
+  $('#rubric').innerHTML = DATA.rubric.map(d => {
+    const rows = d.bands.map(([sc, txt]) => {
+      const [lo, hi] = sc.includes('–') ? sc.split('–').map(Number) : [Number(sc), Number(sc)];
+      const hit = C.filter(c => c.tech[d.k] >= lo && c.tech[d.k] <= hi).sort((a, b) => b.tech[d.k] - a.tech[d.k] || a.rank - b.rank);
+      const n = hit.length;
+      return `<div class="rb-row"><span class="sc">${sc}</span><span>${esc(txt)}</span><span class="ct"${n ? ` tabindex="0" data-k="${d.k}" data-lo="${lo}" data-hi="${hi}" aria-label="${esc(d.name)} ${sc} 分：${hit.map(c => esc(c.cn)).join('、')}"` : ''}>${n ? `<i style="width:${n * 3}px"></i>` : ''}${n} 家</span></div>`;
+    }).join('');
+    return `<div class="rb"><h4>${esc(d.name)}<span>满分 ${d.max}</span></h4><p class="ask">${esc(d.ask)}</p>${rows}</div>`;
+  }).join('');
+  const rbTip = el => {
+    const d = DATA.rubric.find(r => r.k === el.dataset.k), lo = +el.dataset.lo, hi = +el.dataset.hi;
+    const hit = C.filter(c => c.tech[d.k] >= lo && c.tech[d.k] <= hi).sort((a, b) => b.tech[d.k] - a.tech[d.k] || a.rank - b.rank);
+    return `<b>${esc(d.name)} ${lo === hi ? lo : lo + '–' + hi} 分 · ${hit.length} 家</b>` +
+      hit.map(c => `<div class="row"><span style="font-family:var(--f-sans)"><i class="sw tk-${c.track}" style="display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;vertical-align:1px"></i>${esc(c.cn)}</span><span>${c.tech[d.k]}</span></div>`).join('');
+  };
+  document.querySelectorAll('#rubric .ct[data-k]').forEach(el => {
+    el.addEventListener('mouseenter', e => showTip(rbTip(el), e.clientX, e.clientY));
+    el.addEventListener('mousemove', e => showTip(rbTip(el), e.clientX, e.clientY));
+    el.addEventListener('mouseleave', () => hideTip());
+    el.addEventListener('focus', () => { const r = el.getBoundingClientRect(); showTip(rbTip(el), r.left, r.bottom); });
+    el.addEventListener('blur', () => hideTip());
+    el.addEventListener('click', () => { const r = el.getBoundingClientRect(); showTip(rbTip(el), r.left, r.bottom); });
+  });
+
+  /* AI4AI 矩阵 */
+  (() => {
+    const A = DATA.ai4ai;
+    const cell = (x, who, k) => x ? `<button type="button" class="ai-dot ${x.v}" data-who="${esc(who)}" data-k="${esc(k)}" aria-label="${esc(who)} · ${esc(k)}：查看说明" title="点击查看"></button>` : '';
+    const cnt = r => A.cols.filter(k => r.cells[k]).length;
+    const rows = A.rows.map(r => ({ ...r, c: C.find(c => c.id === r.id) })).filter(r => r.c).sort((a, b) => cnt(b) - cnt(a) || a.c.rank - b.c.rank);
+    $('#ai4').innerHTML = `<thead><tr><th>公司</th>${A.cols.map(k => `<th>${esc(k)}</th>`).join('')}<th>证据等级</th></tr></thead><tbody>` +
+      `<tr class="sep"><td colspan="${A.cols.length + 2}">榜单公司</td></tr>` +
+      rows.map(r => `<tr class="tk-${r.c.track}"><td class="nm"><b><span class="sw"></span>${esc(r.c.cn)}</b><small>${esc(T[r.c.track].name)}</small></td>${A.cols.map(k => `<td>${cell(r.cells[k], r.c.cn, k)}</td>`).join('')}<td><span class="grade g-${r.c.tech.grade}">${r.c.tech.grade}</span></td></tr>`).join('') +
+      `<tr class="sep"><td colspan="${A.cols.length + 2}">参照：大厂与大模型公司</td></tr>` +
+      A.refs.map(r => `<tr class="aref"><td class="nm"><b>${esc(r.name)}</b><small>${esc(r.what)}</small></td>${A.cols.map(k => `<td>${cell(r.cells[k], r.name, k)}</td>`).join('')}<td>—</td></tr>`).join('') + '</tbody>';
+    const pop = document.createElement('div');
+    pop.className = 'aipop'; pop.id = 'aipop'; pop.setAttribute('role', 'dialog'); pop.hidden = true;
+    document.body.appendChild(pop);
+    const find = (who, k) => {
+      const r = A.rows.find(x => (C.find(c => c.id === x.id) || {}).cn === who) || A.refs.find(x => x.name === who);
+      return r && r.cells[k];
+    };
+    let cur = null;
+    const close = () => { pop.hidden = true; if (cur) cur.classList.remove('on'); cur = null; };
+    document.getElementById('ai4').addEventListener('click', e => {
+      const b = e.target.closest('.ai-dot'); if (!b) return;
+      e.stopPropagation();
+      if (cur === b) { close(); return; }
+      if (cur) cur.classList.remove('on');
+      const x = find(b.dataset.who, b.dataset.k); if (!x) return;
+      pop.innerHTML = `<button type="button" class="x" aria-label="关闭">×</button><h6>${esc(b.dataset.who)} · ${esc(b.dataset.k)}<span>${x.v === 'y' ? '已有公开成果' : '公司自述或规划'}</span></h6><p>${esc(x.note)}</p>${x.facts && x.facts.length ? `<ul>${x.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)} ↗</a>` : '<em>暂无可公开访问的链接</em>'}`;
+      pop.hidden = false; cur = b; b.classList.add('on');
+      const r = b.getBoundingClientRect(), w = pop.offsetWidth, h = pop.offsetHeight;
+      let left = r.left + scrollX + r.width / 2 - w / 2;
+      left = Math.max(scrollX + 12, Math.min(left, scrollX + document.documentElement.clientWidth - w - 12));
+      let top = r.bottom + scrollY + 10;
+      if (r.bottom + h + 20 > innerHeight) top = r.top + scrollY - h - 10;
+      pop.style.left = left + 'px'; pop.style.top = top + 'px';
+      pop.querySelector('.x').focus({ preventScroll: true });
+    });
+    pop.addEventListener('click', e => { if (e.target.closest('.x')) close(); e.stopPropagation(); });
+    document.addEventListener('click', () => { if (!pop.hidden) close(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !pop.hidden) { const b = cur; close(); if (b) b.focus(); } });
+  })();
+
+  /* 开源模型卡片 */
+  (() => {
+    const L = DATA.openModels.map(m => ({ ...m, c: C.find(c => c.id === m.id) })).filter(m => m.c);
+    $('#om-intro').textContent = `榜单里有 ${L.length} 家公司以公司名义开放了模型或核心系统，下面是各自开源的内容和下载入口。`;
+    $('#om').innerHTML = L.map(m => `<article class="om tk-${m.c.track}">
+      <div class="co2"><i></i>${esc(m.c.cn)} · ${esc(T[m.c.track].name)}</div>
+      <h4>${esc(m.model)}</h4>
+      <div class="specs">${m.specs.map(x => `<span>${esc(x)}</span>`).join('')}</div>
+      <p>${esc(m.desc)}</p>
+      <ul>${m.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
+      <div class="lk">${m.links.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join('')}</div>
+    </article>`).join('');
+  })();
+
+  /* 方法、观察、参照 */
+  $('#inclusion').innerHTML = meta.inclusion.map(rule => `<li>${esc(rule)}</li>`).join('');
+  $('.rsi-lv').innerHTML = Object.entries(meta.rsi.levels).map(([key, level]) =>
+    `<li><b>${esc(key)} ${esc(level.name)}</b>：${esc(level.definition)}</li>`).join('');
+  $('#valuation').textContent = meta.valuation.summary;
+  $('#verdict-list').innerHTML = '<dl class="kv">' + DATA.verdicts.map(v => { const hit = C.filter(c => c.verdict === v.id); return `<dt>${meter(v.level)} ${v.id}</dt><dd>${esc(v.desc)}<span class="vct" tabindex="0" data-v="${v.id}" aria-label="${v.id}：${hit.map(c => esc(c.cn)).join('、')}">（${hit.length} 家）</span></dd>`; }).join('') + '</dl>';
+  const vTip = el => { const hit = C.filter(c => c.verdict === el.dataset.v); return `<b>判为“${esc(el.dataset.v)}”的 ${hit.length} 家</b>` + hit.map(c => `<div class="row"><span style="font-family:var(--f-sans)"><i class="sw tk-${c.track}" style="display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;vertical-align:1px"></i>${esc(c.cn)}</span><span style="font-family:var(--f-sans)">${esc(T[c.track].short)}</span></div>`).join(''); };
+  document.querySelectorAll('#verdict-list .vct').forEach(el => {
+    el.addEventListener('mouseenter', e => showTip(vTip(el), e.clientX, e.clientY));
+    el.addEventListener('mousemove', e => showTip(vTip(el), e.clientX, e.clientY));
+    el.addEventListener('mouseleave', () => hideTip());
+    el.addEventListener('focus', () => { const r = el.getBoundingClientRect(); showTip(vTip(el), r.left, r.bottom); });
+    el.addEventListener('blur', () => hideTip());
+    el.addEventListener('click', () => { const r = el.getBoundingClientRect(); showTip(vTip(el), r.left, r.bottom); });
+  });
+  $('#llm-ref').innerHTML = '<thead><tr><th>公司</th><th>城市 · 成立</th><th>资本状态</th><th>主要资方</th><th>与 NeoLab 的关系 / AI4AI 动作</th></tr></thead><tbody>' +
+    DATA.llm.map(l => `<tr><td>${esc(l.cn)}<div style="font-weight:400;color:var(--ink-3);font-size:12px">${esc(l.en)}</div></td><td>${esc(l.city)} · ${esc(l.founded)}</td><td>${esc(l.status)}</td><td>${l.investors.map(([n, x]) => x ? `<b>${esc(n)}</b>` : esc(n)).join('、')}</td><td>${esc(l.relation)}</td></tr>`).join('') + '</tbody>';
+});
+</script>
+
+</body></html>

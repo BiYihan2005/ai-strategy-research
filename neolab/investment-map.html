@@ -1,0 +1,247 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中国 NeoLab 投资图谱</title><style>
+:root{--paper:#f6f6f1;--white:#fdfdfa;--ink:#1b302b;--mute:#566c64;--rule:#d2dbd2;--green:#16715a;--gold:#a66a22;--blue:#4a7892;--purple:#766496;--serif:"Songti SC","STSong","Noto Serif CJK SC",serif;--ui:"Inter","PingFang SC","Microsoft YaHei",Arial,sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:14px var(--ui);-webkit-font-smoothing:antialiased}button,input{font:inherit;color:inherit}button,summary{cursor:pointer}button{background:none;border:none}button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid #118063;outline-offset:3px}header{height:57px;padding:0 clamp(18px,3.1vw,62px);border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;align-items:center;background:#fcfcf7}.brand,.edition,.titleline,.metrics,.metric,.bar,.switch,.searchbox,.panelhead,.item,.key,.foot,.actions,.tag,.legend,.related,.back{display:flex;align-items:center}.brand{gap:10px;font:600 20px Georgia,serif;letter-spacing:-.6px}.edition,.micro,.rankno,.statnum,.num,.zoompct{font-family:"SFMono-Regular",Consolas,monospace;font-variant-numeric:tabular-nums}.edition{font-size:11px;gap:10px;color:var(--mute)}.edition:before{content:'';width:7px;height:7px;border-radius:50%;background:var(--green)}main{max-width:1920px;margin:auto;padding:0 clamp(14px,2.8vw,56px) 22px}.titleline{justify-content:space-between;gap:22px;padding:30px 0 24px}h1{font:650 clamp(30px,3.1vw,58px)/1.2 var(--serif);letter-spacing:-1.6px;margin:0}.subtitle{margin:8px 0 0;color:var(--mute);font-size:13px;line-height:1.6}.metrics{gap:24px}.metric{align-items:flex-start;gap:6px;flex-direction:column;padding-left:20px;border-left:1px solid var(--rule)}.statnum{font-size:26px;line-height:1;letter-spacing:-1.5px}.statlabel{color:var(--mute);font-size:11px;white-space:nowrap}.layout{display:grid;grid-template-columns:minmax(0,1fr) 290px;border:1px solid #c7d2c8;border-radius:14px;overflow:hidden;background:var(--white);box-shadow:0 5px 22px #30463309}.graphcol{display:flex;flex-direction:column;min-width:0}.bar{min-height:57px;justify-content:space-between;gap:8px;padding:9px 14px;border-bottom:1px solid var(--rule);background:#fdfdf9;flex-wrap:wrap}.switch{background:#eff2ec;border:1px solid #dce2d9;border-radius:8px;padding:3px;gap:2px}.switch button{border-radius:5px;font-size:12px;padding:6px 12px;white-space:nowrap;color:#53655d}.switch button.on{background:#214c3d;color:white;box-shadow:0 1px 3px #234f3520}.actions{gap:8px}.searchbox{position:relative;border:1px solid var(--rule);border-radius:7px;gap:8px;padding:6px 9px;background:white}.searchbox input{border:none;background:none;outline:none;width:112px;font-size:12px}.searchbox input:focus{outline:none}.iconbtn{height:30px;width:32px;display:grid;place-items:center;border:1px solid var(--rule);border-radius:6px;background:var(--white);font-size:18px}.iconbtn:hover,.tool:hover,.back:hover{background:#eaf0e8}.hits{position:absolute;top:36px;right:0;width:240px;max-height:310px;overflow:auto;z-index:20;background:#fffffa;border:1px solid var(--rule);border-radius:8px;box-shadow:0 8px 24px #22392b27}.hits:empty{display:none}.hits button{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;width:100%;text-align:left}.hits button:hover{background:#edf3ed}.hits small{color:var(--mute)}.canvas{position:relative;flex:1;min-height:490px;height:clamp(500px,65vh,850px);background-color:#fafbf6;background-image:radial-gradient(#becbc056 .8px,transparent .95px);background-size:13px 13px;overflow:hidden}.canvas>svg{position:absolute;inset:0;width:100%;height:100%;touch-action:none;user-select:none;cursor:grab}.canvas>svg:active{cursor:grabbing}.canvas text{font-family:var(--ui)}.orbit{fill:none;stroke:#becdc0;stroke-width:1;stroke-dasharray:3 6;pointer-events:none}.node{cursor:pointer;transition:opacity .14s}.node .disc{fill:#fffffd;stroke-width:1.7}.node text.label{font-size:14px;font-weight:560;text-anchor:middle;paint-order:stroke;stroke:#fafbf7;stroke-width:5;stroke-linejoin:round;fill:#203730}.node.model text.label{font-size:19px;font-weight:680}.node.top text.label{font-size:19px;font-weight:680}.node:focus{outline:none}.node:focus .disc,.node.selected .disc{stroke-width:4}.node:hover .disc{stroke-width:3}.edgevis{fill:none;pointer-events:none;transition:opacity .12s}.edgehit{fill:none;stroke:transparent;stroke-width:8;cursor:pointer}.edgewrap:focus{outline:none}.edgewrap:focus .edgevis{opacity:1;stroke-width:3}.controls{position:absolute;bottom:12px;left:14px;display:flex;align-items:center;border:1px solid var(--rule);background:#fffffbf5;border-radius:7px;box-shadow:0 2px 6px #3042300a}.tool{height:31px;min-width:32px;display:grid;place-items:center;font-size:17px}.zoompct{padding:0 4px;font-size:10px;color:var(--mute);min-width:38px;text-align:center}.foot{justify-content:space-between;gap:8px;padding:11px 16px;border-top:1px solid var(--rule);font-size:11px;color:var(--mute);flex-wrap:wrap}.legend{flex-wrap:wrap;gap:14px}.key{gap:6px}.dot{width:8px;height:8px;border-radius:50%;background:var(--blue)}.dot.capital{background:#a37d53}.dot.lab{background:#208068}.dash{width:20px;height:0;border-top:2px dashed #997a9c}.hint{font-size:10px}.rail{border-left:1px solid var(--rule);background:#fffffb;min-width:0;display:flex;flex-direction:column}.panelhead{height:57px;flex-shrink:0;justify-content:space-between;border-bottom:1px solid var(--rule);padding:0 19px;font-size:12px;font-weight:650}.micro{font-size:10px;letter-spacing:1.2px;color:#62776b}.side{padding:22px 19px;overflow:auto;max-height:calc(clamp(500px,65vh,850px) + 40px);scrollbar-width:thin}.side h2{font:650 23px/1.3 var(--serif);margin:0 0 9px}.side h3{font-size:13px;margin:19px 0 8px}.side p{color:var(--mute);font-size:12px;line-height:1.8;margin:6px 0}.item{width:100%;text-align:left;padding:14px 0;gap:9px;border-bottom:1px solid #e2e6df}.item:hover,.related:hover{background:#f4f7ef}.rankno{font:italic 21px Georgia,serif;color:var(--gold);width:23px}.portrait{flex:none;display:grid;place-items:center;border:1px solid var(--rule);border-radius:50%;background:#fff;width:36px;height:36px;overflow:hidden}.portrait img{object-fit:contain;width:78%;height:78%}.portrait .initial{font-size:12px;color:#465b53}.item .nm{font-size:13px;display:block;margin-bottom:3px}.item small{display:block;color:var(--mute);font-size:10px}.amount{margin-left:auto;text-align:right;white-space:nowrap;font:600 18px Georgia,serif}.amount small{font:9px var(--ui);margin-top:3px}.sect{border-top:1px solid var(--rule);padding-top:15px;margin-top:19px}.secttitle{font-size:13px;font-weight:650;margin:0 0 8px}.guide{display:flex;align-items:flex-start;margin:11px 0;gap:9px;color:var(--mute);font-size:12px;line-height:1.65}.guide b{color:var(--ink);font-weight:600}.gicon{width:24px;flex:none;text-align:center;color:var(--green);padding-top:1px}.back{gap:5px;font-size:12px;color:var(--green);padding:4px 0}.chip{font-size:10px;letter-spacing:.25px;color:#31664f;background:#edf3ea;border-radius:4px;display:inline-block;padding:4px 6px;margin-bottom:11px}.detailhead{display:flex;gap:11px;align-items:center;margin:0 0 11px}.detailhead .portrait{width:46px;height:46px}.detailhead h2{margin:0;font-size:22px}.fact{margin:13px 0;padding:12px;background:#f3f3e9;border:1px solid #e0e2cf;border-radius:6px;color:#38483a;font-size:13px;line-height:1.65}.fact small{display:block;color:var(--mute);font-size:10px;margin-bottom:3px}.related{width:100%;text-align:left;gap:7px;border-bottom:1px solid #e5eae1;font-size:12px;line-height:1.45;padding:9px 0}.arrow{margin-left:auto;color:#799085}.sources a,.side a{color:var(--green);text-decoration-color:#adccbb;text-underline-offset:3px;overflow-wrap:anywhere}.sources a{display:block;font-size:11px;line-height:1.7;margin:6px 0}.side details{margin-top:15px;font-size:11px;color:var(--mute)}.side details summary{color:var(--green)}.side details p{font-size:11px}.pend{color:#895f89}.credits{font-size:10.5px;line-height:1.6;color:#647569;padding:11px 2px 0;display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between}.layout:fullscreen{border-radius:0;grid-template-columns:minmax(0,1fr) 320px}.layout:fullscreen .canvas{height:calc(100vh - 100px)}.layout:fullscreen .side{max-height:calc(100vh - 57px)}svg .fallback{font-weight:700;fill:#63766d;text-anchor:middle}
+@media(min-width:1520px){.layout{grid-template-columns:minmax(0,1fr) 330px}.side{padding:24px}.canvas{min-height:630px}}
+@media(max-width:1080px){.layout{grid-template-columns:minmax(0,1fr) 246px}.side{padding:16px 13px}.bar{padding:7px}.switch button{padding:6px 8px}.metrics{gap:15px}.metric{padding-left:13px}.hint{display:none}}
+@media(max-width:800px){main{padding:0 10px 15px}.layout,.layout:fullscreen{grid-template-columns:1fr}.titleline{padding:22px 3px 16px;align-items:flex-start}.metrics{display:none}.rail{border-left:0;border-top:1px solid var(--rule)}.side,.layout:fullscreen .side{max-height:none}.panelhead{height:39px}.canvas{height:clamp(380px,75vw,550px);min-height:0}.brand{font-size:18px}.edition{font-size:10px}.subtitle{font-size:12px}.bar{gap:4px}.searchbox input{width:95px}.layout:fullscreen{overflow:auto}.layout:fullscreen .canvas{height:65vh}.foot{padding:9px}.item{padding:11px 0}.side h2{font-size:21px}}
+@media(max-width:480px){header{padding:0 14px;height:47px}.titleline{padding-top:18px}.bar{padding:8px}.searchbox{padding:5px}.searchbox input{width:66px}.actions{gap:4px}.switch button{font-size:10px;padding:6px}.iconbtn{width:26px;height:26px}.canvas{height:380px}.foot{font-size:10px}.legend{gap:8px}.controls{left:9px;bottom:8px}.titleline h1{font-size:30px}.credits{gap:1px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(min-width:801px){.canvas{min-height:clamp(510px,47vw,790px)}.side{max-height:calc(clamp(510px,47vw,790px) + 38px)}}
+@media(max-width:800px){.canvas{flex:none;height:clamp(360px,78vw,550px);min-height:360px}}
+[hidden]{display:none!important}.node.capital .label{font-size:14px}.node .disc{fill:#fffefa}.lab-investors{margin:12px 0 15px}.side .lab-investors h3{margin:0 0 5px;font-size:14px}.side .path-key{display:flex;align-items:center;flex-wrap:wrap;gap:4px;font-size:10px;line-height:1.55;margin:4px 0 9px}.leg-sample{width:13px;border-top:2px solid #217454}.model-leg{border-color:#256884;margin-left:5px}.investor-row{border-top:1px solid #e0e7df;padding:7px 3px 7px}.investor-row:hover,.investor-row:focus-within{background:#f5f8f2}.investor-deal{width:100%;display:flex;align-items:center;gap:7px;text-align:left;padding:3px 0;line-height:1.45}.investor-deal b{font-size:13px;font-weight:620}.deal-more{margin-left:auto;white-space:nowrap;color:#687e72;font-size:10px}.model-links{display:flex;flex-wrap:wrap;gap:4px;padding:4px 0 0 15px}.model-link{padding:3px 7px;background:#edf4f6;border:1px solid #c6dbe1;border-radius:5px;color:#255973;font-size:11px;line-height:1.45}.model-link:hover,.model-link:focus-visible{background:#d7e9ef;color:#133f53}.investor-deal:focus-visible,.model-link:focus-visible{outline:2px solid #22745f;outline-offset:2px}.side .pending-title{color:#825e83;margin-top:12px!important}.side .no-path{margin-bottom:10px}
+</style></head><body><header><div class="brand"><svg width="29" height="29" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#214b3c"/><g fill="none" stroke="#d9e7c9" stroke-width="1.25"><ellipse cx="15" cy="15" rx="10.7" ry="6" transform="rotate(-38 15 15)"/><ellipse cx="15" cy="15" rx="6" ry="10.6" transform="rotate(-38 15 15)"/></g><circle cx="15" cy="15" r="2.4" fill="#e2be76"/></svg>NeoLab Atlas</div><div class="edition">中国 NeoLab 榜单 · v1</div></header><main><div class="titleline"><div><h1>中国 NeoLab 投资图谱</h1><p class="subtitle">从四家大模型公司出发，看投资方在新一代 AI 实验室的布局。信息截至 2026 年 12 月 4 日。</p></div><div class="metrics" id="metrics"></div></div>
+<div class="layout" id="layout"><section class="graphcol" aria-label="投资关系网络"><div class="bar"><div class="switch" aria-label="显示的投资关系"><button class="on" data-mode="all">全部关系</button><button data-mode="model">大模型融资</button><button data-mode="lab">NeoLab 融资</button></div><div class="actions"><label class="searchbox"><svg width="14" height="14" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="7.5" cy="7.5" r="4.7"/><path d="m11 11 4.5 4.5"/></svg><input id="search" aria-label="搜索公司或投资方" placeholder="搜索公司或投资方" autocomplete="off"><span class="hits" id="hits"></span></label><button class="iconbtn" id="full" aria-label="切换全屏" title="切换全屏">⛶</button></div></div>
+<div class="canvas"><svg id="map" viewBox="-72 5 1304 766" role="group" aria-label="三层投资关系网络，可点选节点和连线"><g id="world"><g id="orbits"></g><g id="lines"></g><g id="dots"></g></g></svg><div class="controls"><button class="tool" id="minus" aria-label="缩小">−</button><span class="zoompct" id="pct">100%</span><button class="tool" id="plus" aria-label="放大">＋</button><button class="tool" id="fit" aria-label="视图复位" title="视图复位">⌖</button></div></div>
+<div class="foot"><div class="legend"><span class="key"><i class="dot"></i>大模型公司</span><span class="key"><i class="dot capital"></i>投资方</span><span class="key"><i class="dot lab"></i>NeoLab</span><span class="key"><i class="dash"></i>拟投资</span></div><span class="hint">点击查看详情 · 拖动画布 · 滚轮缩放</span></div></section>
+<aside class="rail" id="rail"><div class="panelhead"><span id="ptitle">图谱导览</span><button class="back" id="back" hidden>← 全图</button><span class="micro" id="index">INDEX</span></div><div class="side" id="side" aria-live="polite"></div></aside></div><div class="credits"><span>资料底稿：中国 NeoLab 榜单 v1 · 2026 年 12 月 2 日发布 · 信息截至 2026 年 12 月 4 日</span><span>金额保留来源币种，估值单位为美元。</span></div></main>
+<script src="./load-snapshot.js"></script>
+<script>
+'use strict';
+loadSnapshot(['nodes', 'investments', 'logos', 'meta'], (nodes, edges, logos, meta) => {
+for (const node of nodes) node.logo = logos[node.id];
+const $=s=>document.querySelector(s), byId=new Map(nodes.map(n=>[n.id,n]));
+const typeName={lab:'NeoLab',model:'大模型公司',capital:'投资方'},colors={lab:'#39836d',capital:'#ad8254',model:'#52829c'}, NS='http://www.w3.org/2000/svg';
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const svg=(tag,opts,parent)=>{const e=document.createElementNS(NS,tag);for(const[k,v]of Object.entries(opts))e.setAttribute(k,v);if(parent)parent.append(e);return e};
+const element=(tag,text,parent,atts={})=>{const e=svg(tag,atts,parent);e.textContent=text;return e};
+const direct=(id)=>edges.filter(e=>e.source===id||e.target===id);
+const other=(e,id)=>byId.get(e.source===id?e.target:e.source);
+// Index both legs by the investor that made them. A model investing directly in
+// a lab is a direct deal, not an intermediary investor.
+const labInvestments = new Map();
+const modelDealsByInvestor = new Map();
+for (const edge of edges) {
+ const target = byId.get(edge.target);
+ const index = target.type === 'lab' ? labInvestments : modelDealsByInvestor;
+ const key = target.type === 'lab' ? target.id : edge.source;
+ if (!index.has(key)) index.set(key, []);
+ index.get(key).push(edge);
+}
+function modelDealsFor(investment) {
+ if (investment.status === 'pending' || byId.get(investment.source).type !== 'capital') return [];
+ return (modelDealsByInvestor.get(investment.source) || []).filter(e => e.status !== 'pending');
+}
+function investorSection(lab) {
+ const investments = labInvestments.get(lab.id) || [];
+ const confirmed = investments.filter(e => e.status !== 'pending');
+ const pending = investments.filter(e => e.status === 'pending');
+ function row(investment) {
+  const investor = byId.get(investment.source);
+  const deals = modelDealsFor(investment);
+  const chips = deals.map(e => {
+   const model = byId.get(e.target);
+   return '<button type="button" class="model-link" data-edge="'+e.idx+
+     '" aria-label="'+esc(investor.name+' → '+model.name+'，查看投资详情与出处')+'">'+esc(model.name)+'</button>';
+  }).join('');
+  return '<div class="investor-row" data-investor="'+esc(investor.id)+'">'+
+   '<button type="button" class="investor-deal" data-edge="'+investment.idx+
+   '" aria-label="'+esc(investor.name+' → '+lab.name+'，查看投资详情与出处')+'"><i class="dot '+investor.type+
+   '"></i><b>'+esc(investor.name)+'</b><span class="deal-more">投资详情 ›</span></button>'+
+   (chips ? '<div class="model-links">'+chips+'</div>' : '')+'</div>';
+ }
+ const hasPaths = confirmed.some(e => modelDealsFor(e).length);
+ const title = hasPaths ? '投资方及其投资的大模型' : '投资方';
+ return '<section class="lab-investors"><h3>'+title+'</h3>'+
+  (hasPaths ? '<p class="path-key"><span class="leg-sample lab-leg"></span>投向 '+esc(lab.name)+
+   '<span class="leg-sample model-leg"></span>投向大模型</p>' : '')+
+  confirmed.map(row).join('')+
+  (!hasPaths ? '<p class="no-path">当前公开记录中，尚未核实与四家大模型公司共有的投资方。</p>' : '')+
+  (pending.length ? '<h3 class="pending-title">拟投资方</h3>'+pending.map(row).join('') : '')+'</section>';
+}
+function bindInvestorRows(panel) {
+ for (const row of panel.querySelectorAll('.investor-row')) {
+  const focus = () => { investorPreview = row.dataset.investor; paint(); };
+  const clear = () => { investorPreview = null; paint(); };
+  row.onpointerenter = event => { if (event.pointerType === 'mouse') focus(); };
+  row.onpointerleave = event => { if (event.pointerType === 'mouse' && !row.contains(document.activeElement)) clear(); };
+  row.addEventListener('focusin', focus);
+  row.addEventListener('focusout', event => { if (!row.contains(event.relatedTarget)) clear(); });
+ }
+}
+
+let investorPreview = null, returnLab = null;
+const top3=nodes.filter(n=>n.type==='lab'&&n.rank<=3).sort((a,b)=>a.rank-b.rank);
+let mode='all',pick=null,edgePick=null,hover=null,hoverEdge=null,z=1,xpan=0,ypan=0,drag=null,moved=false;
+const eligible=e=>mode==='all'||byId.get(e.target).type===mode;
+function linkList(pairs){
+ const seen=new Set();
+ return pairs.filter(p=>p&&/^https?:\/\//i.test(p[1])&&!seen.has(p[1])&&seen.add(p[1])).map(([l,u])=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(l)+' ↗</a>').join('');
+}
+function portrait(n){return '<span class="portrait">'+(n.logo?'<img src="'+esc(n.logo)+'" alt="">':'<span class="initial">'+esc(n.mark)+'</span>')+'</span>'}
+function sources(pairs){let html=linkList(pairs);return html?'<div class="sect sources"><div class="secttitle">资料来源</div>'+html+'</div>':''}
+function go(fn){$('#side').scrollTop=0;fn();if(matchMedia('(max-width:800px)').matches)$('#rail').scrollIntoView({behavior:'smooth',block:'start'})}
+function activate(e,fn){e.addEventListener('click',ev=>{ev.stopPropagation();if(!moved)fn()});e.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();fn()}})}
+function showNode(id){
+ returnLab=null;investorPreview=null;
+ if(byId.get(id).type==='lab' && mode!=='all')modeSet('all',false);
+ pick=id;edgePick=null;hover=null;hoverEdge=null;$('#hits').replaceChildren();$('#search').value='';go(detail);paint()}
+function showEdge(id){
+ const lab = byId.get(pick);
+ returnLab = lab?.type==='lab' ? lab.id : null;
+ investorPreview=null;edgePick=id;pick=null;hover=null;hoverEdge=null;go(detail);paint()}
+function reset(){returnLab=investorPreview=null;pick=edgePick=hover=hoverEdge=null;$('#search').value='';$('#hits').replaceChildren();overview();paint()}
+function modeSet(v,clear=true){mode=v;document.querySelectorAll('[data-mode]').forEach(b=>{const on=b.dataset.mode===v;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});if(clear)reset();else paint()}
+function makeVisibleEdge(i){if(!eligible(edges[i]))modeSet('all',false);showEdge(i)}
+function detail(){
+ const n=byId.get(pick),e=edges[edgePick],s=$('#side');if(!n&&!e){overview();return}
+ $('#back').textContent = returnLab ? '← '+byId.get(returnLab).name : '← 全图';
+ $('#ptitle').textContent=n?'节点详情':'投资关系';$('#index').hidden=true;$('#back').hidden=false;
+ if(e){const a=byId.get(e.source),b=byId.get(e.target);
+  s.innerHTML='<span class="chip">'+(e.status==='pending'?'拟投资 · 尚待交割':'投资记录')+'</span><h2>'+esc(a.name)+' <span style="color:#83968a">→</span> '+esc(b.name)+'</h2><div class="fact"><small>交易详情</small>'+esc(e.detail)+'</div><h3>关系两端</h3>'+[a,b].map(m=>'<button class="related" data-node="'+esc(m.id)+'">'+portrait(m)+'<b>'+esc(m.name)+'</b><span class="arrow">查看 ›</span></button>').join('')+sources([[e.sourceName,e.url],...(e.sources||[])]);
+ }else{
+ const nEdges=direct(n.id), groups={model:[],lab:[],capital:[]};
+ for(const e of nEdges)groups[other(e,n.id).type].push(e);
+ const lists=n.type==='lab'?'':Object.entries(groups).filter(([,g])=>g.length).map(([kind,arr])=>'<h3>'+({capital:'关联投资方',model:'关联大模型公司',lab:'关联 NeoLab'}[kind])+' · '+arr.length+'</h3>'+arr.map(t=>{const k=other(t,n.id);return '<button class="related" data-edge="'+t.idx+'"><i class="dot '+k.type+'"></i>'+esc(k.name)+(t.status==='pending'?' <small class="pend">拟投资</small>':'')+'<span class="arrow">交易 ›</span></button>'}).join('')).join('');
+ const outside=n.outside?.length?'<details><summary>其他投资方 · '+n.outside.length+'</summary>'+n.outside.map(e=>'<p><b>'+esc(e.source)+'</b><br>'+esc(e.detail)+' '+linkList([[e.sourceName,e.url],...(e.sources||[])])+'</p>').join('')+'</details>':'';
+ const company=n.city?'<p>'+esc(n.city)+' · '+esc(n.founders)+'</p>':'';
+ const fact=n.valueLabel?'<div class="fact"><small>榜单估值 · '+esc(n.valuationDate)+'</small>'+esc(n.valueLabel)+'</div>':'';
+ const cited=n.type==='lab'?[[n.sourceName,n.url],...(n.sources||[]).filter(a=>a[0]==='官网'||a[0].includes('访谈')||a[0].includes('会议主办方'))]:[[n.type==='model'?'公司官网':'机构官网',n.website||n.url],...(n.sources||[])];
+ if(n.logoSource&&/^https?:/.test(n.logoSource))cited.push(['品牌标识来源',n.logoSource]);
+ s.innerHTML='<span class="chip">'+typeName[n.type]+(n.track?' / '+esc(n.track):'')+'</span><div class="detailhead">'+portrait(n)+'<h2>'+esc(n.name)+'</h2></div>'+(n.type==='lab'?investorSection(n):'')+company+'<p>'+esc(n.about)+'</p>'+fact+(n.valuationNote?'<p>'+esc(n.valuationNote)+'</p>':'')+(n.type==='lab'?'':(lists||'<p>本图收录的投资方与该公司暂无已核实连线。</p>'))+outside+sources(cited);
+ }
+ if(n?.type==='lab')bindInvestorRows(s);
+ s.querySelectorAll('[data-node]').forEach(b=>b.onclick=()=>showNode(b.dataset.node));s.querySelectorAll('[data-edge]').forEach(b=>b.onclick=()=>makeVisibleEdge(+b.dataset.edge));
+}
+function overview(){
+ $('#ptitle').textContent='图谱导览';$('#index').hidden=false;$('#back').hidden=true;
+ $('#side').innerHTML='<div class="micro" style="color:#866c41;margin-bottom:6px">TOP 03</div><h2>估值前三</h2><p>按榜单收录的美元估值排序。</p>'+top3.map(n=>'<button class="item" data-rank="'+n.id+'"><span class="rankno">0'+n.rank+'</span>'+portrait(n)+'<span><b class="nm">'+esc(n.name)+'</b><small>'+esc(n.track)+'</small></span><span class="amount">'+n.value+'<small>亿美元</small></span></button>').join('')+
+ '<div class="sect"><div class="secttitle">如何读图</div><div class="guide"><span class="gicon">◎</span><span><b>由外向内</b><br>大模型公司、投资方、NeoLab。点选 NeoLab 或大模型公司，可查看共同投资方和两侧连线。</span></div><div class="guide"><span class="gicon">◌</span><span><b>圆圈大小</b><br>NeoLab 估值越高，圆圈越大。虚边圆为估值未披露，金色双环标出前三。</span></div><div class="guide"><span class="gicon">⌁</span><span><b>点击投资连线</b><br>查看出资方、已报道的交易细节与资料出处。</span></div></div>'+
+ '<details><summary>数据范围与估值口径</summary><p>'+esc(meta.investmentNote)+'</p><p>圆面积随估值线性增加，并保留最小可点击面积。投前估值、投后估值、拟融资报价与榜单门槛折算分别在公司卡片注明。估值未披露的公司使用统一大小。</p><p>品牌图形保留来源原色。未取得可靠品牌素材的节点使用简称；梁文锋以个人身份出资。</p></details>';
+ $('#side').querySelectorAll('[data-rank]').forEach(b=>b.onclick=()=>showNode(b.dataset.rank));
+}
+function paint(){
+ const pinnedLab=byId.get(pick)?.type==='lab';
+ const id=pinnedLab ? pick : edgePick!=null ? null : (hover||pick);
+ const edgeId=id ? null : (edgePick??hoverEdge), main=new Set(), secondary=new Set(), onNodes=new Set(), secondNodes=new Set();
+ if(id){onNodes.add(id);for(const e of direct(id).filter(eligible)){if(pinnedLab && investorPreview && e.source!==investorPreview)continue;
+   main.add(e.idx);onNodes.add(other(e,id).id)}
+  if(byId.get(id).type==='lab'){
+   for(const deal of labInvestments.get(id)||[]){
+    if(!main.has(deal.idx))continue;
+    for(const counterpart of modelDealsFor(deal)){
+     if(!eligible(counterpart))continue;
+     secondary.add(counterpart.idx);secondNodes.add(counterpart.target);
+    }
+   }
+  }
+  if(byId.get(id).type==='model'){
+   const caps=new Set([...onNodes].filter(i=>byId.get(i).type==='capital'));
+   for(const e of edges)if(eligible(e)&&caps.has(e.source)&&byId.get(e.target).type==='lab'){secondary.add(e.idx);secondNodes.add(e.target)}
+  }
+ }else if(edgeId!=null){main.add(edgeId);onNodes.add(edges[edgeId].source);onNodes.add(edges[edgeId].target)}
+ const focused=id||edgeId!=null;
+ for(const e of edges){
+  const show=eligible(e), a=main.has(e.idx),b=secondary.has(e.idx);
+  const fromLab=byId.get(id)?.type==='lab';
+  const modelTarget=byId.get(e.target).type==='model';
+  const normalColor=e.status==='pending'?'#956e96':modelTarget?'#6893a3':'#619781';
+  const accent=fromLab&&(a||b)&&e.status!=='pending';
+  e.vis.setAttribute('stroke',accent?(modelTarget?'#256884':'#217454'):normalColor);
+  e.el.style.display=show?'':'none';
+  e.vis.setAttribute('opacity',focused?(a?.96:b?(fromLab?.85:.57):.035):(e.status==='pending'?.66:.29));
+  e.vis.setAttribute('stroke-width',focused?(a?3.4:b?(fromLab?2.6:1.9):1.1):(e.status==='pending'?1.9:1.35))
+ }
+ for(const n of nodes){n.el.style.opacity=focused?(onNodes.has(n.id)?1:secondNodes.has(n.id)?(pinnedLab||byId.get(id)?.type==='lab'?1:.82):.18):((mode==='model'&&n.type==='lab')||(mode==='lab'&&n.type==='model'&&!direct(n.id).some(eligible))?.24:1);n.el.classList.toggle('selected',id===n.id)}
+}
+function render(){
+ const orb=$('#orbits');
+ for(const [rx,ry]of [[682,468],[540,326]])svg('ellipse',{cx:580,cy:385,rx,ry,class:'orbit'},orb);
+ svg('ellipse',{cx:580,cy:385,rx:347,ry:211,fill:'#e8f2e731',stroke:'#ccdbcb','stroke-width':1.15},orb);
+ for(const e of edges){e.idx=edges.indexOf(e);const a=byId.get(e.source),b=byId.get(e.target);const mx=(a.x+b.x)/2,my=(a.y+b.y)/2;
+  const bend=((e.idx%7)-3)*.028,dx=b.x-a.x,dy=b.y-a.y,d='M '+a.x+' '+a.y+' Q '+(mx-bend*dy)+' '+(my+bend*dx)+' '+b.x+' '+b.y;
+  const g=svg('g',{class:'edgewrap',tabindex:0,role:'button','aria-label':a.name+' → '+b.name},$('#lines'));e.el=g;
+  e.vis=svg('path',{d,class:'edgevis',stroke:e.status==='pending'?'#956e96':(b.type==='model'?'#6893a3':'#619781'),'stroke-dasharray':e.status==='pending'?'6 5':'none'},g);svg('path',{d,class:'edgehit'},g);
+  element('title',a.name+' → '+b.name+' · '+e.sourceName,g);activate(g,()=>showEdge(e.idx));g.onpointerenter=ev=>{if(ev.pointerType==='mouse'&&!drag){hoverEdge=e.idx;paint()}};g.onpointerleave=()=>{hoverEdge=null;paint()}
+ }
+ for(const n of nodes){const r=n.r,top=n.type==='lab'&&n.rank<=3;
+  const g=svg('g',{transform:'translate('+n.x+' '+n.y+')',class:'node '+n.type+(top?' top':''),role:'button',tabindex:0,'aria-label':n.name+'，'+typeName[n.type]},$('#dots'));n.el=g;
+  element('title',n.name+(n.valueLabel?' · '+n.valueLabel:''),g);
+  if(top)svg('circle',{r:r+5,fill:'#fff9eb',stroke:'#b18a48','stroke-width':1.5},g);
+  svg('circle',{r,class:'disc',stroke:top?'#a87a36':colors[n.type],'stroke-dasharray':n.type==='lab'&&n.value==null?'4 2.5':'none'},g);
+  if(n.logo){let box=1.45*r;svg('image',{href:n.logo,x:-box/2,y:-box/2,width:box,height:box,preserveAspectRatio:'xMidYMid meet','pointer-events':'none'},g)}
+  else{element('text',n.mark,g,{class:'fallback',y:4,'font-size':Math.min(13,r*1.35/Math.max(1,n.mark.length))})}
+  if(top){const a=r*.72,b=-r*.71;svg('circle',{cx:a,cy:b,r:10,fill:'#886220',stroke:'#fff8e6','stroke-width':1.4},g);element('text',n.rank,g,{x:a,y:b+4,'text-anchor':'middle',fill:'#fff','font-size':12,'font-weight':700})}
+  const label=svg('text',{class:'label',y:r+(top?23:n.type==='model'?22:16)},g);n.lines.forEach((l,i)=>element('tspan',l,label,{x:0,dy:i?15:0}));
+  activate(g,()=>showNode(n.id));g.onpointerenter=ev=>{if(ev.pointerType==='mouse'&&!drag){hover=n.id;hoverEdge=null;paint()}};g.onpointerleave=()=>{hover=null;paint()}
+ }
+}
+function transform(){ $('#world').setAttribute('transform','translate('+xpan+' '+ypan+') scale('+z+')');$('#pct').textContent=Math.round(z*100)+'%' }
+function point(evt){const p=$('#map').createSVGPoint();p.x=evt.clientX;p.y=evt.clientY;return p.matrixTransform($('#map').getScreenCTM().inverse())}
+function zoom(f,pt={x:580,y:385}){const nz=Math.min(5,Math.max(.65,z*f));xpan=pt.x-(pt.x-xpan)*nz/z;ypan=pt.y-(pt.y-ypan)*nz/z;z=nz;transform()}
+$('#plus').onclick=()=>zoom(1.35);$('#minus').onclick=()=>zoom(1/1.35);$('#fit').onclick=()=>{z=1;xpan=ypan=0;transform()};
+$('#full').onclick=async()=>{if(!document.fullscreenElement){try{await $('#layout').requestFullscreen()}catch{$('#map').scrollIntoView()}}else await document.exitFullscreen()};
+const map=$('#map');map.onwheel=e=>{e.preventDefault();zoom(Math.exp(-Math.max(-150,Math.min(150,e.deltaY))*.0025),point(e))};
+const pointers=new Map();let pinch=null;
+map.onpointerdown=e=>{if(e.button!==0)return;const p=point(e);pointers.set(e.pointerId,p);moved=false;
+ if(pointers.size===2){const [a,b]=[...pointers.values()];pinch={start:Math.hypot(a.x-b.x,a.y-b.y),z,x:xpan,y:ypan,mx:(a.x+b.x)/2,my:(a.y+b.y)/2};drag=null;moved=true;for(const id of pointers.keys())map.setPointerCapture(id);return}
+ drag={p,x:xpan,y:ypan,id:e.pointerId}};
+map.onpointermove=e=>{if(!pointers.has(e.pointerId))return;const p=point(e);pointers.set(e.pointerId,p);
+ if(pinch&&pointers.size===2){const[a,b]=[...pointers.values()];const nz=Math.min(5,Math.max(.65,pinch.z*Math.hypot(a.x-b.x,a.y-b.y)/Math.max(1,pinch.start)));xpan=(a.x+b.x)/2-(pinch.mx-pinch.x)*nz/pinch.z;ypan=(a.y+b.y)/2-(pinch.my-pinch.y)*nz/pinch.z;z=nz;transform();return}
+ if(!drag||drag.id!==e.pointerId)return;const dx=p.x-drag.p.x,dy=p.y-drag.p.y;if(Math.hypot(dx,dy)>4&&!moved){moved=true;map.setPointerCapture(e.pointerId);hover=hoverEdge=null;paint()}if(moved){xpan=drag.x+dx;ypan=drag.y+dy;transform()}};
+function endPointer(e){pointers.delete(e.pointerId);drag=null;pinch=null;if(!pointers.size)setTimeout(()=>{moved=false},0)}
+window.addEventListener('pointerup',endPointer);map.onpointercancel=endPointer;
+map.onclick=e=>{if(!moved&&!e.target.closest('.node,.edgewrap'))reset()};
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>modeSet(b.dataset.mode));
+$('#back').onclick=()=>{if(returnLab){showNode(returnLab);return}reset();if(matchMedia('(max-width:800px)').matches)$('#layout').scrollIntoView()};
+const search=$('#search'),hits=$('#hits');function match(){const q=search.value.trim().toLowerCase();hits.replaceChildren();if(!q)return;const result=nodes.filter(n=>[n.name,n.id,n.en,n.alias].some(s=>s&&s.toLowerCase().includes(q)));if(!result.length)hits.innerHTML='<span style="display:block;padding:12px">未找到匹配公司</span>';for(const n of result){const b=document.createElement('button');b.type='button';b.innerHTML='<b>'+esc(n.name)+'</b><small>'+typeName[n.type]+'</small>';b.onclick=()=>{modeSet('all',false);showNode(n.id)};hits.append(b)}}
+search.oninput=match;search.onfocus=match;search.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();hits.querySelector('button')?.click()}if(e.key==='ArrowDown'){e.preventDefault();hits.querySelector('button')?.focus()}};
+document.addEventListener('click',e=>{if(!e.target.closest('.searchbox'))hits.replaceChildren()});document.addEventListener('keydown',e=>{if(e.key==='Escape'){hits.replaceChildren();if(e.target===search)search.blur();reset()}});
+$('#metrics').innerHTML=[[nodes.filter(n=>n.type==='model').length,'大模型公司'],[nodes.filter(n=>n.type==='capital').length,'投资方'],[nodes.filter(n=>n.type==='lab').length,'家 NeoLab'],[edges.length,'条关系记录']].map(([v,k])=>'<div class="metric"><span class="statnum">'+v+'</span><span class="statlabel">'+k+'</span></div>').join('');
+function arrangeLabels(){
+ const minX=-68,minY=6,maxX=1228,maxY=766, boxes=[],discs=nodes.map(n=>({x:n.x-n.r-3,y:n.y-n.r-3,w:n.r*2+6,h:n.r*2+6}));
+ const overlap=(a,b)=>Math.max(0,Math.min(a.x+a.w,b.x+b.w)-Math.max(a.x,b.x))*Math.max(0,Math.min(a.y+a.h,b.y+b.h)-Math.max(a.y,b.y));
+ const order=nodes.slice().sort((a,b)=>(b.type==='model')-(a.type==='model')||(b.rank<=3)-(a.rank<=3)||b.r-a.r);
+ for(const n of order){
+  const label=n.el.querySelector('.label');label.removeAttribute('transform');
+  const b=label.getBBox(),w=b.width,h=b.height,r=n.r+(n.rank<=3?9:5);
+  const above=[0,-r-h-3],below=[0,r+3],right=[r+w/2+4,-h/2],left=[-r-w/2-4,-h/2];
+  const side=Math.sign(n.x-580),v=n.y-385;
+  const preference=(n.type==='model'&&v<0)?[above,below]:n.type==='capital'&&Math.abs(v)<165?[side>0?right:left,below,above]:[below,above];
+  const base=[...preference,right,left,[r*.8+w/2,r*.68],[-r*.8-w/2,r*.68],[r*.8+w/2,-r*.68-h],[-r*.8-w/2,-r*.68-h]];
+  const slots=[...base];
+  for(const dy of [1,-1])for(const dx of [-9,9,-18,18,-28,28])slots.push([dx,dy===1?r+4:-r-h-4]);
+  for(const dx of [1,-1])for(const dy of [8,-8,15,-15])slots.push([dx*(r+w/2+5),dy-h/2]);
+  for(const dy of [1,-1])for(const dx of [-11,0,11])slots.push([dx,dy===1?r+13:-r-h-13]);
+  const candidates=slots.map(([ox,oy],i)=>{
+   const rect={x:n.x+ox-w/2-3.3,y:n.y+oy-2.3,w:w+6.6,h:h+4.6};
+   const outside=Math.max(0,minX-rect.x)*h+Math.max(0,rect.x+rect.w-maxX)*h+Math.max(0,minY-rect.y)*w+Math.max(0,rect.y+rect.h-maxY)*w;
+   return {rect,base:i*.08+100*(outside+discs.reduce((a,d)=>a+overlap(rect,d),0)),tx:ox-w/2-b.x,ty:oy-b.y};
+  });
+  boxes.push({label,candidates,best:null});
+ }
+ const choose=(entry)=>{
+  let best=null,score=Infinity;
+  for(const c of entry.candidates){
+   let v=c.base;
+   for(const other of boxes){if(other!==entry&&other.best)v+=100*overlap(c.rect,other.best.rect)}
+   if(v<score){best=c;score=v}
+  }
+  entry.best=best;
+ };
+ for(const entry of boxes)choose(entry);
+ for(let pass=0;pass<5;pass++)for(const entry of pass%2?boxes:[...boxes].reverse())choose(entry);
+ for(const {label,best} of boxes)label.setAttribute('transform','translate('+best.tx+' '+best.ty+')');
+}
+render();arrangeLabels();document.fonts.ready.then(arrangeLabels);modeSet('all');
+
+});
+</script></body></html>
