@@ -1,0 +1,3449 @@
+[
+  {
+    "source": "幻方 / 梁文锋",
+    "target": "deepseek",
+    "detail": "梁文锋个人在2026年首轮外部融资中领投，媒体报道其个人出资约200亿元。",
+    "sourceName": "每日经济新闻｜2026年11月工商变更及记者调查",
+    "url": "https://www.nbd.com.cn/articles/2026-11-19/4653116.html",
+    "sources": [
+      [
+        "每日经济新闻｜2026年11月工商变更及记者调查",
+        "https://www.nbd.com.cn/articles/2026-11-19/4653116.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "首轮外部融资",
+        "amount": "约200亿元",
+        "currency": "CNY",
+        "scope": "投资方出资"
+      }
+    ]
+  },
+  {
+    "source": "腾讯",
+    "target": "deepseek",
+    "detail": "2026年首轮融资参投。11月工商变更显示，关联主体上海珩岫通过杭州程砚持股平台间接参与投资。",
+    "sourceName": "每日经济新闻｜2026年11月工商变更及记者调查",
+    "url": "https://www.nbd.com.cn/articles/2026-11-19/4653116.html",
+    "sources": [
+      [
+        "每日经济新闻｜2026年11月工商变更及记者调查",
+        "https://www.nbd.com.cn/articles/2026-11-19/4653116.html"
+      ],
+      [
+        "巨潮资讯 · 深度求索第一轮后的股权结构",
+        "https://static.cninfo.com.cn/finalpage/2026-08-07/1225462420.PDF#page=7"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "首轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "宁德时代",
+    "target": "deepseek",
+    "detail": "2026年首轮融资参投。11月工商变更显示，厦门时代怡远、厦门时代深远和福建时代泽远通过杭州程砚间接投资。",
+    "sourceName": "每日经济新闻｜2026年11月工商变更及记者调查",
+    "url": "https://www.nbd.com.cn/articles/2026-11-19/4653116.html",
+    "sources": [
+      [
+        "每日经济新闻｜2026年11月工商变更及记者调查",
+        "https://www.nbd.com.cn/articles/2026-11-19/4653116.html"
+      ],
+      [
+        "巨潮资讯 · 深度求索第一轮后的股权结构",
+        "https://static.cninfo.com.cn/finalpage/2026-08-07/1225462420.PDF#page=7"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "首轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "京东",
+    "target": "deepseek",
+    "detail": "据记者回顾，京东参与2026年上半年首轮外部融资。",
+    "sourceName": "每日经济新闻｜2026年11月工商变更及记者调查",
+    "url": "https://www.nbd.com.cn/articles/2026-11-19/4653116.html",
+    "sources": [
+      [
+        "每日经济新闻｜2026年11月工商变更及记者调查",
+        "https://www.nbd.com.cn/articles/2026-11-19/4653116.html"
+      ],
+      [
+        "巨潮资讯 · 深度求索第一轮后的股权结构",
+        "https://static.cninfo.com.cn/finalpage/2026-08-07/1225462420.PDF#page=7"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "首轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "网易",
+    "target": "deepseek",
+    "detail": "2026年首轮经杭州雷火万相及杭州程砺间接持股。11月，杭州雷火万相亦出现在第二轮持股平台杭州程砚的出资人名单中。",
+    "sourceName": "每日经济新闻｜2026年11月工商变更及记者调查",
+    "url": "https://www.nbd.com.cn/articles/2026-11-19/4653116.html",
+    "sources": [
+      [
+        "每日经济新闻｜2026年11月工商变更及记者调查",
+        "https://www.nbd.com.cn/articles/2026-11-19/4653116.html"
+      ],
+      [
+        "巨潮资讯 · 深度求索第一轮后的股权结构",
+        "https://static.cninfo.com.cn/finalpage/2026-08-07/1225462420.PDF#page=7"
+      ],
+      [
+        "每日经济新闻 · 11月22日工商穿透及采访",
+        "https://www.nbd.com.cn/articles/2026-11-22/4655143.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "首轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      },
+      {
+        "round": "第二轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "砺思资本",
+    "target": "deepseek",
+    "detail": "2026年首轮通过天津砺思星灵、杭州程砺间接投资。11月，天津砺思星深经另一持股平台投资。",
+    "sourceName": "每日经济新闻｜2026年11月工商变更及记者调查",
+    "url": "https://www.nbd.com.cn/articles/2026-11-19/4653116.html",
+    "sources": [
+      [
+        "每日经济新闻｜2026年11月工商变更及记者调查",
+        "https://www.nbd.com.cn/articles/2026-11-19/4653116.html"
+      ],
+      [
+        "巨潮资讯 · 深度求索第一轮后的股权结构",
+        "https://static.cninfo.com.cn/finalpage/2026-08-07/1225462420.PDF#page=7"
+      ],
+      [
+        "证券时报转载每日经济新闻 · 首轮持股路径",
+        "https://www.stcn.com/article/detail/4024501.html"
+      ],
+      [
+        "港交所 · 天津砺思星深投资交割",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1123/2026112301442.pdf#page=1"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "首轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "IDG 资本",
+    "target": "deepseek",
+    "detail": "2026年首轮融资参投。11月工商变更显示，关联主体天津云程创投经杭州程砚间接投资。",
+    "sourceName": "每日经济新闻｜2026年11月工商变更及记者调查",
+    "url": "https://www.nbd.com.cn/articles/2026-11-19/4653116.html",
+    "sources": [
+      [
+        "每日经济新闻｜2026年11月工商变更及记者调查",
+        "https://www.nbd.com.cn/articles/2026-11-19/4653116.html"
+      ],
+      [
+        "巨潮资讯 · 深度求索第一轮后的股权结构",
+        "https://static.cninfo.com.cn/finalpage/2026-08-07/1225462420.PDF#page=7"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "首轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "正心谷",
+    "target": "deepseek",
+    "detail": "2026年11月，关联主体宁波智兴悦恒经杭州程砚间接投资。",
+    "sourceName": "每日经济新闻｜2026年11月工商变更及记者调查",
+    "url": "https://www.nbd.com.cn/articles/2026-11-19/4653116.html",
+    "sources": [
+      [
+        "每日经济新闻｜2026年11月工商变更及记者调查",
+        "https://www.nbd.com.cn/articles/2026-11-19/4653116.html"
+      ],
+      [
+        "巨潮资讯 · 深度求索第一轮后的股权结构",
+        "https://static.cninfo.com.cn/finalpage/2026-08-07/1225462420.PDF#page=7"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "拾象科技",
+    "target": "deepseek",
+    "detail": "2026年首轮天津拾象科技经杭州程砺参与。11月入股的拾象尚势（天津）由尚势资本管理，属另一投资载体。",
+    "sourceName": "每日经济新闻｜2026年11月工商变更及记者调查",
+    "url": "https://www.nbd.com.cn/articles/2026-11-19/4653116.html",
+    "sources": [
+      [
+        "每日经济新闻｜2026年11月工商变更及记者调查",
+        "https://www.nbd.com.cn/articles/2026-11-19/4653116.html"
+      ],
+      [
+        "巨潮资讯 · 深度求索第一轮后的股权结构",
+        "https://static.cninfo.com.cn/finalpage/2026-08-07/1225462420.PDF#page=7"
+      ],
+      [
+        "每日经济新闻 · 11月22日工商穿透及采访",
+        "https://www.nbd.com.cn/articles/2026-11-22/4655143.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "首轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "中国移动",
+    "target": "deepseek",
+    "detail": "2026年11月，中移投资控股经杭州程砚间接投资。",
+    "sourceName": "每日经济新闻｜2026年11月工商变更及记者调查",
+    "url": "https://www.nbd.com.cn/articles/2026-11-19/4653116.html",
+    "sources": [
+      [
+        "每日经济新闻｜2026年11月工商变更及记者调查",
+        "https://www.nbd.com.cn/articles/2026-11-19/4653116.html"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "美团",
+    "target": "deepseek",
+    "detail": "2026年11月，美团龙珠关联主体福州荟珠经杭州程砚间接投资。",
+    "sourceName": "每日经济新闻｜2026年11月工商变更及记者调查",
+    "url": "https://www.nbd.com.cn/articles/2026-11-19/4653116.html",
+    "sources": [
+      [
+        "每日经济新闻｜2026年11月工商变更及记者调查",
+        "https://www.nbd.com.cn/articles/2026-11-19/4653116.html"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "君联资本",
+    "target": "deepseek",
+    "detail": "2026年11月，杭州君联嘉途经杭州程砚间接投资。",
+    "sourceName": "每日经济新闻｜2026年11月工商变更及记者调查",
+    "url": "https://www.nbd.com.cn/articles/2026-11-19/4653116.html",
+    "sources": [
+      [
+        "每日经济新闻｜2026年11月工商变更及记者调查",
+        "https://www.nbd.com.cn/articles/2026-11-19/4653116.html"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "小红书",
+    "target": "deepseek",
+    "detail": "2026年11月，关联主体行吟信息科技经杭州程砚间接投资。",
+    "sourceName": "每日经济新闻｜2026年11月工商变更及记者调查",
+    "url": "https://www.nbd.com.cn/articles/2026-11-19/4653116.html",
+    "sources": [
+      [
+        "每日经济新闻｜2026年11月工商变更及记者调查",
+        "https://www.nbd.com.cn/articles/2026-11-19/4653116.html"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "CPE 源峰",
+    "target": "deepseek",
+    "detail": "2026年11月，杭州源峰磐睿经杭州程砚间接投资。",
+    "sourceName": "每日经济新闻｜2026年11月工商变更及记者调查",
+    "url": "https://www.nbd.com.cn/articles/2026-11-19/4653116.html",
+    "sources": [
+      [
+        "每日经济新闻｜2026年11月工商变更及记者调查",
+        "https://www.nbd.com.cn/articles/2026-11-19/4653116.html"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "国家人工智能产业投资基金",
+    "target": "deepseek",
+    "detail": "2026年首轮直接入股。11月工商变更后，基金直接持有深度求索约0.3925%。",
+    "sourceName": "每日经济新闻｜工商登记",
+    "url": "https://m.nbd.com.cn/articles/2026-11-20/4653473.html",
+    "sources": [
+      [
+        "每日经济新闻｜工商登记",
+        "https://m.nbd.com.cn/articles/2026-11-20/4653473.html"
+      ],
+      [
+        "巨潮资讯 · 深度求索第一轮后的股权结构",
+        "https://static.cninfo.com.cn/finalpage/2026-08-07/1225462420.PDF#page=7"
+      ],
+      [
+        "经济参考报 · 11月23日出资人核对",
+        "https://www.jjckb.cn/20261123/5d95f9b9393048b89ae11a3be45fb012/c.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "首轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "高瓴",
+    "target": "zhipu",
+    "detail": "智谱在融资公告中将高瓴列为投资方。",
+    "sourceName": "智谱官网｜融资公告",
+    "url": "https://www.zhipuai.cn/zh/news/73",
+    "sources": [
+      [
+        "智谱官网｜融资公告",
+        "https://www.zhipuai.cn/zh/news/73"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "美团",
+    "target": "zhipu",
+    "detail": "全资子公司天津三快在 B2 轮第一阶段认购 3 亿元人民币，2023 年 7 月完成。",
+    "sourceName": "港交所｜智谱招股章程",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=126",
+    "sources": [
+      [
+        "港交所｜智谱招股章程",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=126"
+      ],
+      [
+        "港交所｜美团与天津三快的关系",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=139"
+      ],
+      [
+        "智谱官网｜融资公告",
+        "https://www.zhipuai.cn/zh/news/73"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "B2 轮第一阶段",
+        "amount": "3 亿元人民币",
+        "currency": "CNY",
+        "scope": "投资方出资"
+      }
+    ]
+  },
+  {
+    "source": "阿里巴巴",
+    "target": "zhipu",
+    "detail": "智谱在融资公告中将阿里巴巴列为投资方。",
+    "sourceName": "智谱官网｜融资公告",
+    "url": "https://www.zhipuai.cn/zh/news/73",
+    "sources": [
+      [
+        "智谱官网｜融资公告",
+        "https://www.zhipuai.cn/zh/news/73"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "腾讯",
+    "target": "zhipu",
+    "detail": "广西腾讯创业投资有限公司在 B4 轮认购 2 亿元人民币。智谱于 2024 年 8 月完成该轮融资。",
+    "sourceName": "港交所｜智谱招股章程",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=128",
+    "sources": [
+      [
+        "港交所｜智谱招股章程",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=128"
+      ],
+      [
+        "智谱官网｜融资公告",
+        "https://www.zhipuai.cn/zh/news/73"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "B4 轮",
+        "amount": "2 亿元人民币",
+        "currency": "CNY",
+        "scope": "投资方出资"
+      }
+    ]
+  },
+  {
+    "source": "小米",
+    "target": "zhipu",
+    "detail": "智谱在融资公告中将小米列为投资方。",
+    "sourceName": "智谱官网｜融资公告",
+    "url": "https://www.zhipuai.cn/zh/news/73",
+    "sources": [
+      [
+        "智谱官网｜融资公告",
+        "https://www.zhipuai.cn/zh/news/73"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "蚂蚁集团",
+    "target": "zhipu",
+    "detail": "旗下投资载体上海云玡、上海飞玡在 B3、B4、B5 分期合计认购 6 亿元人民币，另有老股转让。",
+    "sourceName": "港交所｜智谱招股章程",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=127",
+    "sources": [
+      [
+        "港交所｜智谱招股章程",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=127"
+      ],
+      [
+        "港交所｜B4、B5 轮明细",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=129"
+      ],
+      [
+        "港交所｜投资载体与蚂蚁集团的关系",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=140"
+      ],
+      [
+        "智谱官网｜融资公告",
+        "https://www.zhipuai.cn/zh/news/73"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "B3、B4、B5",
+        "amount": "6 亿元人民币",
+        "currency": "CNY",
+        "scope": "投资方多轮合计"
+      }
+    ]
+  },
+  {
+    "source": "顺为资本",
+    "target": "zhipu",
+    "detail": "智谱在融资公告中将顺为资本列为投资方。",
+    "sourceName": "智谱官网｜融资公告",
+    "url": "https://www.zhipuai.cn/zh/news/73",
+    "sources": [
+      [
+        "智谱官网｜融资公告",
+        "https://www.zhipuai.cn/zh/news/73"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "红杉中国",
+    "target": "zhipu",
+    "detail": "智谱融资公告列名红杉中国。招股书披露，厦门红杉雅恒基金在 B4 轮及 B5-1 轮分别认购 1 亿元和 1,500 万元人民币。",
+    "sourceName": "港交所｜智谱招股章程",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=128",
+    "sources": [
+      [
+        "港交所｜智谱招股章程",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=128"
+      ],
+      [
+        "港交所｜签约时的基金全称",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=490"
+      ],
+      [
+        "智谱官网｜融资公告",
+        "https://www.zhipuai.cn/zh/news/73"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "B4 轮",
+        "amount": "1 亿元",
+        "currency": "CNY",
+        "scope": "投资方出资"
+      },
+      {
+        "round": "B5-1 轮",
+        "amount": "1,500 万元人民币",
+        "currency": "CNY",
+        "scope": "投资方出资"
+      }
+    ]
+  },
+  {
+    "source": "君联资本",
+    "target": "zhipu",
+    "detail": "君联相道、君联锦帆及社保中关村创新基金由君联资本管理。招股书列有 B1、B2、B3、B4、B5、B6 的认购记录，其中君联相道在 B1 轮出资 1.25 亿元人民币。",
+    "sourceName": "港交所｜智谱招股章程",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=126",
+    "sources": [
+      [
+        "港交所｜智谱招股章程",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=126"
+      ],
+      [
+        "港交所｜三支基金的管理关系",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=139"
+      ],
+      [
+        "智谱官网｜融资公告",
+        "https://www.zhipuai.cn/zh/news/73"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "B1 轮",
+        "amount": "1.25 亿元人民币",
+        "currency": "CNY",
+        "scope": "投资方出资"
+      },
+      {
+        "round": "B2、B3、B4、B5、B6",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "启明创投",
+    "target": "zhipu",
+    "detail": "联合领投 B1 轮，继续参与 B2、B4 轮。启明融干、启明融凯两支基金三轮新股认购合计约 1.54 亿元人民币。",
+    "sourceName": "港交所｜智谱招股章程",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=126",
+    "sources": [
+      [
+        "港交所｜智谱招股章程",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=126"
+      ],
+      [
+        "港交所｜B2 及 B4 轮认购",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=128"
+      ],
+      [
+        "启明创投｜上市回顾",
+        "https://www.qimingvc.com/cn/node/7560"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "B1、B2、B4",
+        "amount": "约 1.54 亿元人民币",
+        "currency": "CNY",
+        "scope": "投资方多轮合计"
+      }
+    ]
+  },
+  {
+    "source": "北京人工智能产业投资基金",
+    "target": "zhipu",
+    "detail": "北京市人工智能产业投资基金（有限合伙）在 B5-2 轮和 B6-3+ 轮分别认购 2 亿元人民币，合计 4 亿元。",
+    "sourceName": "港交所｜智谱招股章程",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=129",
+    "sources": [
+      [
+        "港交所｜智谱招股章程",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=129"
+      ],
+      [
+        "港交所｜B6-3+ 轮认购",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=131"
+      ],
+      [
+        "北京市投资促进服务局｜追加投资公告",
+        "https://invest.beijing.gov.cn/zwgk/sqgzdt/202504/t20250429_4078312.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "B5-2 轮",
+        "amount": "2 亿元人民币",
+        "currency": "CNY",
+        "scope": "投资方出资"
+      },
+      {
+        "round": "B6-3+ 轮",
+        "amount": "2 亿元人民币",
+        "currency": "CNY",
+        "scope": "投资方出资"
+      }
+    ]
+  },
+  {
+    "source": "高瓴",
+    "target": "minimax",
+    "detail": "据晚点采访，高瓴领投天使轮，并在此后多次追加投资。招股书列示其关联持股主体 Miheng Holdings Limited。",
+    "sourceName": "MiniMax 招股书（港交所）",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=226",
+    "sources": [
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=226"
+      ],
+      [
+        "晚点 LatePost 对创始团队与多位投资人的采访（新浪转载）",
+        "https://finance.sina.com.cn/stock/marketresearch/2026-01-09/doc-inhfswxt0514555.shtml"
+      ],
+      [
+        "MiniMax｜港交所招股书",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=225"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "腾讯",
+    "target": "minimax",
+    "detail": "据晚点采访，腾讯于2023年参与第三轮融资，出资5,000万美元。招股书列名其全资子公司 Image Frame Investment (HK) Limited。",
+    "sourceName": "MiniMax 招股书（港交所）",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=225",
+    "sources": [
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=225"
+      ],
+      [
+        "晚点 LatePost 对创始团队与多位投资人的采访（新浪转载）",
+        "https://finance.sina.com.cn/stock/marketresearch/2026-01-09/doc-inhfswxt0514555.shtml"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "第三轮",
+        "amount": "5,000万美元",
+        "currency": "USD",
+        "scope": "投资方出资"
+      }
+    ]
+  },
+  {
+    "source": "米哈游",
+    "target": "minimax",
+    "detail": "2021年首次投资。招股书将 miHoYo Limited 与上海米哈游阿尔戈科技有限公司合并列为领航资深独立投资者，两家在上市前合计持股6.40%。",
+    "sourceName": "MiniMax 招股书（港交所）",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=224",
+    "sources": [
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=224"
+      ],
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=223"
+      ],
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=230"
+      ],
+      [
+        "MiniMax｜港交所招股书",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=225"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "红杉中国",
+    "target": "minimax",
+    "detail": "据晚点采访，红杉中国于2023年7月领投 A+ 轮，随后继续投资。旗下基金通过 Himalia Holding 和 HSG Growth VII Holdco E 在上市前合计持股3.81%。",
+    "sourceName": "MiniMax 招股书（港交所）",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=227",
+    "sources": [
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=227"
+      ],
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=231"
+      ],
+      [
+        "晚点 LatePost 对创始团队与多位投资人的采访（新浪转载）",
+        "https://finance.sina.com.cn/stock/marketresearch/2026-01-09/doc-inhfswxt0514555.shtml"
+      ],
+      [
+        "MiniMax｜港交所招股书",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=225"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "A+ 轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "IDG 资本",
+    "target": "minimax",
+    "detail": "参与天使轮。旗下两家投资主体在上市申请时合计持股约3.08%。2026年1月IPO中，IDG Breyer Capital Fund 认购1,500万美元基石份额，实获配707,320股。",
+    "sourceName": "MiniMax 招股书（港交所）",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=225",
+    "sources": [
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=225"
+      ],
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=397"
+      ],
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=394"
+      ],
+      [
+        "MiniMax 最终发售及配发结果（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0108/2026010801342.pdf#page=6"
+      ],
+      [
+        "晚点 LatePost 对创始团队与多位投资人的采访（新浪转载）",
+        "https://finance.sina.com.cn/stock/marketresearch/2026-01-09/doc-inhfswxt0514555.shtml"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      },
+      {
+        "round": "IPO",
+        "amount": "1,500万美元",
+        "currency": "USD",
+        "scope": "基石认购"
+      }
+    ]
+  },
+  {
+    "source": "阿里巴巴",
+    "target": "minimax",
+    "detail": "据晚点采访，阿里在2024年3月交割的一轮融资中出资4亿美元，整轮6.54亿美元。其间接全资子公司 Alisoft China 随后在2026年1月IPO中认购3,000万美元基石份额，实获配1,414,640股。",
+    "sourceName": "MiniMax 招股书（港交所）",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=222",
+    "sources": [
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=222"
+      ],
+      [
+        "晚点 LatePost 对创始团队与多位投资人的采访（新浪转载）",
+        "https://finance.sina.com.cn/stock/marketresearch/2026-01-09/doc-inhfswxt0514555.shtml"
+      ],
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=394"
+      ],
+      [
+        "MiniMax 最终发售及配发结果（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0108/2026010801342.pdf#page=5"
+      ],
+      [
+        "科创板日报，领投报道",
+        "https://www.cls.cn/detail/1610025"
+      ],
+      [
+        "MiniMax｜港交所招股书",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=225"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "2024 年 3 月交割",
+        "amount": "4亿美元",
+        "currency": "USD",
+        "scope": "投资方出资"
+      },
+      {
+        "round": "2024 年 3 月交割",
+        "amount": "6.54亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      },
+      {
+        "round": "IPO",
+        "amount": "3,000万美元",
+        "currency": "USD",
+        "scope": "基石认购"
+      }
+    ]
+  },
+  {
+    "source": "云启资本",
+    "target": "minimax",
+    "detail": "云启官网将MiniMax列为2021年天使轮投资。MiniMax招股书列示 Planetree 旗下三家持股主体，赴港上市前合计持股1.03%。",
+    "sourceName": "云启资本投资组合",
+    "url": "https://yunqi.vc/invest",
+    "sources": [
+      [
+        "云启资本投资组合",
+        "https://yunqi.vc/invest"
+      ],
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=233"
+      ],
+      [
+        "兆日科技年报：云启基金更名为 Planetree",
+        "https://static.cninfo.com.cn/finalpage/2025-04-24/1223247045.PDF#page=22"
+      ],
+      [
+        "晚点 LatePost 对创始团队与多位投资人的采访（新浪转载）",
+        "https://finance.sina.com.cn/stock/marketresearch/2026-01-09/doc-inhfswxt0514555.shtml"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "小红书",
+    "target": "minimax",
+    "detail": "据晚点对创始团队及多位投资人的采访，小红书作为战略投资方参与2023年的第三轮融资。该轮合计约2.6亿美元。",
+    "sourceName": "晚点 LatePost 对创始团队与多位投资人的采访（新浪转载）",
+    "url": "https://finance.sina.com.cn/stock/marketresearch/2026-01-09/doc-inhfswxt0514555.shtml",
+    "sources": [
+      [
+        "晚点 LatePost 对创始团队与多位投资人的采访（新浪转载）",
+        "https://finance.sina.com.cn/stock/marketresearch/2026-01-09/doc-inhfswxt0514555.shtml"
+      ],
+      [
+        "证券时报，2026年1月9日",
+        "https://www.stcn.com/article/detail/3582562.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "第三轮",
+        "amount": "约2.6亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "明势资本",
+    "target": "minimax",
+    "detail": "据晚点采访，明势在第二轮首次投资，累计参与六轮。招股书将 Future Capital Discovery Fund IV 和 Ideafication Holdings 列为黄明明控制的投资主体。",
+    "sourceName": "MiniMax 招股书（港交所）",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=228",
+    "sources": [
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=228"
+      ],
+      [
+        "晚点 LatePost 对创始团队与多位投资人的采访（新浪转载）",
+        "https://finance.sina.com.cn/stock/marketresearch/2026-01-09/doc-inhfswxt0514555.shtml"
+      ],
+      [
+        "证券时报｜据 MiniMax 招股书整理",
+        "https://www.stcn.com/article/detail/3582562.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "第二轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "小米",
+    "target": "minimax",
+    "detail": "据晚点对创始团队及多位投资人的采访，小米参与2023年的第三轮融资，与顺为资本分别列名。该轮合计约2.6亿美元。",
+    "sourceName": "晚点 LatePost 对创始团队与多位投资人的采访（新浪转载）",
+    "url": "https://finance.sina.com.cn/stock/marketresearch/2026-01-09/doc-inhfswxt0514555.shtml",
+    "sources": [
+      [
+        "晚点 LatePost 对创始团队与多位投资人的采访（新浪转载）",
+        "https://finance.sina.com.cn/stock/marketresearch/2026-01-09/doc-inhfswxt0514555.shtml"
+      ],
+      [
+        "证券时报，2026年1月9日",
+        "https://www.stcn.com/article/detail/3582562.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "第三轮",
+        "amount": "约2.6亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "美团",
+    "target": "moonshot",
+    "detail": "美团龙珠合伙人2026年11月披露，首次投资3,000万美元，累计参与六轮。美团龙珠领投2026年5月约20亿美元融资，顺为资本披露龙珠在该轮出资超2亿美元。",
+    "sourceName": "投中网｜美团龙珠合伙人现场发言",
+    "url": "https://m.chinaventure.com.cn/news/80-20261124-394178.html",
+    "sources": [
+      [
+        "投中网｜美团龙珠合伙人现场发言",
+        "https://m.chinaventure.com.cn/news/80-20261124-394178.html"
+      ],
+      [
+        "顺为资本官网｜顺为5月回顾",
+        "https://shunwei.com/news/2736"
+      ],
+      [
+        "界面新闻｜2026年5月轮融资报道",
+        "https://finance.eastmoney.com/a/202605073729545051.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "首次投资",
+        "amount": "3,000万美元",
+        "currency": "USD",
+        "scope": "投资方出资"
+      },
+      {
+        "round": "2026 年 5 月融资",
+        "amount": "约20亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      },
+      {
+        "round": "2026 年 5 月融资",
+        "amount": "超2亿美元",
+        "currency": "USD",
+        "scope": "投资方出资"
+      }
+    ]
+  },
+  {
+    "source": "小红书",
+    "target": "moonshot",
+    "detail": "据报道，参与2024年2月公布的超10亿美元融资（整轮）。",
+    "sourceName": "科创板日报｜月之暗面融资报道",
+    "url": "https://m.cls.cn/detail/1598175",
+    "sources": [
+      [
+        "科创板日报｜月之暗面融资报道",
+        "https://m.cls.cn/detail/1598175"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "2024 年 2 月融资",
+        "amount": "超10亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "阿里巴巴",
+    "target": "moonshot",
+    "detail": "阿里2024财年合计投资约8亿美元，取得当时约36%的股权。2025年12月公布的 C 轮中追加投资。",
+    "sourceName": "阿里巴巴 2024 财年 20-F 年报",
+    "url": "https://www.sec.gov/Archives/edgar/data/1577552/000095017024063767/baba-20240331.htm",
+    "sources": [
+      [
+        "阿里巴巴 2024 财年 20-F 年报",
+        "https://www.sec.gov/Archives/edgar/data/1577552/000095017024063767/baba-20240331.htm"
+      ],
+      [
+        "投中网｜公司创始人内部信及融资报道",
+        "https://www.chinaventure.com.cn/news/80-20260104-389593.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "2024 财年",
+        "amount": "约8亿美元",
+        "currency": "USD",
+        "scope": "投资方期间合计"
+      },
+      {
+        "round": "C 轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "IDG 资本",
+    "target": "moonshot",
+    "detail": "领投2025年12月公布的 C 轮，整轮融资5亿美元。 2026年7月境内工商确权时，其管理的深圳和谐成长三期为第一大机构股东。",
+    "sourceName": "投中网｜公司创始人内部信及融资报道",
+    "url": "https://www.chinaventure.com.cn/news/80-20260104-389593.html",
+    "sources": [
+      [
+        "投中网｜公司创始人内部信及融资报道",
+        "https://www.chinaventure.com.cn/news/80-20260104-389593.html"
+      ],
+      [
+        "21世纪经济报道｜境内主体股改后的工商资料",
+        "https://m.21jingji.com/article/20260730/herald/533724f48f4a0c66fc447dd09239332f.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "C 轮",
+        "amount": "5亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "腾讯",
+    "target": "moonshot",
+    "detail": "作为老股东追加投资2025年12月公布的 C 轮，整轮融资5亿美元。",
+    "sourceName": "投中网｜公司创始人内部信及融资报道",
+    "url": "https://www.chinaventure.com.cn/news/80-20260104-389593.html",
+    "sources": [
+      [
+        "投中网｜公司创始人内部信及融资报道",
+        "https://www.chinaventure.com.cn/news/80-20260104-389593.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "C 轮",
+        "amount": "5亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "红杉中国",
+    "target": "moonshot",
+    "detail": "参与2023年天使轮，以及2024年2月公布的超10亿美元融资（整轮）。",
+    "sourceName": "科创板日报｜月之暗面融资报道",
+    "url": "https://m.cls.cn/detail/1598175",
+    "sources": [
+      [
+        "科创板日报｜月之暗面融资报道",
+        "https://m.cls.cn/detail/1598175"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      },
+      {
+        "round": "2024 年 2 月融资",
+        "amount": "超10亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "真格基金",
+    "target": "moonshot",
+    "detail": "据报道，与红杉中国参与2023年天使轮。",
+    "sourceName": "科创板日报｜月之暗面融资报道",
+    "url": "https://m.cls.cn/detail/1598175",
+    "sources": [
+      [
+        "科创板日报｜月之暗面融资报道",
+        "https://m.cls.cn/detail/1598175"
+      ],
+      [
+        "36氪｜投资机构合伙人现场访谈",
+        "https://www.36kr.com/p/2827901922855171"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "水木资本",
+    "target": "moonshot",
+    "detail": "参与2026年5月公布的融资，美团龙珠领投，整轮约20亿美元。",
+    "sourceName": "界面新闻｜据交易财务顾问华峰资本",
+    "url": "https://finance.eastmoney.com/a/202605073729545051.html",
+    "sources": [
+      [
+        "界面新闻｜据交易财务顾问华峰资本",
+        "https://finance.eastmoney.com/a/202605073729545051.html"
+      ],
+      [
+        "CB Insights · Tsing Ventures 投资组合",
+        "https://www.cbinsights.com/investor/tsing-ventures"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "2026 年 5 月融资",
+        "amount": "约20亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "中国移动",
+    "target": "moonshot",
+    "detail": "参与2026年5月公布的融资，美团龙珠领投，整轮约20亿美元。",
+    "sourceName": "界面新闻｜据交易财务顾问华峰资本",
+    "url": "https://finance.eastmoney.com/a/202605073729545051.html",
+    "sources": [
+      [
+        "界面新闻｜据交易财务顾问华峰资本",
+        "https://finance.eastmoney.com/a/202605073729545051.html"
+      ],
+      [
+        "顺为资本官网｜顺为5月回顾",
+        "https://shunwei.com/news/2736"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "2026 年 5 月融资",
+        "amount": "约20亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "CPE 源峰",
+    "target": "moonshot",
+    "detail": "参与2026年5月公布的融资，美团龙珠领投，整轮约20亿美元。",
+    "sourceName": "界面新闻｜据交易财务顾问华峰资本",
+    "url": "https://finance.eastmoney.com/a/202605073729545051.html",
+    "sources": [
+      [
+        "界面新闻｜据交易财务顾问华峰资本",
+        "https://finance.eastmoney.com/a/202605073729545051.html"
+      ],
+      [
+        "顺为资本官网｜顺为5月回顾",
+        "https://shunwei.com/news/2736"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "2026 年 5 月融资",
+        "amount": "约20亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "砺思资本",
+    "target": "moonshot",
+    "detail": "砺思资本2024年3月在其公众号披露，自首轮起连续三轮投资月之暗面。",
+    "sourceName": "中新经纬｜引述砺思资本公众号披露",
+    "url": "https://finance.sina.cn/tech/2024-03-25/detail-inapppaq1605151.d.html",
+    "sources": [
+      [
+        "中新经纬｜引述砺思资本公众号披露",
+        "https://finance.sina.cn/tech/2024-03-25/detail-inapppaq1605151.d.html"
+      ],
+      [
+        "投资界｜月之暗面 A+ 轮融资记录",
+        "https://vc.pedaily.cn/invest/306893.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "首轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "高榕创投",
+    "target": "moonshot",
+    "detail": "2024 年融资中参投。该轮融资规模逾 3 亿美元。 另据 36氪融资记录，该机构参与 2026 年 2 月 C+ 轮，整轮融资总额超 7 亿美元。",
+    "sourceName": "投中研究院，2024 年 8 月募投统计（第 14 页）",
+    "url": "https://pdf.dfcfw.com/pdf/H301_AP202409091639802825_1.pdf#page=14",
+    "sources": [
+      [
+        "投中研究院，2024 年 8 月募投统计（第 14 页）",
+        "https://pdf.dfcfw.com/pdf/H301_AP202409091639802825_1.pdf#page=14"
+      ],
+      [
+        "36氪 · 月之暗面融资记录",
+        "https://pitchhub.36kr.com/project/2298265962431748"
+      ],
+      [
+        "36氪｜投资机构合伙人现场访谈",
+        "https://www.36kr.com/p/2827901922855171"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "2024 年融资",
+        "amount": "逾 3 亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      },
+      {
+        "round": "C+ 轮",
+        "amount": "超 7 亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "凯辉基金",
+    "target": "moonshot",
+    "detail": "凯辉创新基金将月之暗面列为被投企业。36氪融资数据库将凯辉列入 2026 年 2 月融资投资方，该轮合计超 7 亿美元。",
+    "sourceName": "凯辉创新基金投资组合",
+    "url": "https://cathayinnovation.com/portfolio/",
+    "sources": [
+      [
+        "凯辉创新基金投资组合",
+        "https://cathayinnovation.com/portfolio/"
+      ],
+      [
+        "36氪 · 月之暗面融资记录",
+        "https://pitchhub.36kr.com/project/2298265962431748"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "2026 年 2 月融资",
+        "amount": "超 7 亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "今日资本",
+    "target": "moonshot",
+    "detail": "创始人徐新披露，今日资本于2023年5月首次投资月之暗面，2024年7月再次投资。",
+    "sourceName": "第一财经｜今日资本创始人徐新声明",
+    "url": "https://m.yicai.com/news/102186121.html",
+    "sources": [
+      [
+        "第一财经｜今日资本创始人徐新声明",
+        "https://m.yicai.com/news/102186121.html"
+      ],
+      [
+        "交银国际研究，2024-07-25（第 63 页）",
+        "https://files.bocomgroup.com/download/Internet_Sector-240725s.pdf#page=63"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "五源资本",
+    "target": "moonshot",
+    "detail": "交银国际列其为月之暗面 2024 年 5 月融资投资方。 另据 36氪融资记录，该机构参与 2026 年 2 月 C+ 轮，整轮融资总额超 7 亿美元。",
+    "sourceName": "交银国际研究，2024-07-25（第 63 页）",
+    "url": "https://files.bocomgroup.com/download/Internet_Sector-240725s.pdf#page=63",
+    "sources": [
+      [
+        "交银国际研究，2024-07-25（第 63 页）",
+        "https://files.bocomgroup.com/download/Internet_Sector-240725s.pdf#page=63"
+      ],
+      [
+        "36氪 · 月之暗面融资记录",
+        "https://pitchhub.36kr.com/project/2298265962431748"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "C+ 轮",
+        "amount": "超 7 亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "蓝驰创投",
+    "target": "moonshot",
+    "detail": "蓝驰披露其于 2023 年参与月之暗面 A 轮融资。",
+    "sourceName": "蓝驰创投官方披露",
+    "url": "https://lanchiventures.com/lanchi-ventures-closes-usd560-million-dual-currency-fund-doubling-down-on-ai-and-frontier-tech/",
+    "sources": [
+      [
+        "蓝驰创投官方披露",
+        "https://lanchiventures.com/lanchi-ventures-closes-usd560-million-dual-currency-fund-doubling-down-on-ai-and-frontier-tech/"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "A 轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "九安医疗",
+    "target": "moonshot",
+    "detail": "公司公告披露两笔投资协议。2023 年 8 月，九安香港签约投资等值约 1,000 万美元。2024 年 3 月，九安香港间接持有 98.68% 出资份额的天津九尚一号签约投资等值约 2,000 万美元。 另据 36氪融资记录，该机构参与 2026 年 2 月 C+ 轮，整轮融资总额超 7 亿美元。",
+    "sourceName": "九安医疗公告 2024-017（第 2 页）",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-03-25/1219390600.PDF#page=2",
+    "sources": [
+      [
+        "九安医疗公告 2024-017（第 2 页）",
+        "https://static.cninfo.com.cn/finalpage/2024-03-25/1219390600.PDF#page=2"
+      ],
+      [
+        "36氪 · 月之暗面融资记录",
+        "https://pitchhub.36kr.com/project/2298265962431748"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "C+ 轮",
+        "amount": "超 7 亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      },
+      {
+        "round": "2023 年 8 月签约",
+        "amount": "等值约 1,000 万美元",
+        "currency": "USD",
+        "scope": "签约金额"
+      },
+      {
+        "round": "2024 年 3 月签约",
+        "amount": "等值约 2,000 万美元",
+        "currency": "USD",
+        "scope": "签约金额"
+      }
+    ]
+  },
+  {
+    "source": "顺为资本",
+    "target": "moonshot",
+    "detail": "顺为披露，自2023年 A1 轮起连续参与月之暗面四轮融资。",
+    "sourceName": "顺为资本官网｜顺为5月回顾",
+    "url": "https://shunwei.com/news/2736",
+    "sources": [
+      [
+        "顺为资本官网｜顺为5月回顾",
+        "https://shunwei.com/news/2736"
+      ],
+      [
+        "顺为资本 · Kimi 月之暗面投资回顾",
+        "https://shunwei.com/?taxonomy=&term="
+      ]
+    ],
+    "terms": [
+      {
+        "round": "A1 轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "北京人工智能产业投资基金",
+    "target": "moonshot",
+    "detail": "2026 年 5 月，新京报援引知情人士称北京人工智能基金参投月之暗面。",
+    "sourceName": "新京报贝壳财经，2026-05-20",
+    "url": "https://m.bjnews.com.cn/detail/1779266191129382.html",
+    "sources": [
+      [
+        "新京报贝壳财经，2026-05-20",
+        "https://m.bjnews.com.cn/detail/1779266191129382.html"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "高榕创投",
+    "target": "pragmatik",
+    "detail": "联合领投首轮。The Information 援引知情人士称，该机构出资约 1 亿美元。",
+    "sourceName": "The Information，首轮出资报道",
+    "url": "https://www.theinformation.com/briefings/exclusive-tencent-backs-former-alibaba-researchers-new-ai-lab",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "首轮",
+        "amount": "约 1 亿美元",
+        "currency": "USD",
+        "scope": "投资方出资"
+      }
+    ]
+  },
+  {
+    "source": "红杉中国",
+    "target": "pragmatik",
+    "detail": "联合领投首轮。The Information 援引知情人士称，该机构出资约 1 亿美元。",
+    "sourceName": "The Information，首轮出资报道",
+    "url": "https://www.theinformation.com/briefings/exclusive-tencent-backs-former-alibaba-researchers-new-ai-lab",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "首轮",
+        "amount": "约 1 亿美元",
+        "currency": "USD",
+        "scope": "投资方出资"
+      }
+    ]
+  },
+  {
+    "source": "腾讯",
+    "target": "pragmatik",
+    "detail": "参与首轮。The Information 援引知情人士称，腾讯出资约 2,000 万美元。",
+    "sourceName": "The Information，首轮出资报道",
+    "url": "https://www.theinformation.com/briefings/exclusive-tencent-backs-former-alibaba-researchers-new-ai-lab",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "首轮",
+        "amount": "约 2,000 万美元",
+        "currency": "USD",
+        "scope": "投资方出资"
+      }
+    ]
+  },
+  {
+    "source": "阿里巴巴",
+    "target": "unipat",
+    "detail": "投中网报道，阿里巴巴领投 2026 年 11 月披露的新一轮融资，整轮为 3 亿美元。",
+    "sourceName": "投中网，2026-11-06",
+    "url": "https://m.chinaventure.com.cn/news/80-20261106-393945.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "2026 年 11 月披露",
+        "amount": "3 亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "腾讯",
+    "target": "unipat",
+    "detail": "参与 2026 年 11 月披露的新一轮融资，整轮为 3 亿美元。",
+    "sourceName": "投中网，2026-11-06",
+    "url": "https://m.chinaventure.com.cn/news/80-20261106-393945.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "2026 年 11 月披露",
+        "amount": "3 亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "红杉中国",
+    "target": "unipat",
+    "detail": "作为原有股东追加投资，参与 2026 年 11 月披露的 3 亿美元融资。",
+    "sourceName": "投中网，2026-11-06",
+    "url": "https://m.chinaventure.com.cn/news/80-20261106-393945.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "2026 年 11 月披露",
+        "amount": "3 亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "砺思资本",
+    "target": "unipat",
+    "detail": "投中网将该机构列为本轮融资前的股东。",
+    "sourceName": "投中网，2026-11-06",
+    "url": "https://m.chinaventure.com.cn/news/80-20261106-393945.html",
+    "status": "reported",
+    "terms": []
+  },
+  {
+    "source": "红杉中国",
+    "target": "naive",
+    "detail": "投资界披露参与Pre-A 轮（整轮1.8亿美元）、Pre-A+ 轮（整轮1.2亿美元）。",
+    "sourceName": "新浪财经转述 The Information",
+    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-09-18/doc-inishenx0247774.shtml",
+    "status": "reported",
+    "sources": [
+      [
+        "投资界 · Naive AI Pre-A 轮融资记录",
+        "https://vc.pedaily.cn/invest/427807.html"
+      ],
+      [
+        "投资界 · Naive AI Pre-A+ 轮融资记录",
+        "https://vc.pedaily.cn/invest/428598.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "Pre-A 轮",
+        "amount": "1.8亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      },
+      {
+        "round": "Pre-A+ 轮",
+        "amount": "1.2亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "IDG 资本",
+    "target": "naive",
+    "detail": "投资界披露参与Pre-A 轮（整轮1.8亿美元）。",
+    "sourceName": "新浪财经转述 The Information",
+    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-09-18/doc-inishenx0247774.shtml",
+    "status": "reported",
+    "sources": [
+      [
+        "投资界 · Naive AI Pre-A 轮融资记录",
+        "https://vc.pedaily.cn/invest/427807.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "Pre-A 轮",
+        "amount": "1.8亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "腾讯",
+    "target": "naive",
+    "detail": "投资界披露参与天使轮（整轮1亿美元）、Pre-A+ 轮（整轮1.2亿美元）。",
+    "sourceName": "新浪财经转述 The Information",
+    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-09-18/doc-inishenx0247774.shtml",
+    "status": "reported",
+    "sources": [
+      [
+        "投资界 · Naive AI 天使轮融资记录",
+        "https://vc.pedaily.cn/invest/428303.html"
+      ],
+      [
+        "投资界 · Naive AI Pre-A+ 轮融资记录",
+        "https://vc.pedaily.cn/invest/428598.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": "1亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      },
+      {
+        "round": "Pre-A+ 轮",
+        "amount": "1.2亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "君联资本",
+    "target": "naive",
+    "detail": "投资界披露参与Pre-A 轮（整轮1.8亿美元）。",
+    "sourceName": "雷锋网",
+    "url": "https://www.leiphone.com/category/industrynews/f0nfLFiAdLXtig24.html",
+    "status": "reported",
+    "sources": [
+      [
+        "投资界 · Naive AI Pre-A 轮融资记录",
+        "https://vc.pedaily.cn/invest/427807.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "Pre-A 轮",
+        "amount": "1.8亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "高瓴",
+    "target": "kunlunxing",
+    "detail": "36氪将该机构列为早期投资方，三轮合计数十亿元人民币。",
+    "sourceName": "36氪",
+    "url": "https://eu.36kr.com/zh/p/3865188719121668",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "早期三轮",
+        "amount": "数十亿元人民币",
+        "currency": "CNY",
+        "scope": "公司多轮合计"
+      }
+    ]
+  },
+  {
+    "source": "高榕创投",
+    "target": "kunlunxing",
+    "detail": "36氪将该机构列为早期投资方，三轮合计数十亿元人民币。",
+    "sourceName": "36氪",
+    "url": "https://eu.36kr.com/zh/p/3865188719121668",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "早期三轮",
+        "amount": "数十亿元人民币",
+        "currency": "CNY",
+        "scope": "公司多轮合计"
+      }
+    ]
+  },
+  {
+    "source": "高瓴",
+    "target": "physis",
+    "detail": "作为老股东追加种子++轮投资，2026 年 6 月披露，整轮超 1 亿美元。",
+    "sourceName": "证券时报",
+    "url": "https://www.stcn.com/article/detail/3967385.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "种子++轮",
+        "amount": "超 1 亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "五源资本",
+    "target": "physis",
+    "detail": "参与种子++轮，整轮融资超 1 亿美元。",
+    "sourceName": "证券时报",
+    "url": "https://www.stcn.com/article/detail/3967385.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "种子++轮",
+        "amount": "超 1 亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "蚂蚁集团",
+    "target": "physis",
+    "detail": "战略投资种子++轮，本轮合计超 1 亿美元。",
+    "sourceName": "证券时报",
+    "url": "https://www.stcn.com/article/detail/3967385.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "种子++轮",
+        "amount": "超 1 亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "凯辉基金",
+    "target": "tensorworld",
+    "detail": "联合领投天使轮。",
+    "sourceName": "东方财富，2026-11-10",
+    "url": "https://finance.eastmoney.com/a/202611103927259894.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "红杉中国",
+    "target": "tensorworld",
+    "detail": "联合领投天使轮。",
+    "sourceName": "东方财富，2026-11-10",
+    "url": "https://finance.eastmoney.com/a/202611103927259894.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "IDG 资本",
+    "target": "tensorworld",
+    "detail": "参与天使轮。",
+    "sourceName": "东方财富，2026-11-10",
+    "url": "https://finance.eastmoney.com/a/202611103927259894.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "美团",
+    "target": "tensorworld",
+    "detail": "联合领投天使+轮。",
+    "sourceName": "东方财富，2026-11-10",
+    "url": "https://finance.eastmoney.com/a/202611103927259894.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使+轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "蚂蚁集团",
+    "target": "tensorworld",
+    "detail": "参与天使轮，随后联合领投天使+轮，共有两轮具名记录。",
+    "sourceName": "东方财富，2026-11-10",
+    "url": "https://finance.eastmoney.com/a/202611103927259894.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      },
+      {
+        "round": "天使+轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "deepseek",
+    "target": "winverse",
+    "detail": "据报道拟领投种子轮，整轮预期数千万美元。截至资料日仍待最终交割确认。",
+    "sourceName": "财新引述彭博",
+    "url": "https://companies.caixin.com/m/2026-10-13/102492693.html",
+    "status": "pending",
+    "terms": [
+      {
+        "round": "种子轮",
+        "amount": "预期数千万美元",
+        "currency": "USD",
+        "scope": "拟融资整轮"
+      }
+    ]
+  },
+  {
+    "source": "美团",
+    "target": "winverse",
+    "detail": "旗下美团龙珠已承诺参与种子轮，整轮预期数千万美元。截至资料日仍待最终交割确认。",
+    "sourceName": "财新引述彭博",
+    "url": "https://companies.caixin.com/m/2026-10-13/102492693.html",
+    "status": "pending",
+    "terms": [
+      {
+        "round": "种子轮",
+        "amount": "预期数千万美元",
+        "currency": "USD",
+        "scope": "拟融资整轮"
+      }
+    ]
+  },
+  {
+    "source": "五源资本",
+    "target": "lanzhitan",
+    "detail": "孵化项目并领投天使轮，整轮融资近 3,000 万美元。",
+    "sourceName": "虎嗅",
+    "url": "https://www.huxiu.com/article/4895908.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": "近 3,000 万美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "IDG 资本",
+    "target": "lanzhitan",
+    "detail": "跟投天使轮，整轮融资近 3,000 万美元。",
+    "sourceName": "虎嗅",
+    "url": "https://www.huxiu.com/article/4895908.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": "近 3,000 万美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "顺为资本",
+    "target": "pokebot",
+    "detail": "跟投数千万美元天使轮，随后联合领投亿美元级 Pre-A 轮，合计两轮具名记录。",
+    "sourceName": "钛媒体，新浪财经转载",
+    "url": "https://finance.sina.com.cn/stock/t/2026-08-05/doc-inimfwqr1419954.shtml",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": "数千万美元",
+        "currency": "USD",
+        "scope": "整轮"
+      },
+      {
+        "round": "Pre-A 轮",
+        "amount": "亿美元级",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "云启资本",
+    "target": "pokebot",
+    "detail": "领投数千万美元天使轮，随后跟投亿美元级 Pre-A 轮，合计两轮具名记录。",
+    "sourceName": "钛媒体，新浪财经转载",
+    "url": "https://finance.sina.com.cn/stock/t/2026-08-05/doc-inimfwqr1419954.shtml",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": "数千万美元",
+        "currency": "USD",
+        "scope": "整轮"
+      },
+      {
+        "round": "Pre-A 轮",
+        "amount": "亿美元级",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "小米",
+    "target": "pokebot",
+    "detail": "跟投天使轮及 Pre-A 轮，共两轮具名记录。天使轮总额数千万美元，Pre-A 轮总额为亿美元级。",
+    "sourceName": "钛媒体，新浪财经转载",
+    "url": "https://finance.sina.com.cn/stock/t/2026-08-05/doc-inimfwqr1419954.shtml",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": "数千万美元",
+        "currency": "USD",
+        "scope": "整轮"
+      },
+      {
+        "round": "Pre-A 轮",
+        "amount": "亿美元级",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "九安医疗",
+    "target": "zhengxing",
+    "detail": "参与 2026 年 6 月披露的天使系列融资，合计近 1 亿美元。",
+    "sourceName": "界面新闻，东方财富转载",
+    "url": "https://finance.eastmoney.com/a/202606233779251574.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使系列",
+        "amount": "近 1 亿美元",
+        "currency": "USD",
+        "scope": "公司多轮合计"
+      }
+    ]
+  },
+  {
+    "source": "高瓴",
+    "target": "liqing",
+    "detail": "参与 2026 年 6 月披露的种子阶段融资，融资规模数亿元人民币。",
+    "sourceName": "投资界，2026-06-30",
+    "url": "https://news.pedaily.cn/202606/565697.shtml",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "种子阶段",
+        "amount": "数亿元人民币",
+        "currency": "CNY",
+        "scope": "融资规模"
+      }
+    ]
+  },
+  {
+    "source": "红杉中国",
+    "target": "liqing",
+    "detail": "参与 2026 年 6 月披露的种子阶段融资，融资规模数亿元人民币。",
+    "sourceName": "投资界，2026-06-30",
+    "url": "https://news.pedaily.cn/202606/565697.shtml",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "种子阶段",
+        "amount": "数亿元人民币",
+        "currency": "CNY",
+        "scope": "融资规模"
+      }
+    ]
+  },
+  {
+    "source": "顺为资本",
+    "target": "liqing",
+    "detail": "早期股东，继续参与 2026 年 10 月披露的天使系列融资，该系列合计数亿元人民币。",
+    "sourceName": "全天候科技，2026-10-09",
+    "url": "https://news.qq.com/rain/a/20261009A06C6400",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使系列",
+        "amount": "数亿元人民币",
+        "currency": "CNY",
+        "scope": "公司多轮合计"
+      }
+    ]
+  },
+  {
+    "source": "蚂蚁集团",
+    "target": "liqing",
+    "detail": "参与天使与天使+两轮，其中天使+轮由蚂蚁领投，两轮合计数亿元人民币。",
+    "sourceName": "全天候科技，2026-10-09",
+    "url": "https://news.qq.com/rain/a/20261009A06C6400",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使及天使+轮",
+        "amount": "数亿元人民币",
+        "currency": "CNY",
+        "scope": "公司多轮合计"
+      }
+    ]
+  },
+  {
+    "source": "高瓴",
+    "target": "deta",
+    "detail": "列入 2026 年 4 月披露的早期投资方名单，彼时公司三轮融资合计超亿元人民币。",
+    "sourceName": "机器之心",
+    "url": "https://news.qq.com/rain/a/20260415A02T5K00",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "早期三轮",
+        "amount": "超亿元人民币",
+        "currency": "CNY",
+        "scope": "公司多轮合计"
+      }
+    ]
+  },
+  {
+    "source": "高榕创投",
+    "target": "analemma",
+    "detail": "参与数千万美元的早期融资，融资在 2025 年完成。",
+    "sourceName": "投资界融资记录",
+    "url": "https://m.pedaily.cn/vc/invest/v127361-c309-y2025",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "早期融资",
+        "amount": "数千万美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "红杉中国",
+    "target": "analemma",
+    "detail": "参与数千万美元的早期融资，融资在 2025 年完成。",
+    "sourceName": "投资界融资记录",
+    "url": "https://m.pedaily.cn/vc/invest/v127361-c309-y2025",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "早期融资",
+        "amount": "数千万美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "美团",
+    "target": "analemma",
+    "detail": "美团龙珠参与公司在 2025 年完成的早期融资，整轮数千万美元。",
+    "sourceName": "投资界融资记录",
+    "url": "https://m.pedaily.cn/vc/invest/v127361-c309-y2025",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "早期融资",
+        "amount": "数千万美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "IDG 资本",
+    "target": "apex",
+    "detail": "联合领投天使轮。公司于 2026 年 9 月披露早期多轮合计融资近 4 亿元人民币。",
+    "sourceName": "IPO早知道",
+    "url": "https://news.qq.com/rain/a/20260916A06ZR800",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      },
+      {
+        "round": "早期多轮",
+        "amount": "近 4 亿元人民币",
+        "currency": "CNY",
+        "scope": "公司多轮合计"
+      }
+    ]
+  },
+  {
+    "source": "顺为资本",
+    "target": "metacircle",
+    "detail": "领投种子轮。2026 年 10 月公司披露，种子轮和种子+轮合计数亿元人民币。",
+    "sourceName": "新浪科技",
+    "url": "https://finance.sina.com.cn/tech/shenji/2026-10-15/doc-inivhpnp8133462.shtml",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "种子轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      },
+      {
+        "round": "种子轮和种子+轮",
+        "amount": "数亿元人民币",
+        "currency": "CNY",
+        "scope": "公司多轮合计"
+      }
+    ]
+  },
+  {
+    "source": "蓝驰创投",
+    "target": "hypervolve",
+    "detail": "领投 2026 年 10 月披露的天使轮，整轮数亿元人民币。",
+    "sourceName": "投资界",
+    "url": "https://news.pedaily.cn/202610/570975.shtml",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": "数亿元人民币",
+        "currency": "CNY",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "五源资本",
+    "target": "norizon",
+    "detail": "列入 2026 年 11 月披露的天使及天使+轮投资方名单，两轮合计数亿元人民币。",
+    "sourceName": "投中网",
+    "url": "https://www.chinaventure.com.cn/news/80-20261119-394105.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使及天使+轮",
+        "amount": "数亿元人民币",
+        "currency": "CNY",
+        "scope": "公司多轮合计"
+      }
+    ]
+  },
+  {
+    "source": "红杉中国",
+    "target": "norizon",
+    "detail": "列入 2026 年 11 月披露的天使及天使+轮投资方名单，两轮合计数亿元人民币。",
+    "sourceName": "投中网",
+    "url": "https://www.chinaventure.com.cn/news/80-20261119-394105.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使及天使+轮",
+        "amount": "数亿元人民币",
+        "currency": "CNY",
+        "scope": "公司多轮合计"
+      }
+    ]
+  },
+  {
+    "source": "顺为资本",
+    "target": "aether",
+    "detail": "媒体披露，顺为参与上海原识之智的早期天使轮。",
+    "sourceName": "投资界",
+    "url": "https://vc.pedaily.cn/company/893019.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "云启资本",
+    "target": "kunteng",
+    "detail": "参与 2026 年 7 月披露的种子轮，整轮超亿元人民币。",
+    "sourceName": "36氪",
+    "url": "https://eu.36kr.com/en/p/3917874427555457",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "种子轮",
+        "amount": "超亿元人民币",
+        "currency": "CNY",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "高瓴",
+    "target": "qingxi",
+    "detail": "参与 2026 年 11 月披露的天使轮，整轮近亿元人民币。",
+    "sourceName": "Z Potentials，新浪财经转载",
+    "url": "https://finance.sina.cn/cj/2026-11-09/detail-iniyazee6609093.d.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": "近亿元人民币",
+        "currency": "CNY",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "经纬创投",
+    "target": "minimax",
+    "detail": "据晚点采访，经纬中国于2024年3月交割的一轮融资中首次投资。经纬的 MPC VII Pte. Ltd. 在上市前持股2.78%，并在2026年1月IPO中认购1,500万美元基石份额，实获配707,320股。",
+    "sourceName": "MiniMax 招股书（港交所）",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=227",
+    "sources": [
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=227"
+      ],
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=134"
+      ],
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=394"
+      ],
+      [
+        "MiniMax 最终发售及配发结果（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0108/2026010801342.pdf#page=6"
+      ],
+      [
+        "晚点 LatePost 对创始团队与多位投资人的采访（新浪转载）",
+        "https://finance.sina.com.cn/stock/marketresearch/2026-01-09/doc-inhfswxt0514555.shtml"
+      ],
+      [
+        "证券时报｜上市前投资人报道",
+        "https://www.stcn.com/article/detail/3582562.html"
+      ],
+      [
+        "上海证券报｜MiniMax上市报道",
+        "https://paper.cnstock.com/html/2026-01/09/content_2168001.htm"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "IPO",
+        "amount": "1,500万美元",
+        "currency": "USD",
+        "scope": "基石认购"
+      }
+    ]
+  },
+  {
+    "source": "经纬创投",
+    "target": "naive",
+    "detail": "投资界披露参与Pre-A 轮（整轮1.8亿美元）、Pre-A+ 轮（整轮1.2亿美元）。",
+    "sourceName": "The Information｜知情人士采访",
+    "url": "https://www.theinformation.com/articles/tsinghua-professors-stealth-llm-startup-hits-1-4-billion-valuation/",
+    "sources": [
+      [
+        "The Information｜知情人士采访",
+        "https://www.theinformation.com/articles/tsinghua-professors-stealth-llm-startup-hits-1-4-billion-valuation/"
+      ],
+      [
+        "新浪财经 · 中文报道",
+        "https://finance.sina.com.cn/stock/usstock/c/2026-09-18/doc-inishenx0247774.shtml"
+      ],
+      [
+        "投资界 · Naive AI Pre-A 轮融资记录",
+        "https://vc.pedaily.cn/invest/427807.html"
+      ],
+      [
+        "投资界 · Naive AI Pre-A+ 轮融资记录",
+        "https://vc.pedaily.cn/invest/428598.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "Pre-A 轮",
+        "amount": "1.8亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      },
+      {
+        "round": "Pre-A+ 轮",
+        "amount": "1.2亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "经纬创投",
+    "target": "physis",
+    "detail": "参与种子++轮，整轮融资超 1 亿美元。",
+    "sourceName": "证券时报",
+    "url": "https://www.stcn.com/article/detail/3967385.html",
+    "status": "reported",
+    "sources": [
+      [
+        "上海证券报 · 逆矩阵融资",
+        "https://www.cnstock.com/commonDetail/731351"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "种子++轮",
+        "amount": "超 1 亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "经纬创投",
+    "target": "pokebot",
+    "detail": "联合领投 Pre-A 轮，全轮为亿美元级。",
+    "sourceName": "钛媒体，新浪财经转载",
+    "url": "https://finance.sina.com.cn/stock/t/2026-08-05/doc-inimfwqr1419954.shtml",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "Pre-A 轮",
+        "amount": "亿美元级",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "经纬创投",
+    "target": "aether",
+    "detail": "领投 2026 年 6 月披露的种子轮，整轮 2,000 万美元。",
+    "sourceName": "甲子光年",
+    "url": "https://www.sohu.com/a/1038342708_100016644",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "种子轮",
+        "amount": "2,000 万美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "吉利",
+    "target": "deepseek",
+    "detail": "2026年11月，浙江吉利产投作为杭州程砚的合伙人，经该持股平台间接投资深度求索。",
+    "sourceName": "每日经济新闻 · 11月22日工商穿透及采访",
+    "url": "https://www.nbd.com.cn/articles/2026-11-22/4655143.html",
+    "sources": [
+      [
+        "每日经济新闻 · 11月22日工商穿透及采访",
+        "https://www.nbd.com.cn/articles/2026-11-22/4655143.html"
+      ],
+      [
+        "经济参考报 · 11月23日出资人核对",
+        "https://www.jjckb.cn/20261123/5d95f9b9393048b89ae11a3be45fb012/c.html"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "高榕创投",
+    "target": "deepseek",
+    "detail": "2026年11月，天津高榕长赢作为杭州程砚的合伙人，经该持股平台间接投资深度求索。",
+    "sourceName": "每日经济新闻 · 11月22日工商穿透及采访",
+    "url": "https://www.nbd.com.cn/articles/2026-11-22/4655143.html",
+    "sources": [
+      [
+        "每日经济新闻 · 11月22日工商穿透及采访",
+        "https://www.nbd.com.cn/articles/2026-11-22/4655143.html"
+      ],
+      [
+        "经济参考报 · 11月23日出资人核对",
+        "https://www.jjckb.cn/20261123/5d95f9b9393048b89ae11a3be45fb012/c.html"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "博裕资本",
+    "target": "deepseek",
+    "detail": "2026年11月，博裕肖河（天津）作为杭州程砚的合伙人，经该持股平台间接投资深度求索。",
+    "sourceName": "每日经济新闻 · 11月22日工商穿透及采访",
+    "url": "https://www.nbd.com.cn/articles/2026-11-22/4655143.html",
+    "sources": [
+      [
+        "每日经济新闻 · 11月22日工商穿透及采访",
+        "https://www.nbd.com.cn/articles/2026-11-22/4655143.html"
+      ],
+      [
+        "经济参考报 · 11月23日出资人核对",
+        "https://www.jjckb.cn/20261123/5d95f9b9393048b89ae11a3be45fb012/c.html"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "中芯聚源",
+    "target": "deepseek",
+    "detail": "2026年11月，嘉兴聚源曜辉作为杭州程砚的合伙人，经该持股平台间接投资深度求索。",
+    "sourceName": "每日经济新闻 · 11月22日工商穿透及采访",
+    "url": "https://www.nbd.com.cn/articles/2026-11-22/4655143.html",
+    "sources": [
+      [
+        "每日经济新闻 · 11月22日工商穿透及采访",
+        "https://www.nbd.com.cn/articles/2026-11-22/4655143.html"
+      ],
+      [
+        "经济参考报 · 11月23日出资人核对",
+        "https://www.jjckb.cn/20261123/5d95f9b9393048b89ae11a3be45fb012/c.html"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "中金资本",
+    "target": "deepseek",
+    "detail": "2026年11月，中金河钢（河北）发展股权投资基金作为杭州程砚的合伙人，经该持股平台间接投资深度求索。",
+    "sourceName": "每日经济新闻 · 11月22日工商穿透及采访",
+    "url": "https://www.nbd.com.cn/articles/2026-11-22/4655143.html",
+    "sources": [
+      [
+        "每日经济新闻 · 11月22日工商穿透及采访",
+        "https://www.nbd.com.cn/articles/2026-11-22/4655143.html"
+      ],
+      [
+        "经济参考报 · 11月23日出资人核对",
+        "https://www.jjckb.cn/20261123/5d95f9b9393048b89ae11a3be45fb012/c.html"
+      ],
+      [
+        "河钢集团 · 与中金资本共同发起设立中金河钢基金",
+        "https://www.hbisco.com/news/hbis/group/t694/3135"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "尚势资本",
+    "target": "deepseek",
+    "detail": "2026年11月，拾象尚势（天津）通过杭州程砚间接投资深度求索。北京尚势投资管理有限公司为拾象尚势的执行事务合伙人及基金管理人。",
+    "sourceName": "每日经济新闻 · 11月22日工商穿透及采访",
+    "url": "https://www.nbd.com.cn/articles/2026-11-22/4655143.html",
+    "sources": [
+      [
+        "每日经济新闻 · 11月22日工商穿透及采访",
+        "https://www.nbd.com.cn/articles/2026-11-22/4655143.html"
+      ],
+      [
+        "完美世界公告 · 基金管理人及备案号 SET688",
+        "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575766.PDF#page=2"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "九安医疗",
+    "target": "deepseek",
+    "detail": "九安香港经天津拾象投资合伙企业间接出资7.5亿元人民币。公司于2026年7月17日公告已实缴并完成交割，按当时股权结构穿透持有深度求索约0.21%。",
+    "sourceName": "九安医疗 · 深交所公告第3页（2026-045）",
+    "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-17/6c69e8ac-95c2-4e43-9290-ff599aa3e0da.PDF#page=3",
+    "sources": [
+      [
+        "九安医疗 · 深交所公告第3页（2026-045）",
+        "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-17/6c69e8ac-95c2-4e43-9290-ff599aa3e0da.PDF#page=3"
+      ]
+    ],
+    "terms": [
+      {
+        "round": null,
+        "amount": "7.5亿元人民币",
+        "currency": "CNY",
+        "scope": "间接出资"
+      }
+    ]
+  },
+  {
+    "source": "中关村科学城基金",
+    "target": "deepseek",
+    "detail": "据2026年7月报道，中关村科学城三期基金作为有限合伙人持有天津砺思星灵3.4483%的份额。砺思星灵经杭州程砺投资深度求索。这里的比例为上层基金份额。",
+    "sourceName": "每日经济新闻 · 砺思星灵的出资人及持股链条",
+    "url": "https://www.stcn.com/article/detail/4024501.html",
+    "sources": [
+      [
+        "每日经济新闻 · 砺思星灵的出资人及持股链条",
+        "https://www.stcn.com/article/detail/4024501.html"
+      ],
+      [
+        "巨潮资讯 · 深度求索第一轮后的股权结构",
+        "https://static.cninfo.com.cn/finalpage/2026-08-07/1225462420.PDF#page=7"
+      ],
+      [
+        "深交所 · 开润股份公告证实砺思星灵资金投向",
+        "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-16/73b1770f-f2ff-4c49-929b-3cbe740e1ca2.PDF#page=2"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "顺为资本",
+    "target": "minimax",
+    "detail": "2023年参与第三轮融资。据招股书，顺为中国互联网机会基金四期全资持有的 Astrend Opportunity IV Beta 在上市前持股0.81%。",
+    "sourceName": "MiniMax 招股书，Astrend 与顺为基金的控制关系",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=227",
+    "sources": [
+      [
+        "MiniMax 招股书，Astrend 与顺为基金的控制关系",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=227"
+      ],
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=231"
+      ],
+      [
+        "晚点 LatePost 对创始团队与多位投资人的采访（新浪转载）",
+        "https://finance.sina.com.cn/stock/marketresearch/2026-01-09/doc-inhfswxt0514555.shtml"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "第三轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "博裕资本",
+    "target": "minimax",
+    "detail": "博裕旗下基金控股的 Abstract Enigma Limited 在2026年1月IPO中担任基石投资人，认购3,500万美元，实获配1,650,400股。招股书另披露其为上市前股东 Nexus Vector Limited 的紧密联系人。",
+    "sourceName": "MiniMax 招股书（港交所）",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=396",
+    "sources": [
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=396"
+      ],
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=394"
+      ],
+      [
+        "MiniMax 最终发售及配发结果（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0108/2026010801342.pdf#page=5"
+      ],
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=134"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "IPO",
+        "amount": "3,500万美元",
+        "currency": "USD",
+        "scope": "基石认购"
+      }
+    ]
+  },
+  {
+    "source": "正大集团",
+    "target": "minimax",
+    "detail": "正大机器人（Charoen Pokphand Robot Limited）是上市前股东。招股书列明其持有1,981,333股优先股，占发行前股本0.71%。证券时报将正大集团列为战略投资方。",
+    "sourceName": "MiniMax 招股书（港交所）",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=237",
+    "sources": [
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=237"
+      ],
+      [
+        "证券时报，2026年1月9日",
+        "https://www.stcn.com/article/detail/3582562.html"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "中金资本",
+    "target": "minimax",
+    "detail": "中金资本运营有限公司管理的苏州中金上汽新兴产业股权投资基金在MiniMax上市前持有814,052股优先股，占发行前股本0.29%。",
+    "sourceName": "MiniMax 招股书（港交所）",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=235",
+    "sources": [
+      [
+        "MiniMax 招股书（港交所）",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf#page=235"
+      ],
+      [
+        "盛合晶微发行法律意见对苏州中金上汽管理人的披露",
+        "https://static.cninfo.com.cn/finalpage/2026-04-08/1225082775.PDF#page=49"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "今日资本",
+    "target": "zhipu",
+    "detail": "Capital Today Evergreen Fund 间接持有全德美嘉约 99.75% 股权。全德美嘉在 2023 年 11 月完成的 B3 轮第一阶段认购约 2.553 亿元人民币。",
+    "sourceName": "港交所｜智谱招股章程",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=127",
+    "sources": [
+      [
+        "港交所｜智谱招股章程",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=127"
+      ],
+      [
+        "港交所｜全德美嘉与今日资本的关系",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=141"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "B3 轮第一阶段",
+        "amount": "约 2.553 亿元人民币",
+        "currency": "CNY",
+        "scope": "投资方出资"
+      }
+    ]
+  },
+  {
+    "source": "中科创星",
+    "target": "zhipu",
+    "detail": "2019 年 6 月作为创始股东持股 10.67%。2023 年 10 月向上海云玡转让部分老股，上市前仍持股 1.47%。",
+    "sourceName": "港交所｜智谱招股章程",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=123",
+    "sources": [
+      [
+        "港交所｜智谱招股章程",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=123"
+      ],
+      [
+        "港交所｜老股转让",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=127"
+      ],
+      [
+        "港交所｜上市前持股",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=148"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "华控基金",
+    "target": "zhipu",
+    "detail": "机构披露累计五轮投资。招股书列明，北京华控在 A 轮认购 2,000 万元人民币，青岛华控另参与 B2、B3、B4 轮。",
+    "sourceName": "港交所｜智谱招股章程",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=125",
+    "sources": [
+      [
+        "港交所｜智谱招股章程",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=125"
+      ],
+      [
+        "华控基金｜五轮投资回顾",
+        "https://www.thcapital.com.cn/article/332.html"
+      ],
+      [
+        "港交所｜两支基金与管理人背景",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=142"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "A 轮",
+        "amount": "2,000 万元人民币",
+        "currency": "CNY",
+        "scope": "投资方出资"
+      },
+      {
+        "round": "B2、B3、B4 轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "达晨财智",
+    "target": "zhipu",
+    "detail": "通过达晨创鸿、财智创赢参与 A、B2、B4 三轮。其中 A 轮两支基金合计出资 4,000 万元人民币，达晨创鸿在 B4 轮再投约 5,368 万元人民币。",
+    "sourceName": "港交所｜智谱招股章程",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=125",
+    "sources": [
+      [
+        "港交所｜智谱招股章程",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=125"
+      ],
+      [
+        "港交所｜B2 及 B4 轮认购明细",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=128"
+      ],
+      [
+        "港交所｜投资主体",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=141"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "A 轮",
+        "amount": "4,000 万元人民币",
+        "currency": "CNY",
+        "scope": "投资方出资"
+      },
+      {
+        "round": "B2 轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      },
+      {
+        "round": "B4 轮",
+        "amount": "约 5,368 万元人民币",
+        "currency": "CNY",
+        "scope": "投资方出资"
+      }
+    ]
+  },
+  {
+    "source": "星连资本",
+    "target": "zhipu",
+    "detail": "星连资本将智谱列入官方投资组合。星连肇基在 B2、B3、B4、B6-1 轮认购新股，其中 B4 和 B6-1 轮分别出资约 9,624 万元及 9,700 万元人民币。",
+    "sourceName": "港交所｜智谱招股章程",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=126",
+    "sources": [
+      [
+        "港交所｜智谱招股章程",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=126"
+      ],
+      [
+        "星连资本｜智谱投资案例",
+        "https://www.linkxcap.com/zh/portfolio/zhipu-ai.html"
+      ],
+      [
+        "港交所｜B4 和 B6-1 轮认购",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=130"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "B2、B3 轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      },
+      {
+        "round": "B4 轮",
+        "amount": "约 9,624 万元",
+        "currency": "CNY",
+        "scope": "投资方出资"
+      },
+      {
+        "round": "B6-1 轮",
+        "amount": "9,700 万元人民币",
+        "currency": "CNY",
+        "scope": "投资方出资"
+      }
+    ]
+  },
+  {
+    "source": "中关村科学城基金",
+    "target": "zhipu",
+    "detail": "北京中关村科学城二期科技成长股权投资合伙企业在 B6-1 轮认购 5 亿元人民币，融资于 2024 年 12 月完成。",
+    "sourceName": "港交所｜智谱招股章程",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=130",
+    "sources": [
+      [
+        "港交所｜智谱招股章程",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=130"
+      ],
+      [
+        "海淀区｜科学城科技成长二期基金",
+        "https://zyk.bjhd.gov.cn/jbdt/auto4510_51816/auto4510_54705/auto4510/auto4510/202409/t20240910_4669522.shtml"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "B6-1 轮",
+        "amount": "5 亿元人民币",
+        "currency": "CNY",
+        "scope": "投资方出资"
+      }
+    ]
+  },
+  {
+    "source": "联想创投",
+    "target": "zhipu",
+    "detail": "联想中小企业发展创业投资基金（天津）认购 1 亿元人民币可换股票据。2025 年 5 月 29 日在 B6 轮完成转股。",
+    "sourceName": "港交所｜智谱招股章程",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=131",
+    "sources": [
+      [
+        "港交所｜智谱招股章程",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=131"
+      ],
+      [
+        "港交所｜转股条款及完成日期",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=132"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "可换股票据",
+        "amount": "1 亿元人民币",
+        "currency": "CNY",
+        "scope": "票据认购"
+      },
+      {
+        "round": "B6 轮转股",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "光合创投",
+    "target": "zhipu",
+    "detail": "杭州光合贰期在 B3 轮认购 2,000 万元人民币。基金出资人常州东方投资控股披露，光合创投领投了该轮融资。",
+    "sourceName": "港交所｜智谱招股章程",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=127",
+    "sources": [
+      [
+        "港交所｜智谱招股章程",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=127"
+      ],
+      [
+        "常州东方投资控股｜参股基金投资回顾",
+        "https://www.dongfangkonggu.com/newsinfo/10931565.html?templateId=1694220"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "B3 轮",
+        "amount": "2,000 万元人民币",
+        "currency": "CNY",
+        "scope": "投资方出资"
+      }
+    ]
+  },
+  {
+    "source": "复星锐正",
+    "target": "zhipu",
+    "detail": "2025 年 8 月，中小锐正（上海）从招商数科受让智谱老股，成交价 2,000 万元人民币。复星锐正官网亦将智谱列为投资企业。",
+    "sourceName": "港交所｜智谱招股章程",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=132",
+    "sources": [
+      [
+        "港交所｜智谱招股章程",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=132"
+      ],
+      [
+        "复星锐正｜智谱上市",
+        "https://www.frzcapital.cn/content/details5_1278.html"
+      ],
+      [
+        "上交所｜中小锐正基金管理人为上海智盈",
+        "https://static.sse.com.cn/bond/bridge2/disclosure/announcement/c/202511/797efc_20251128_W4QL.pdf#page=179"
+      ],
+      [
+        "复星国际｜上海智盈使用复星锐正品牌",
+        "https://ir.fosun.com/media/q32h00tz/presentation_cn_0329.pdf#page=59"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "老股转让",
+        "amount": "2,000 万元人民币",
+        "currency": "CNY",
+        "scope": "老股成交价"
+      }
+    ]
+  },
+  {
+    "source": "珠海科技产业集团",
+    "target": "zhipu",
+    "detail": "集团旗下平台的投资由珠海市新质生产力投资基金实施，招股书简称“珠海华发”。2025 年 1 月和 3 月签署的两笔可转债本金共 5 亿元人民币，同年 5 月转股。",
+    "sourceName": "港交所｜智谱招股章程",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=132",
+    "sources": [
+      [
+        "港交所｜智谱招股章程",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=132"
+      ],
+      [
+        "珠海传媒｜集团投资企业智谱上市",
+        "https://pub-static.hizh.cn/a/202601/08/AP695f21a1e4b08648971790af.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "可转债",
+        "amount": "5 亿元人民币",
+        "currency": "CNY",
+        "scope": "两笔本金合计"
+      }
+    ]
+  },
+  {
+    "source": "金浦投资",
+    "target": "zhipu",
+    "detail": "华海金浦创业投资（济南）于 2025 年 8 月从小锋科技受让智谱老股，成交价 5,000 万元人民币。基金管理人为上海金浦创新。",
+    "sourceName": "港交所｜智谱招股章程",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=133",
+    "sources": [
+      [
+        "港交所｜智谱招股章程",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000018_c.pdf#page=133"
+      ],
+      [
+        "上海市国资委｜金浦投资参与投资智谱",
+        "https://www.gzw.sh.gov.cn/shgzw_zxzx_gqdt/20260112/e341ad4d9f174198bb935f70bd345215.html"
+      ],
+      [
+        "景兴纸业公告｜华海金浦基金管理人",
+        "https://static.cninfo.com.cn/finalpage/2025-12-09/1224859158.PDF#page=3"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "老股转让",
+        "amount": "5,000 万元人民币",
+        "currency": "CNY",
+        "scope": "老股成交价"
+      }
+    ]
+  },
+  {
+    "source": "国家人工智能产业投资基金",
+    "target": "moonshot",
+    "detail": "据彭博社2026年7月29日报道，国家人工智能产业投资基金为该轮领投方之一。全轮融资35亿美元，投后估值350亿美元。",
+    "sourceName": "彭博社｜月之暗面完成新一轮融资",
+    "url": "https://www.bloomberg.com/news/articles/2026-07-29/china-s-moonshot-ai-passes-funding-goal-to-hit-35-billion-value",
+    "sources": [
+      [
+        "彭博社｜月之暗面完成新一轮融资",
+        "https://www.bloomberg.com/news/articles/2026-07-29/china-s-moonshot-ai-passes-funding-goal-to-hit-35-billion-value"
+      ],
+      [
+        "36氪转载 IPO 早知道｜中文报道",
+        "https://www.36kr.com/p/3916765840043656"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "2026 年 7 月报道",
+        "amount": "35亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "Granite Asia",
+    "target": "moonshot",
+    "detail": "《南华早报》2026年9月援引知情人士称，新加坡投资机构 Granite Asia 已投资月之暗面。",
+    "sourceName": "南华早报｜对月之暗面海外投资方的采访",
+    "url": "https://www.scmp.com/tech/big-tech/article/3367723/kimi-creator-moonshot-draws-global-investors-seeking-top-tier-chinese-ai-developers",
+    "sources": [
+      [
+        "南华早报｜对月之暗面海外投资方的采访",
+        "https://www.scmp.com/tech/big-tech/article/3367723/kimi-creator-moonshot-draws-global-investors-seeking-top-tier-chinese-ai-developers"
+      ],
+      [
+        "观察者网｜南华早报报道中文转述（新浪转载）",
+        "https://cj.sina.com.cn/articles/view/1887344341/707e96d502001vhd4"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "蚂蚁集团",
+    "target": "moonshot",
+    "detail": "清科旗下投资界的交易记录及 FastData 行业回顾均将蚂蚁集团列为月之暗面的早期投资方。",
+    "sourceName": "投资界｜月之暗面融资记录，下方逐笔投资表",
+    "url": "https://vc.pedaily.cn/company/683773.html",
+    "sources": [
+      [
+        "投资界｜月之暗面融资记录，下方逐笔投资表",
+        "https://vc.pedaily.cn/company/683773.html"
+      ],
+      [
+        "FastData｜2024年人工智能报告，第63页",
+        "https://www.ifastdata.com/wp-content/uploads/2024/12/%E5%85%A8%E7%90%83%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%AE%80%E5%8F%B22024-Fastdata%E6%9E%81%E6%95%B0.pdf#page=63"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "吉利",
+    "target": "pragmatik",
+    "detail": "2026年12月，吉利汽车旗下吉利共创叁拾柒号投资（天津）新增为语用（上海）科技有限公司股东。",
+    "sourceName": "东方财富转载 · 吉利投资平台入股的工商变更",
+    "url": "https://finance.eastmoney.com/a/202612033946397365.html",
+    "status": "reported",
+    "sources": [
+      [
+        "东方财富转载 · 吉利投资平台入股的工商变更",
+        "https://finance.eastmoney.com/a/202612033946397365.html"
+      ],
+      [
+        "TechNode 引述彭博",
+        "https://technode.com/2026/11/20/ex-qwen-chiefs-pragmatik-labs-raises-funding-at-5-billion-valuation/"
+      ]
+    ],
+    "terms": []
+  },
+  {
+    "source": "博裕资本",
+    "target": "naive",
+    "detail": "投资界将其列为2026年6月天使轮参与方。该轮合计1亿美元。",
+    "sourceName": "投资界 · Naive AI 天使轮融资记录",
+    "url": "https://vc.pedaily.cn/invest/428303.html",
+    "status": "reported",
+    "sources": [
+      [
+        "投资界 · Naive AI 天使轮融资记录",
+        "https://vc.pedaily.cn/invest/428303.html"
+      ],
+      [
+        "雷锋网",
+        "https://www.leiphone.com/category/industrynews/f0nfLFiAdLXtig24.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": "1亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "华控基金",
+    "target": "naive",
+    "detail": "投资界将其列为2026年6月天使轮参与方。该轮合计1亿美元。",
+    "sourceName": "投资界 · Naive AI 天使轮融资记录",
+    "url": "https://vc.pedaily.cn/invest/428303.html",
+    "sources": [
+      [
+        "投资界 · Naive AI 天使轮融资记录",
+        "https://vc.pedaily.cn/invest/428303.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": "1亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "中科创星",
+    "target": "kunlunxing",
+    "detail": "36氪将该机构列为早期投资方，三轮合计数十亿元人民币。",
+    "sourceName": "36氪",
+    "url": "https://eu.36kr.com/zh/p/3865188719121668",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "早期三轮",
+        "amount": "数十亿元人民币",
+        "currency": "CNY",
+        "scope": "公司多轮合计"
+      }
+    ]
+  },
+  {
+    "source": "光合创投",
+    "target": "physis",
+    "detail": "参与种子++轮，整轮融资超 1 亿美元。",
+    "sourceName": "证券时报",
+    "url": "https://www.stcn.com/article/detail/3967385.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "种子++轮",
+        "amount": "超 1 亿美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "星连资本",
+    "target": "tensorworld",
+    "detail": "参与天使轮。",
+    "sourceName": "东方财富，2026-11-10",
+    "url": "https://finance.eastmoney.com/a/202611103927259894.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "达晨财智",
+    "target": "tensorworld",
+    "detail": "参与天使+轮。",
+    "sourceName": "东方财富，2026-11-10",
+    "url": "https://finance.eastmoney.com/a/202611103927259894.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使+轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "正大集团",
+    "target": "zhengxing",
+    "detail": "参与 2026 年 6 月披露的天使系列融资，合计近 1 亿美元。",
+    "sourceName": "界面新闻，东方财富转载",
+    "url": "https://finance.eastmoney.com/a/202606233779251574.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使系列",
+        "amount": "近 1 亿美元",
+        "currency": "USD",
+        "scope": "公司多轮合计"
+      }
+    ]
+  },
+  {
+    "source": "星连资本",
+    "target": "liqing",
+    "detail": "参与 2026 年 6 月披露的种子阶段融资，融资规模数亿元人民币。",
+    "sourceName": "投资界，2026-06-30",
+    "url": "https://news.pedaily.cn/202606/565697.shtml",
+    "status": "reported",
+    "sources": [
+      [
+        "星连资本 · 官方投资组合",
+        "https://www.linkxcap.com/zh/portfolio.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "种子阶段",
+        "amount": "数亿元人民币",
+        "currency": "CNY",
+        "scope": "融资规模"
+      }
+    ]
+  },
+  {
+    "source": "中金资本",
+    "target": "liqing",
+    "detail": "2026年10月披露，中金资本旗下基金参与厘清智能天使系列融资。报道将其列为跟投方。",
+    "sourceName": "投中网 · 厘清智能天使轮及天使+轮",
+    "url": "https://www.chinaventure.com.cn/news/114-20261008-393524.html",
+    "status": "reported",
+    "sources": [
+      [
+        "投中网 · 厘清智能天使轮及天使+轮",
+        "https://www.chinaventure.com.cn/news/114-20261008-393524.html"
+      ],
+      [
+        "全天候科技，2026-10-09",
+        "https://news.qq.com/rain/a/20261009A06C6400"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "天使系列",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "中关村科学城基金",
+    "target": "liqing",
+    "detail": "投中网在2026年10月的天使及天使+轮报道中将该机构列入跟投名单。",
+    "sourceName": "投中网 · 厘清智能完成天使系列融资",
+    "url": "https://www.chinaventure.com.cn/news/114-20261008-393524.html",
+    "sources": [
+      [
+        "投中网 · 厘清智能完成天使系列融资",
+        "https://www.chinaventure.com.cn/news/114-20261008-393524.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "天使及天使+轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "复星锐正",
+    "target": "deta",
+    "detail": "2026年6月披露，参与种子+轮，并在天使轮超额追投。",
+    "sourceName": "北京市科委、中关村管委会 · 德塔智能再获融资",
+    "url": "https://kw.beijing.gov.cn/xwdt/kcyx/xwdtyqqy/202606/t20260630_4738738.html",
+    "status": "reported",
+    "sources": [
+      [
+        "北京市科委、中关村管委会 · 德塔智能再获融资",
+        "https://kw.beijing.gov.cn/xwdt/kcyx/xwdtyqqy/202606/t20260630_4738738.html"
+      ],
+      [
+        "IT 桔子",
+        "https://news.qq.com/rain/a/20260803A09E9W00"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "种子+轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      },
+      {
+        "round": "天使轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "联想创投",
+    "target": "deta",
+    "detail": "2026年6月披露，与华映资本、华盖资本联合领投天使轮。",
+    "sourceName": "北京市科委、中关村管委会 · 德塔智能再获融资",
+    "url": "https://kw.beijing.gov.cn/xwdt/kcyx/xwdtyqqy/202606/t20260630_4738738.html",
+    "status": "reported",
+    "sources": [
+      [
+        "北京市科委、中关村管委会 · 德塔智能再获融资",
+        "https://kw.beijing.gov.cn/xwdt/kcyx/xwdtyqqy/202606/t20260630_4738738.html"
+      ],
+      [
+        "IT 桔子",
+        "https://news.qq.com/rain/a/20260803A09E9W00"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "珠海科技产业集团",
+    "target": "deta",
+    "detail": "2026年6月披露，参与天使+轮。",
+    "sourceName": "北京市科委、中关村管委会 · 德塔智能再获融资",
+    "url": "https://kw.beijing.gov.cn/xwdt/kcyx/xwdtyqqy/202606/t20260630_4738738.html",
+    "sources": [
+      [
+        "北京市科委、中关村管委会 · 德塔智能再获融资",
+        "https://kw.beijing.gov.cn/xwdt/kcyx/xwdtyqqy/202606/t20260630_4738738.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "天使+轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "Granite Asia",
+    "target": "tokenrhythm",
+    "detail": "领投种子轮。",
+    "sourceName": "上海证券报",
+    "url": "https://finance.sina.com.cn/roll/2026-08-27/doc-iniptxkt5335469.shtml",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "种子轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "尚势资本",
+    "target": "tokenrhythm",
+    "detail": "参与 2026 年 8 月披露的新一轮，整轮数千万美元。",
+    "sourceName": "上海证券报",
+    "url": "https://finance.sina.com.cn/roll/2026-08-27/doc-iniptxkt5335469.shtml",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "2026 年 8 月披露",
+        "amount": "数千万美元",
+        "currency": "USD",
+        "scope": "整轮"
+      }
+    ]
+  },
+  {
+    "source": "星连资本",
+    "target": "apex",
+    "detail": "联合领投天使轮。公司于 2026 年 9 月披露早期多轮合计融资近 4 亿元人民币。",
+    "sourceName": "IPO早知道",
+    "url": "https://news.qq.com/rain/a/20260916A06ZR800",
+    "status": "reported",
+    "sources": [
+      [
+        "星连资本 · 官方投资组合",
+        "https://www.linkxcap.com/zh/portfolio.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      },
+      {
+        "round": "早期多轮",
+        "amount": "近 4 亿元人民币",
+        "currency": "CNY",
+        "scope": "公司多轮合计"
+      }
+    ]
+  },
+  {
+    "source": "中关村科学城基金",
+    "target": "apex",
+    "detail": "联合领投天使+轮。",
+    "sourceName": "IPO早知道",
+    "url": "https://news.qq.com/rain/a/20260916A06ZR800",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使+轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "星连资本",
+    "target": "metacircle",
+    "detail": "跟投种子轮。",
+    "sourceName": "新浪科技",
+    "url": "https://finance.sina.com.cn/tech/shenji/2026-10-15/doc-inivhpnp8133462.shtml",
+    "status": "reported",
+    "sources": [
+      [
+        "星连资本 · 官方投资组合",
+        "https://www.linkxcap.com/zh/portfolio.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "种子轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "中关村科学城基金",
+    "target": "norizon",
+    "detail": "列入 2026 年 11 月披露的天使及天使+轮投资方名单，两轮合计数亿元人民币。",
+    "sourceName": "投中网",
+    "url": "https://www.chinaventure.com.cn/news/80-20261119-394105.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使及天使+轮",
+        "amount": "数亿元人民币",
+        "currency": "CNY",
+        "scope": "公司多轮合计"
+      }
+    ]
+  },
+  {
+    "source": "星连资本",
+    "target": "miji",
+    "detail": "参与 2026 年 6 月天使轮。",
+    "sourceName": "IT 桔子",
+    "url": "https://news.qq.com/rain/a/20260803A09E9W00",
+    "status": "reported",
+    "sources": [
+      [
+        "星连资本 · 官方投资组合",
+        "https://www.linkxcap.com/zh/portfolio.html"
+      ]
+    ],
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": null,
+        "currency": null,
+        "scope": null
+      }
+    ]
+  },
+  {
+    "source": "中芯聚源",
+    "target": "qingxi",
+    "detail": "参与 2026 年 11 月披露的天使轮，整轮近亿元人民币。",
+    "sourceName": "Z Potentials，新浪财经转载",
+    "url": "https://finance.sina.cn/cj/2026-11-09/detail-iniyazee6609093.d.html",
+    "status": "reported",
+    "terms": [
+      {
+        "round": "天使轮",
+        "amount": "近亿元人民币",
+        "currency": "CNY",
+        "scope": "整轮"
+      }
+    ]
+  }
+]

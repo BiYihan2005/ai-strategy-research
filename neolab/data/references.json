@@ -1,0 +1,2566 @@
+{
+  "ai4ai": {
+    "cols": [
+      "数据",
+      "训练配方和算子",
+      "架构",
+      "推理系统",
+      "研究流程",
+      "部署后的权重和 Harness"
+    ],
+    "rows": [
+      {
+        "id": "naive",
+        "cells": {
+          "架构": {
+            "v": "y",
+            "note": "研究员给出目标和约束，由 AI 模型提出候选架构、编写实现并跑消融实验对比效果；Naive-N0.5-Flash 的架构即按这一流程选定。",
+            "url": "https://naive.ai/en/research/",
+            "label": "技术报告",
+            "facts": [
+              "2026-09 开源 Naive-N0.5-Flash：309B MoE、15.5B 激活、原生 1M 上下文，MIT 协议",
+              "基座为小米 MiMo-V2.5，采用 DeepSeek 稀疏注意力（DSA）",
+              "流程与分工写在官方技术报告里"
+            ]
+          },
+          "推理系统": {
+            "v": "y",
+            "note": "推理系统 NaiveRT 的优化有 AI 模型参与，已开源；8 卡 GPU 上单条请求的解码峰值为 2,122 tokens/s。",
+            "url": "https://huggingface.co/NaiveAI/Naive-N0.5-Flash",
+            "label": "Hugging Face 模型卡",
+            "facts": [
+              "NaiveRT 与模型一同开源",
+              "8 卡 GPU、单条请求解码峰值 2,122 tokens/s",
+              "Hugging Face 月下载约 3.07 万"
+            ]
+          },
+          "研究流程": {
+            "v": "y",
+            "note": "实验执行、结果分析和系统调优由 AI 模型承担，研究员负责设定目标与约束、做最终选型。",
+            "url": "https://naive.ai/en/research/",
+            "label": "技术报告",
+            "facts": [
+              "定位：“Building Frontier AI with AI”",
+              "AI 模型负责：实现候选方案、跑消融、分析结果、调优系统",
+              "研究员负责：目标、约束、最终选型"
+            ]
+          }
+        }
+      },
+      {
+        "id": "apex",
+        "cells": {
+          "数据": {
+            "v": "y",
+            "note": "内部系统 Apex Research 先定位模型的薄弱能力，再针对性地合成训练数据补齐。",
+            "url": "https://huggingface.co/Apexintelligence-AI/Apex-35B-V1.0",
+            "label": "Hugging Face 模型卡",
+            "facts": [
+              "自建 ASI-Bench 基准（arXiv:2608.17271）",
+              "公开 36 项 AI 自动研究成果",
+              "起始基座为阿里 Qwen3.6"
+            ]
+          },
+          "训练配方和算子": {
+            "v": "y",
+            "note": "按实验反馈自动调整训练配方，并优化 GPU kernel 与推理；开源的 Apex-35B 在 SciCode 主问题上从基座的 37.5 提升到 62.6。",
+            "url": "https://huggingface.co/Apexintelligence-AI/Apex-35B-V1.0",
+            "label": "Hugging Face 模型卡",
+            "facts": [
+              "Apex-35B-V1.0 以 Apache-2.0 开源",
+              "SciCode 主问题：37.5 → 62.6",
+              "自我改进作用于数据、训练配方、GPU kernel"
+            ]
+          }
+        }
+      },
+      {
+        "id": "analemma",
+        "cells": {
+          "研究流程": {
+            "v": "y",
+            "note": "FARS 由构思、规划、实验、写作四个 Agent 分工协作，研究对象是 AI 本身；公开运行 228 小时产出 100 篇论文，累计 166 篇。",
+            "url": "https://arxiv.org/abs/2606.31651",
+            "label": "FARS 论文",
+            "facts": [
+              "2026-02 发布并全程直播：228 小时产出 100 篇论文",
+              "累计 166 篇，平均每篇成本约 1,120 美元",
+              "FARS 论文与评审数据集公开（arXiv:2606.31651）",
+              "2026-07 创始人孙天祥加入百度任基础模型研发部负责人"
+            ]
+          }
+        }
+      },
+      {
+        "id": "metacircle",
+        "cells": {
+          "架构": {
+            "v": "y",
+            "note": "训练“元模型”：输入历史架构、训练配置和学习曲线，在训练开始前预测新模型的最终 loss，并据此自动设计架构；重新设计的 3 个世界模型架构训练提速约 6.8 倍。",
+            "url": "https://metacircleai.github.io/better-world-models/zh/",
+            "label": "架构报告",
+            "facts": [
+              "事前预测 Marin 训练末端 loss 为 2.034（Marin 自身预测 2.039）",
+              "元模型重设计 3 个世界模型架构，SuperMimic 训练提速约 6.8 倍",
+              "ArchitectureIQ、Meta Models 预印本"
+            ]
+          },
+          "研究流程": {
+            "v": "y",
+            "note": "自动研究流程 OPHIS 针对训练机制自主完成“观察—提出假设—设计干预实验”的循环。",
+            "url": "https://meta-circle.com/",
+            "label": "官网",
+            "facts": [
+              "OPHIS：观察 → 假设 → 干预的自动研究循环",
+              "开源 ComfyResearch 研究工具"
+            ]
+          }
+        }
+      },
+      {
+        "id": "tokenrhythm",
+        "cells": {
+          "部署后的权重和 Harness": {
+            "v": "y",
+            "note": "把 OpenSquilla 桌面端和多模型 API 中收集的 Agent 执行轨迹回流为后训练信号，用于迭代 NeoHorse 模型。",
+            "url": "https://arxiv.org/abs/2609.08183",
+            "label": "技术论文",
+            "facts": [
+              "2026-09 开源 NeoHorse-1 4B / 9B 并发布技术论文",
+              "11 月 180B MoE 的 NeoHorse-1.5 Flash 限量内测",
+              "自报 5.4 万用户、单日 Token 调用超 5,000 亿"
+            ]
+          }
+        }
+      },
+      {
+        "id": "evermind",
+        "cells": {
+          "部署后的权重和 Harness": {
+            "v": "y",
+            "note": "Raven 框架把 Agent 的执行记录蒸馏成可复用的技能；HarnessBank 研究 Agent 运行框架（Harness）的自我进化，在 7 个基准上提升 5.1%–15.4%。",
+            "url": "https://arxiv.org/abs/2607.13683",
+            "label": "HarnessBank 论文",
+            "facts": [
+              "2026-07 发布自进化 Agent 框架 Raven",
+              "HarnessBank（arXiv:2607.13683）、SkillCorpus、DASH 三篇论文分别覆盖 Harness、技能、权重",
+              "记忆系统 EverOS GitHub 超 1.4 万星"
+            ]
+          }
+        }
+      },
+      {
+        "id": "evolvent",
+        "cells": {
+          "数据": {
+            "v": "y",
+            "note": "RSIBench-Data 评测以数据为中心的自我改进能力：AI 能否通过改进训练数据来提升自身。",
+            "url": "https://arxiv.org/abs/2607.25886",
+            "label": "RSIBench-Data 论文",
+            "facts": [
+              "RSIBench-Data（arXiv:2607.25886）",
+              "同时发布 RSI-Index 评测"
+            ]
+          },
+          "部署后的权重和 Harness": {
+            "v": "y",
+            "note": "RSIGym 等环境为 Agent 及其运行框架（Harness）提供可反复试错、自我改进的训练场。",
+            "url": "https://huggingface.co/EvolventAI",
+            "label": "Hugging Face",
+            "facts": [
+              "RSIGym、Gödel Forest、LAGO 等环境与方法",
+              "客户是训练模型和 Agent 的机构：提供环境、评测、RL 任务和定制数据"
+            ]
+          }
+        }
+      },
+      {
+        "id": "norizon",
+        "cells": {
+          "部署后的权重和 Harness": {
+            "v": "p",
+            "note": "目标是“实时 RSI”：用超网络一次前向就把新资料写成模型的轻量参数更新，替代反复的梯度训练。前身工作 SHINE（ICML 2026）出自创始人课题组，公司名义的结果目前仅有采访自报。",
+            "url": "https://arxiv.org/abs/2602.06358",
+            "label": "SHINE 论文",
+            "facts": [
+              "SHINE：一次前向把上下文映射为 LoRA（ICML 2026）",
+              "采访称 27B 基座内化一篇短文档约 200 毫秒（公司自报）"
+            ]
+          }
+        }
+      },
+      {
+        "id": "hypervolve",
+        "cells": {
+          "部署后的权重和 Harness": {
+            "v": "p",
+            "note": "规划让模型、Harness 与评测器协同进化，把新场景中获得的能力提升内化进模型参数；目前尚无公开成果。",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34565636",
+            "label": "澎湃报道",
+            "facts": [
+              "创始人陈恺曾带队书生大模型全流程训练、主导 OpenCompass",
+              "计划 2027 年推出“新范式模型”"
+            ]
+          }
+        }
+      },
+      {
+        "id": "aether",
+        "cells": {
+          "部署后的权重和 Harness": {
+            "v": "y",
+            "note": "RSIAgent 是不改模型权重的多智能体自我改进框架：Agent 在新环境里自主探索、积累经验，再用这些经验迭代自身的做事方式。",
+            "facts": [
+              "2026-09 发布论文（arXiv:2609.15364），作者含创始人黄碧薇",
+              "报道称在 OSWorld 2.0 上达到 78.98%",
+              "核心概念为“Scaling Experience”：靠扩展经验而不是扩展参数提升能力"
+            ],
+            "url": "https://arxiv.org/abs/2609.15364",
+            "label": "RSIAgent 论文"
+          }
+        }
+      }
+    ],
+    "refs": [
+      {
+        "name": "字节 Seed",
+        "what": "Seed for Seed、CUDA Agent",
+        "cells": {
+          "训练配方和算子": {
+            "v": "y",
+            "note": "CUDA Agent 用大规模 Agent 强化学习训练模型自动生成高性能 CUDA kernel，在 KernelBench 上多数结果快于 torch.compile。",
+            "url": "https://arxiv.org/abs/2602.24286",
+            "label": "CUDA Agent 论文",
+            "facts": [
+              "2026-02 发布（arXiv:2602.24286），与清华 AIR 合作",
+              "KernelBench 整体通过率 98.8%",
+              "相对 torch.compile 几何平均加速约 2.11 倍"
+            ]
+          },
+          "研究流程": {
+            "v": "y",
+            "note": "“Seed for Seed”：用 Seed 自身的模型辅助下一代 Seed 的研发。",
+            "facts": [
+              "内部研发方式，未见公开论文"
+            ]
+          }
+        }
+      },
+      {
+        "name": "智谱",
+        "what": "Infra Agent 为 GLM-5.3-Flash 搭建推理系统",
+        "cells": {
+          "推理系统": {
+            "v": "y",
+            "note": "由 GLM-5.3 驱动的 Infra Agent 参与为 GLM-5.3-Flash 搭建国产卡推理系统，两周内上线，端到端吞吐提升约 3 倍。",
+            "url": "https://ifanr.com/1680560",
+            "label": "爱范儿报道",
+            "facts": [
+              "从首次在国产加速器上跑通到承载全部生产流量用了两周",
+              "端到端吞吐提升约 3 倍（报道称 3.2 倍）",
+              "被智谱称为首个 RSI 成果"
+            ]
+          }
+        }
+      },
+      {
+        "name": "百度",
+        "what": "ERNIE Evolve 参与文心 5.5 Flash 推理优化",
+        "cells": {
+          "推理系统": {
+            "v": "y",
+            "note": "ERNIE Evolve 参与了文心 5.5 Flash 的推理优化。",
+            "facts": [
+              "文心 5.5 Flash：280B 总参数、14B 激活",
+              "孙天祥现任百度基础模型研发部负责人"
+            ]
+          }
+        }
+      },
+      {
+        "name": "MiniMax",
+        "what": "M2.7 自主迭代内部 Harness 100 多轮",
+        "cells": {
+          "部署后的权重和 Harness": {
+            "v": "y",
+            "note": "M2.7 在内部 Harness 上自主循环：分析失败轨迹、修改 Harness 代码、运行评测、决定保留或回退，迭代 100 多轮，内部评测提升约 30%（公司自报）。",
+            "url": "https://www.minimax.io/blog/minimax-m27",
+            "label": "官方博客",
+            "facts": [
+              "2026 年随 M2.7 发布",
+              "公司称 M2.7 可承担部分研发场景 30%–50% 的工作量",
+              "SWE-Pro 正确率 56.22%"
+            ]
+          }
+        }
+      },
+      {
+        "name": "月之暗面",
+        "what": "Kimi K3 的训练任务和工作区由 Agent 搭建",
+        "cells": {
+          "训练配方和算子": {
+            "v": "y",
+            "note": "Kimi K3 的训练任务与工作区由 Agent 搭建。",
+            "facts": [
+              "来自公开报道，未见技术报告"
+            ]
+          }
+        }
+      },
+      {
+        "name": "阿里 / 千问",
+        "what": "AgentEvolver、Trace2Skill",
+        "cells": {
+          "部署后的权重和 Harness": {
+            "v": "y",
+            "note": "AgentEvolver 让 Agent 通过自主出题、经验引导的探索和细粒度归因来自我训练；Trace2Skill 把运行轨迹提炼为可复用技能。",
+            "url": "https://arxiv.org/abs/2511.10395",
+            "label": "AgentEvolver 论文",
+            "facts": [
+              "AgentEvolver 由通义实验室 2025-11 发布（arXiv:2511.10395）",
+              "三个机制：自主出题、经验引导探索、细粒度归因"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "openModels": [
+    {
+      "id": "naive",
+      "model": "Naive-N0.5-Flash",
+      "specs": [
+        "309B MoE",
+        "15.5B 激活",
+        "原生 1M 上下文",
+        "MIT 协议",
+        "2026-09 发布"
+      ],
+      "desc": "面向 Coding 与 AI 研发的大模型，在小米 MiMo-V2.5 基础上继续训练，采用 DeepSeek 稀疏注意力（DSA）。研发流程由研究员设定目标与约束，AI 模型负责实现候选架构、跑消融实验和调优系统。",
+      "facts": [
+        "推理系统 NaiveRT 同步开源：8 卡 GPU 上单条请求解码峰值 2,122 tokens/s",
+        "Hugging Face 月下载约 3.07 万",
+        "榜单中唯一开源前沿规模基座的公司"
+      ],
+      "links": [
+        [
+          "Hugging Face",
+          "https://huggingface.co/NaiveAI/Naive-N0.5-Flash"
+        ],
+        [
+          "技术报告",
+          "https://naive.ai/en/research/"
+        ],
+        [
+          "官网",
+          "https://naive.ai"
+        ]
+      ]
+    },
+    {
+      "id": "apex",
+      "model": "Apex-35B-V1.0",
+      "specs": [
+        "35B",
+        "Apache-2.0",
+        "起始基座 Qwen3.6",
+        "2026-10 发布"
+      ],
+      "desc": "自进化基础模型：内部系统 Apex Research 定位模型弱项、针对性合成训练数据，并按实验反馈调整训练配方、优化 GPU kernel 与推理。",
+      "facts": [
+        "SciCode 主问题从基座的 37.5 提升到 62.6",
+        "同时自建 ASI-Bench 基准（arXiv:2608.17271）",
+        "公开 36 项 AI 自动研究成果"
+      ],
+      "links": [
+        [
+          "Hugging Face",
+          "https://huggingface.co/Apexintelligence-AI/Apex-35B-V1.0"
+        ],
+        [
+          "GitHub",
+          "https://github.com/apexin-ai"
+        ],
+        [
+          "ASI-Bench 论文",
+          "https://arxiv.org/abs/2608.17271"
+        ],
+        [
+          "官网",
+          "https://www.apexin.ai/"
+        ]
+      ]
+    },
+    {
+      "id": "tokenrhythm",
+      "model": "NeoHorse-1（4B / 9B）",
+      "specs": [
+        "4B / 9B",
+        "Agent-Native",
+        "2026-09 开源",
+        "附技术论文"
+      ],
+      "desc": "为 Agent 任务训练的小模型。训练信号来自自家产品：OpenSquilla 桌面端和多模型 API 收集到的 Agent 执行轨迹回流为后训练数据。",
+      "facts": [
+        "11 月推出 180B MoE 的 NeoHorse-1.5 Flash，限量内测，暂未开源",
+        "开源 Agent 框架 OpenSquilla 在 GitHub 获数千星",
+        "自报 5.4 万用户、单日 Token 调用超 5,000 亿"
+      ],
+      "links": [
+        [
+          "Hugging Face",
+          "https://huggingface.co/TokenRhythm/NeoHorse-1-9B"
+        ],
+        [
+          "技术论文",
+          "https://arxiv.org/abs/2609.08183"
+        ],
+        [
+          "GitHub OpenSquilla",
+          "https://github.com/TokenRhythm/opensquilla"
+        ],
+        [
+          "OpenSquilla 官网",
+          "https://opensquilla.ai"
+        ]
+      ]
+    },
+    {
+      "id": "aether",
+      "model": "CausalWM",
+      "specs": [
+        "16B",
+        "具身世界模型",
+        "LTX-2 社区许可证",
+        "需申请下载",
+        "2026-09 发布"
+      ],
+      "desc": "因果世界模型：先预测运动和几何（光流、点图），再生成未来画面，用“因果思维链”约束预测顺序，让模型不只学到“相关”，还学到“为什么”。基于 LTX-2.3 视频模型继续训练。",
+      "facts": [
+        "约 3 万小时视频训练",
+        "TriWorldBench 36 个模型中综合第一（66.04，公司与媒体报道）",
+        "同期开源多智能体自我改进框架 RSIAgent（arXiv:2609.15364）"
+      ],
+      "links": [
+        [
+          "Hugging Face",
+          "https://huggingface.co/AetherLabs-AI/CausalWM"
+        ],
+        [
+          "项目页",
+          "https://aetherlabsai.github.io/CausalWM/"
+        ],
+        [
+          "RSIAgent 论文",
+          "https://arxiv.org/abs/2609.15364"
+        ],
+        [
+          "官网",
+          "https://aetherlabs.ai/"
+        ]
+      ]
+    },
+    {
+      "id": "evermind",
+      "model": "EverOS 与 MSA",
+      "specs": [
+        "记忆系统 + 模型",
+        "Apache-2.0（EverOS）",
+        "MSA-4B",
+        "0.6B 检索模型"
+      ],
+      "desc": "EverOS（原 EverMemOS）是给 Agent 用的长期记忆操作系统，负责存储、检索和沉淀经验；MSA（Memory Sparse Attention）把模型可用的记忆上下文扩展到 1 亿 token。",
+      "facts": [
+        "EverOS 在 GitHub 超 1.4 万星，LoCoMo 长期记忆基准 94.74%（官网数据）",
+        "MSA：上下文从 16K 扩到 1 亿 token，效果下降不到 9%（arXiv:2603.23516）",
+        "Hugging Face 同时开放检索模型与数据集"
+      ],
+      "links": [
+        [
+          "Hugging Face",
+          "https://huggingface.co/EverMind-AI"
+        ],
+        [
+          "GitHub EverOS",
+          "https://github.com/EverMind-AI/EverMemOS"
+        ],
+        [
+          "MSA 论文",
+          "https://arxiv.org/abs/2603.23516"
+        ],
+        [
+          "官网",
+          "https://evermind.ai"
+        ]
+      ]
+    }
+  ],
+  "investorType": {
+    "360": "corp",
+    "高榕创投": "vc",
+    "红杉中国": "vc",
+    "华业天成": "vc",
+    "鼎晖": "vc",
+    "IDG 资本": "vc",
+    "经纬创投": "vc",
+    "高瓴": "vc",
+    "中科创星": "vc",
+    "心资本": "vc",
+    "燕缘创投": "vc",
+    "贝塔斯曼亚洲投资基金": "vc",
+    "五源资本": "vc",
+    "光合创投": "vc",
+    "钟鼎资本": "vc",
+    "凯辉基金": "vc",
+    "和玉资本": "vc",
+    "星连资本": "vc",
+    "达晨财智": "vc",
+    "顺为资本": "vc",
+    "云启资本": "vc",
+    "无限基金": "vc",
+    "卓源亚洲": "vc",
+    "啟赋资本": "vc",
+    "联想之星": "vc",
+    "华映资本": "vc",
+    "Granite Asia": "vc",
+    "元璟资本": "vc",
+    "弘晖基金": "vc",
+    "聚合资本": "vc",
+    "尚势资本": "vc",
+    "德迅": "vc",
+    "初心资本": "vc",
+    "蓝驰创投": "vc",
+    "英诺基金": "vc",
+    "水木清华校友种子基金": "vc",
+    "君礼资本": "vc",
+    "首程资本": "vc",
+    "山行资本": "vc",
+    "云时资本": "vc",
+    "戈壁创投": "vc",
+    "光源资本": "vc",
+    "奇绩创坛": "vc",
+    "嘉程资本": "vc",
+    "乾元坤一": "vc",
+    "春华资本": "vc",
+    "清科创投": "vc",
+    "启明创投": "vc",
+    "君联资本": "vc",
+    "明势资本": "vc",
+    "真格基金": "vc",
+    "CPE 源峰": "vc",
+    "水木资本": "vc",
+    "砺思资本": "vc",
+    "正心谷": "vc",
+    "拾象科技": "vc",
+    "腾讯": "corp",
+    "阿里巴巴": "corp",
+    "蚂蚁集团": "corp",
+    "美团": "corp",
+    "小米": "corp",
+    "百度": "corp",
+    "吉利": "corp",
+    "建发": "corp",
+    "蔚来资本": "corp",
+    "星海图": "corp",
+    "智元机器人": "corp",
+    "乐聚机器人": "corp",
+    "华勤技术": "corp",
+    "正大集团": "corp",
+    "九安医疗": "corp",
+    "精锋医疗": "corp",
+    "晶泰科技": "corp",
+    "米哈游": "corp",
+    "小红书": "corp",
+    "宁德时代": "corp",
+    "网易": "corp",
+    "京东": "corp",
+    "中兴通讯": "corp",
+    "上海未来产业基金": "gov",
+    "中关村科学城基金": "gov",
+    "深创投": "gov",
+    "上海人工智能产业投资基金": "gov",
+    "国家人工智能产业投资基金": "gov",
+    "北京人工智能产业投资基金": "gov",
+    "上海国投先导基金": "gov",
+    "国寿股权": "gov",
+    "浦东创投": "gov",
+    "中国移动": "gov",
+    "香港投资管理公司": "gov",
+    "DeepSeek": "llm",
+    "盛大集团": "own",
+    "幻方 / 梁文锋": "own",
+    "英诺天使": "vc",
+    "九合创投": "vc",
+    "SWC Global": "vc",
+    "博裕资本": "vc",
+    "万物资本": "vc",
+    "华控基金": "vc",
+    "广发证券": "vc",
+    "国汽投资": "corp",
+    "星睿资本": "vc",
+    "H Capital": "vc",
+    "创新工场": "vc",
+    "银杏谷资本": "vc",
+    "CMC 资本": "vc",
+    "中金资本": "vc",
+    "峰瑞资本": "vc",
+    "世纪金源": "corp",
+    "梅花创投": "vc",
+    "珠海科技产业集团": "gov",
+    "海望资本": "gov",
+    "元禾控股": "gov",
+    "复星锐正": "vc",
+    "华盖资本": "vc",
+    "联想创投": "corp",
+    "东方富海": "vc",
+    "鼎峰科创": "vc",
+    "中芯聚源": "corp",
+    "风物资本": "vc",
+    "东方嘉富": "vc",
+    "恒旭资本": "corp",
+    "国香资本": "corp",
+    "浦东科投": "gov",
+    "BV 百度风投": "corp",
+    "美团龙珠": "corp"
+  },
+  "llm": [
+    {
+      "id": "deepseek",
+      "cn": "DeepSeek",
+      "en": "深度求索",
+      "city": "杭州",
+      "founded": "2023-07",
+      "founders": "梁文锋",
+      "status": "首轮外部融资约 510 亿元（2026-06），估值约 500 亿美元（报道）",
+      "investors": [
+        [
+          "幻方 / 梁文锋",
+          1
+        ],
+        [
+          "腾讯",
+          0
+        ],
+        [
+          "宁德时代",
+          0
+        ],
+        [
+          "网易",
+          0
+        ],
+        [
+          "京东",
+          0
+        ],
+        [
+          "砺思资本",
+          0
+        ],
+        [
+          "IDG 资本",
+          0
+        ],
+        [
+          "正心谷",
+          0
+        ],
+        [
+          "拾象科技",
+          0
+        ],
+        [
+          "国家人工智能产业投资基金",
+          0
+        ]
+      ],
+      "relation": "拟领投 Winverse AI 种子轮（据彭博报道，交易尚未敲定）；DeepSeek 稀疏注意力（DSA）被 Naive AI 采用",
+      "rsi": "—",
+      "src": [
+        [
+          "新浪财经：510 亿元融资名单",
+          "https://finance.sina.com.cn/wm/2026-06-18/doc-inictxkm5808653.shtml"
+        ]
+      ],
+      "short": "约 500 亿"
+    },
+    {
+      "id": "zhipu",
+      "cn": "智谱",
+      "en": "Z.ai",
+      "city": "北京",
+      "founded": "2019",
+      "founders": "唐杰、张鹏",
+      "status": "2026-01-08 港股上市（2513.HK）；2026-09 约 50 亿美元募资",
+      "investors": [
+        [
+          "高瓴",
+          0
+        ],
+        [
+          "启明创投",
+          0
+        ],
+        [
+          "君联资本",
+          0
+        ],
+        [
+          "美团",
+          0
+        ],
+        [
+          "阿里巴巴",
+          0
+        ],
+        [
+          "腾讯",
+          0
+        ],
+        [
+          "小米",
+          0
+        ],
+        [
+          "蚂蚁集团",
+          0
+        ],
+        [
+          "顺为资本",
+          0
+        ],
+        [
+          "北京人工智能产业投资基金",
+          0
+        ]
+      ],
+      "relation": "GLM-5.3 驱动的 Infra Agent 为 GLM-5.3-Flash 搭建推理系统，吞吐达基线 3 倍",
+      "rsi": "Infra Agent",
+      "src": [
+        [
+          "财联社：智谱上市",
+          "https://www.cls.cn/detail/2253781"
+        ],
+        [
+          "智谱博客",
+          "https://z.ai/blog/glm-built-its-inference-infrastructure"
+        ]
+      ],
+      "short": "港股上市"
+    },
+    {
+      "id": "minimax",
+      "cn": "MiniMax",
+      "en": "稀宇科技",
+      "city": "上海",
+      "founded": "2021",
+      "founders": "闫俊杰",
+      "status": "2026-01 港股上市（0100.HK）；阿里为最大外部股东（13.66%）",
+      "investors": [
+        [
+          "阿里巴巴",
+          1
+        ],
+        [
+          "米哈游",
+          0
+        ],
+        [
+          "腾讯",
+          0
+        ],
+        [
+          "高瓴",
+          0
+        ],
+        [
+          "红杉中国",
+          0
+        ],
+        [
+          "IDG 资本",
+          0
+        ],
+        [
+          "云启资本",
+          0
+        ],
+        [
+          "明势资本",
+          0
+        ],
+        [
+          "小红书",
+          0
+        ],
+        [
+          "经纬创投",
+          0
+        ]
+      ],
+      "relation": "M2.7 自主迭代内部 Harness 100 多轮，内部评测提升 30%",
+      "rsi": "Harness 自迭代",
+      "src": [
+        [
+          "新浪财经：MiniMax 上市",
+          "https://finance.sina.cn/2026-01-17/detail-inhhpwhi5097929.d.html"
+        ]
+      ],
+      "short": "港股上市"
+    },
+    {
+      "id": "moonshot",
+      "cn": "月之暗面",
+      "en": "Kimi",
+      "city": "北京",
+      "founded": "2023-03",
+      "founders": "杨植麟",
+      "status": "2026-05 融资约 20 亿美元，投后超 200 亿美元",
+      "investors": [
+        [
+          "美团",
+          1
+        ],
+        [
+          "阿里巴巴",
+          0
+        ],
+        [
+          "腾讯",
+          0
+        ],
+        [
+          "红杉中国",
+          0
+        ],
+        [
+          "真格基金",
+          0
+        ],
+        [
+          "小红书",
+          0
+        ],
+        [
+          "中国移动",
+          0
+        ],
+        [
+          "CPE 源峰",
+          0
+        ],
+        [
+          "水木资本",
+          0
+        ]
+      ],
+      "relation": "Kimi K3 的训练任务和工作区由 Agent 搭建",
+      "rsi": "训练工作区 Agent",
+      "src": [
+        [
+          "东方财富：约 20 亿美元融资",
+          "https://finance.eastmoney.com/a/202605073729545051.html"
+        ]
+      ],
+      "short": "超 200 亿"
+    },
+    {
+      "id": "stepfun",
+      "cn": "阶跃星辰",
+      "en": "StepFun",
+      "city": "上海",
+      "founded": "2023-04",
+      "founders": "姜大昕",
+      "status": "2026-01 B+ 轮超 50 亿元；2026-05 报道近 25 亿美元新融资",
+      "investors": [
+        [
+          "上海国投先导基金",
+          1
+        ],
+        [
+          "腾讯",
+          0
+        ],
+        [
+          "启明创投",
+          0
+        ],
+        [
+          "五源资本",
+          0
+        ],
+        [
+          "国寿股权",
+          0
+        ],
+        [
+          "浦东创投",
+          0
+        ],
+        [
+          "华勤技术",
+          0
+        ],
+        [
+          "中兴通讯",
+          0
+        ],
+        [
+          "香港投资管理公司",
+          0
+        ]
+      ],
+      "relation": "与 NeoLab 共享腾讯、五源资本等资方；华勤技术同时投了正行创新",
+      "rsi": "—",
+      "src": [
+        [
+          "钛媒体：50 亿 B+ 轮",
+          "https://www.tmtpost.com/7856175.html"
+        ],
+        [
+          "钛媒体：港府入股",
+          "https://www.tmtpost.com/7983691.html"
+        ]
+      ],
+      "short": "未披露"
+    },
+    {
+      "id": "baichuan",
+      "cn": "百川智能",
+      "en": "Baichuan",
+      "city": "北京",
+      "founded": "2023-04",
+      "founders": "王小川",
+      "status": "已转向医疗等垂直方向",
+      "investors": [
+        [
+          "阿里巴巴",
+          0
+        ],
+        [
+          "腾讯",
+          0
+        ],
+        [
+          "小米",
+          0
+        ],
+        [
+          "深创投",
+          0
+        ],
+        [
+          "北京人工智能产业投资基金",
+          0
+        ],
+        [
+          "上海人工智能产业投资基金",
+          0
+        ]
+      ],
+      "relation": "与超衍、元环共享深创投、上海人工智能产业投资基金等国资",
+      "rsi": "—",
+      "src": [],
+      "short": "未披露"
+    }
+  ],
+  "bigtech": [
+    {
+      "name": "阿里 / 千问",
+      "note": "AgentEvolver、Iris、Trace2Skill；吴泳铭 2026-09 给出 RSI 定义；林俊旸、李宽、张轩铭先后离开创业；领投 UniPat"
+    },
+    {
+      "name": "腾讯",
+      "note": "投资语用科技、Naive AI、UniPat 和全部 6 家大模型公司；姚顺雨任首席 AI 科学家"
+    },
+    {
+      "name": "字节 Seed",
+      "note": "“Seed for Seed”、CUDA Agent；至少 30 位中高层离职创业"
+    },
+    {
+      "name": "小米 MiMo",
+      "note": "MiMo-V2.5 是 Naive-N0.5-Flash 的基座；罗福莉称自进化是未来一年最重要的方向"
+    },
+    {
+      "name": "百度",
+      "note": "入股日行迹，BV 百度风投投元环；孙天祥任基础模型研发部负责人；ERNIE Evolve 参与文心 5.5 Flash 推理优化"
+    },
+    {
+      "name": "上交 / SII GAIR",
+      "note": "ASI-Arch 用 2 万 GPU 小时自动发现 106 个线性注意力 SOTA 架构"
+    }
+  ],
+  "watch": [
+    {
+      "name": "MiroMind",
+      "cat": "华人出海",
+      "note": "陈天桥出资，新加坡 + 美国雷德伍德城；2024 年与代季峰联合创立，开源 MiroThinker 系列；代季峰 2026-01 离开；2026-07 与 EverMind 共同组建上海镜智格物",
+      "url": "https://github.com/MiroMindAI/MiroThinker"
+    },
+    {
+      "name": "Recursive Superintelligence",
+      "cat": "华人出海",
+      "note": "旧金山 + 伦敦；8 位联创含田渊栋、熊才明（Caiming Xiong）、施天麟；首轮 6.5 亿美元、投后估值 46.5 亿美元；2026-10 开源 40B MoE 编程模型 Flint",
+      "url": "https://recursive.com"
+    },
+    {
+      "name": "Apodex",
+      "cat": "华人出海",
+      "note": "陈天桥出资，邴立东（前阿里达摩院）任 COO，总部美国；方向 AI4AI，首席科学家杜少雷（Simon Du）",
+      "url": "https://github.com/qiancheng-apodex/MetaSkill-AI4AI"
+    },
+    {
+      "name": "Sapient Intelligence",
+      "cat": "华人出海",
+      "note": "新加坡；HRM 分层推理模型，只有 2700 万参数、用 1000 个训练样本",
+      "url": "https://sapient.inc"
+    },
+    {
+      "name": "格致涌现",
+      "cat": "待核实",
+      "note": "荣钰（前达摩院科学智能负责人）2026-09 在杭州注册公司、10 月离职创办，方向 AI for Science；已获头部机构投资，金额未披露",
+      "url": "https://m.huxiu.com/article/4900500.html"
+    },
+    {
+      "name": "Alps Lab",
+      "cat": "筹备中",
+      "note": "张轩铭（2003 年生，前千问实习研究员，曾在团队内牵头组建研究小组，2026-10 离开）任联合创始人、首席认知科学家；2026-09 底启动，主攻认知模型，RSI 是重要方向之一；首轮融资筹备中，目标估值过亿美元",
+      "url": "https://www.163.com/dy/article/LCE9SIIT0553YQCC.html"
+    },
+    {
+      "name": "无限镜元 MirroS",
+      "cat": "新公司",
+      "note": "刘芳甫（清华电子系直博生，曾在 NVIDIA 空间智能实验室做研究）2026-05 在北京创办，方向世界模型；天使轮投资方含红杉中国、蓝驰创投、星连资本、无限基金，金额未披露；下一版评估是否入榜",
+      "url": "https://mirros.ai"
+    },
+    {
+      "name": "黄文灏",
+      "cat": "待核实",
+      "note": "前字节 Seed 模型评测负责人、零一万物联合创始人；2026-10 已确认离职，传创业",
+      "url": "https://m.huxiu.com/article/4900500.html"
+    },
+    {
+      "name": "姚顺宇",
+      "cat": "已否认",
+      "note": "前 Anthropic、现 Google DeepMind；被传 RSI 创业、估值约 20 亿美元，本人 2026-11-02 向澎湃科技否认，称仍是 DeepMind 员工",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-11-04/doc-inixqhkx8006576.shtml"
+    },
+    {
+      "name": "MemTensor 记忆张量",
+      "cat": "成立较早",
+      "note": "2024-11 在上海成立；开源记忆操作系统 MemOS；2026-11 发布基于 NVIDIA Nemotron 的 554B 记忆原生模型 MemT-1.0-Pro；2026-07 获华为哈勃、荣耀等投资",
+      "url": "https://github.com/MemTensor/MemOS"
+    },
+    {
+      "name": "赛兰德（SciMaster 团队）",
+      "cat": "子公司属性",
+      "note": "2026-01 在上海成立，深势科技持股 60%，上海交大副教授陈思衡任创始人兼首席科学家；SciMaster 是上海交大与深势科技等联合发布的科研智能体，ML-Master 2.0 在 MLE-Bench 奖牌率 56.44%",
+      "url": "https://arxiv.org/abs/2601.10402"
+    },
+    {
+      "name": "衔远科技 Frontis",
+      "cat": "成立较早",
+      "note": "2021 年由周伯文在北京创立，2026 年转向 AI4AI：开源 OpenRSI 和 Frontis-MA1（非商用许可），EEMA 论文收录于 EMNLP 2026",
+      "url": "https://github.com/FrontisAI/OpenRSI"
+    },
+    {
+      "name": "奇点逃逸",
+      "cat": "应用层",
+      "note": "2026-05 北京；人与多 Agent 协作环境 Nexus（研发中）；千万级人民币种子轮，星连资本、水木创投领投，奇绩创坛跟投",
+      "url": "https://www.36kr.com/p/3967334281631365"
+    },
+    {
+      "name": "Today AI",
+      "cat": "应用层",
+      "note": "齐俊元（Teambition 创始人、前飞书产品副总裁）创办的个人 AI Agent 产品；团队累计融资超 2 亿美元，投资方含 IDG、腾讯、五源、蚂蚁、红杉中国等 8 家",
+      "url": "https://m.huxiu.com/article/4900500.html"
+    },
+    {
+      "name": "进化纪元 Theseus Labs",
+      "cat": "参照 · 标准与评测",
+      "note": "做 RSI 分级标准和评测（L1–L5 框架、SelfImprove-Bench），本身不训练前沿模型，判为“不是” NeoLab，移出主表作参照；团队参与的 RSI 综述被 SCMP、Live Science 报道",
+      "url": "https://github.com/theseus-labs-rsi"
+    }
+  ],
+  "invStats": [
+    {
+      "name": "红杉中国",
+      "type": "vc",
+      "neo": 8,
+      "llm": 2,
+      "lead": 2,
+      "neoList": [
+        "pragmatik",
+        "unipat",
+        "naive",
+        "tensorworld",
+        "liqing",
+        "analemma",
+        "norizon",
+        "liberai"
+      ],
+      "llmList": [
+        "minimax",
+        "moonshot"
+      ]
+    },
+    {
+      "name": "高瓴",
+      "type": "vc",
+      "neo": 5,
+      "llm": 2,
+      "lead": 0,
+      "neoList": [
+        "kunlunxing",
+        "physis",
+        "liqing",
+        "deta",
+        "qingxi"
+      ],
+      "llmList": [
+        "zhipu",
+        "minimax"
+      ]
+    },
+    {
+      "name": "星连资本",
+      "type": "vc",
+      "neo": 5,
+      "llm": 0,
+      "lead": 1,
+      "neoList": [
+        "tensorworld",
+        "liqing",
+        "apex",
+        "metacircle",
+        "miji"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "IDG 资本",
+      "type": "vc",
+      "neo": 4,
+      "llm": 2,
+      "lead": 1,
+      "neoList": [
+        "naive",
+        "tensorworld",
+        "lanzhitan",
+        "apex"
+      ],
+      "llmList": [
+        "deepseek",
+        "minimax"
+      ]
+    },
+    {
+      "name": "顺为资本",
+      "type": "vc",
+      "neo": 5,
+      "llm": 1,
+      "lead": 1,
+      "neoList": [
+        "pokebot",
+        "liqing",
+        "metacircle",
+        "aether",
+        "liberai"
+      ],
+      "llmList": [
+        "zhipu"
+      ]
+    },
+    {
+      "name": "上海未来产业基金",
+      "type": "gov",
+      "neo": 4,
+      "llm": 0,
+      "lead": 1,
+      "neoList": [
+        "pragmatik",
+        "analemma",
+        "apex",
+        "metacircle"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "经纬创投",
+      "type": "vc",
+      "neo": 4,
+      "llm": 1,
+      "lead": 1,
+      "neoList": [
+        "naive",
+        "physis",
+        "pokebot",
+        "aether"
+      ],
+      "llmList": [
+        "minimax"
+      ]
+    },
+    {
+      "name": "腾讯",
+      "type": "corp",
+      "neo": 3,
+      "llm": 6,
+      "lead": 0,
+      "neoList": [
+        "pragmatik",
+        "unipat",
+        "naive"
+      ],
+      "llmList": [
+        "deepseek",
+        "zhipu",
+        "minimax",
+        "moonshot",
+        "stepfun",
+        "baichuan"
+      ]
+    },
+    {
+      "name": "五源资本",
+      "type": "vc",
+      "neo": 3,
+      "llm": 1,
+      "lead": 1,
+      "neoList": [
+        "physis",
+        "lanzhitan",
+        "norizon"
+      ],
+      "llmList": [
+        "stepfun"
+      ]
+    },
+    {
+      "name": "蚂蚁集团",
+      "type": "corp",
+      "neo": 3,
+      "llm": 1,
+      "lead": 1,
+      "neoList": [
+        "physis",
+        "tensorworld",
+        "liqing"
+      ],
+      "llmList": [
+        "zhipu"
+      ]
+    },
+    {
+      "name": "鼎晖",
+      "type": "vc",
+      "neo": 3,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "pragmatik",
+        "tensorworld",
+        "tokenrhythm"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "联想之星",
+      "type": "vc",
+      "neo": 3,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "primalverse",
+        "hypervolve",
+        "norizon"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "无限基金",
+      "type": "vc",
+      "neo": 3,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "liqing",
+        "tokenrhythm",
+        "apex"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "智元机器人",
+      "type": "corp",
+      "neo": 3,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "liqing",
+        "deta",
+        "qingxi"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "英诺基金",
+      "type": "vc",
+      "neo": 3,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "liqing",
+        "hypervolve",
+        "aether"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "美团",
+      "type": "corp",
+      "neo": 2,
+      "llm": 2,
+      "lead": 2,
+      "neoList": [
+        "tensorworld",
+        "winverse"
+      ],
+      "llmList": [
+        "zhipu",
+        "moonshot"
+      ]
+    },
+    {
+      "name": "云启资本",
+      "type": "vc",
+      "neo": 2,
+      "llm": 1,
+      "lead": 0,
+      "neoList": [
+        "pokebot",
+        "kunteng"
+      ],
+      "llmList": [
+        "minimax"
+      ]
+    },
+    {
+      "name": "高榕创投",
+      "type": "vc",
+      "neo": 2,
+      "llm": 0,
+      "lead": 1,
+      "neoList": [
+        "pragmatik",
+        "analemma"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "中关村科学城基金",
+      "type": "gov",
+      "neo": 2,
+      "llm": 0,
+      "lead": 1,
+      "neoList": [
+        "apex",
+        "norizon"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "华业天成",
+      "type": "vc",
+      "neo": 2,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "pragmatik",
+        "kunlunxing"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "钟鼎资本",
+      "type": "vc",
+      "neo": 2,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "kunlunxing",
+        "physis"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "星海图",
+      "type": "corp",
+      "neo": 2,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "pokebot",
+        "deta"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "水木清华校友种子基金",
+      "type": "vc",
+      "neo": 2,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "liqing",
+        "hypervolve"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "奇绩创坛",
+      "type": "vc",
+      "neo": 2,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "analemma",
+        "hypervolve"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "国香资本",
+      "type": "corp",
+      "neo": 2,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "hypervolve",
+        "kunteng"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "阿里巴巴",
+      "type": "corp",
+      "neo": 1,
+      "llm": 4,
+      "lead": 2,
+      "neoList": [
+        "unipat"
+      ],
+      "llmList": [
+        "zhipu",
+        "minimax",
+        "moonshot",
+        "baichuan"
+      ]
+    },
+    {
+      "name": "小米",
+      "type": "corp",
+      "neo": 1,
+      "llm": 2,
+      "lead": 0,
+      "neoList": [
+        "pokebot"
+      ],
+      "llmList": [
+        "zhipu",
+        "baichuan"
+      ]
+    },
+    {
+      "name": "深创投",
+      "type": "gov",
+      "neo": 1,
+      "llm": 1,
+      "lead": 1,
+      "neoList": [
+        "apex"
+      ],
+      "llmList": [
+        "baichuan"
+      ]
+    },
+    {
+      "name": "君联资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 1,
+      "lead": 0,
+      "neoList": [
+        "naive"
+      ],
+      "llmList": [
+        "zhipu"
+      ]
+    },
+    {
+      "name": "华勤技术",
+      "type": "corp",
+      "neo": 1,
+      "llm": 1,
+      "lead": 0,
+      "neoList": [
+        "zhengxing"
+      ],
+      "llmList": [
+        "stepfun"
+      ]
+    },
+    {
+      "name": "上海人工智能产业投资基金",
+      "type": "gov",
+      "neo": 1,
+      "llm": 1,
+      "lead": 0,
+      "neoList": [
+        "metacircle"
+      ],
+      "llmList": [
+        "baichuan"
+      ]
+    },
+    {
+      "name": "凯辉基金",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 1,
+      "neoList": [
+        "tensorworld"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "和玉资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 1,
+      "neoList": [
+        "tensorworld"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "DeepSeek",
+      "type": "llm",
+      "neo": 1,
+      "llm": 0,
+      "lead": 1,
+      "neoList": [
+        "winverse"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "Granite Asia",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 1,
+      "neoList": [
+        "tokenrhythm"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "弘晖基金",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 1,
+      "neoList": [
+        "tokenrhythm"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "百度",
+      "type": "corp",
+      "neo": 1,
+      "llm": 0,
+      "lead": 1,
+      "neoList": [
+        "analemma"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "晶泰科技",
+      "type": "corp",
+      "neo": 1,
+      "llm": 0,
+      "lead": 1,
+      "neoList": [
+        "apex"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "蓝驰创投",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 1,
+      "neoList": [
+        "hypervolve"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "盛大集团",
+      "type": "own",
+      "neo": 1,
+      "llm": 0,
+      "lead": 1,
+      "neoList": [
+        "evermind"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "360",
+      "type": "corp",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "metacircle"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "吉利",
+      "type": "corp",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "pragmatik"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "博裕资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "naive"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "万物资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "naive"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "华控基金",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "naive"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "广发证券",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "naive"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "国汽投资",
+      "type": "corp",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "naive"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "星睿资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "naive"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "H Capital",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "naive"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "中科创星",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "kunlunxing"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "心资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "kunlunxing"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "建发",
+      "type": "corp",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "kunlunxing"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "创新工场",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "kunlunxing"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "燕缘创投",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "physis"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "贝塔斯曼亚洲投资基金",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "physis"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "光合创投",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "physis"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "达晨财智",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "tensorworld"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "蔚来资本",
+      "type": "corp",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "tensorworld"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "正大集团",
+      "type": "corp",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "zhengxing"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "九安医疗",
+      "type": "corp",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "zhengxing"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "卓源亚洲",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "primalverse"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "啟赋资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "primalverse"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "精锋医疗",
+      "type": "corp",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "primalverse"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "银杏谷资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "primalverse"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "CMC 资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "liqing"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "中金资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "liqing"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "峰瑞资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "liqing"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "世纪金源",
+      "type": "corp",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "liqing"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "乐聚机器人",
+      "type": "corp",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "deta"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "华映资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "deta"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "梅花创投",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "deta"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "珠海科技产业集团",
+      "type": "gov",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "deta"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "海望资本",
+      "type": "gov",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "deta"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "元禾控股",
+      "type": "gov",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "deta"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "复星锐正",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "deta"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "华盖资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "deta"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "联想创投",
+      "type": "corp",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "deta"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "元璟资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "tokenrhythm"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "聚合资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "tokenrhythm"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "尚势资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "tokenrhythm"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "光源资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "analemma"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "嘉程资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "analemma"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "德迅",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "apex"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "初心资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "apex"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "君礼资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "metacircle"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "浦东科投",
+      "type": "gov",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "metacircle"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "首程资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "metacircle"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "BV 百度风投",
+      "type": "corp",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "metacircle"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "山行资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "metacircle"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "云时资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "metacircle"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "戈壁创投",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "norizon"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "九合创投",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "aether"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "SWC Global",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "aether"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "恒旭资本",
+      "type": "corp",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "kunteng"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "乾元坤一",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "miji"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "春华资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "miji"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "清科创投",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "miji"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "东方富海",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "miji"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "鼎峰科创",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "qingxi"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "中芯聚源",
+      "type": "corp",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "qingxi"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "风物资本",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "qingxi"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "东方嘉富",
+      "type": "vc",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "qingxi"
+      ],
+      "llmList": []
+    },
+    {
+      "name": "启明创投",
+      "type": "vc",
+      "neo": 0,
+      "llm": 2,
+      "lead": 0,
+      "neoList": [],
+      "llmList": [
+        "zhipu",
+        "stepfun"
+      ]
+    },
+    {
+      "name": "北京人工智能产业投资基金",
+      "type": "gov",
+      "neo": 0,
+      "llm": 2,
+      "lead": 0,
+      "neoList": [],
+      "llmList": [
+        "zhipu",
+        "baichuan"
+      ]
+    },
+    {
+      "name": "小红书",
+      "type": "corp",
+      "neo": 0,
+      "llm": 2,
+      "lead": 0,
+      "neoList": [],
+      "llmList": [
+        "minimax",
+        "moonshot"
+      ]
+    },
+    {
+      "name": "幻方 / 梁文锋",
+      "type": "own",
+      "neo": 0,
+      "llm": 1,
+      "lead": 1,
+      "neoList": [],
+      "llmList": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "上海国投先导基金",
+      "type": "gov",
+      "neo": 0,
+      "llm": 1,
+      "lead": 1,
+      "neoList": [],
+      "llmList": [
+        "stepfun"
+      ]
+    },
+    {
+      "name": "宁德时代",
+      "type": "corp",
+      "neo": 0,
+      "llm": 1,
+      "lead": 0,
+      "neoList": [],
+      "llmList": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "网易",
+      "type": "corp",
+      "neo": 0,
+      "llm": 1,
+      "lead": 0,
+      "neoList": [],
+      "llmList": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "京东",
+      "type": "corp",
+      "neo": 0,
+      "llm": 1,
+      "lead": 0,
+      "neoList": [],
+      "llmList": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "砺思资本",
+      "type": "vc",
+      "neo": 0,
+      "llm": 1,
+      "lead": 0,
+      "neoList": [],
+      "llmList": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "正心谷",
+      "type": "vc",
+      "neo": 0,
+      "llm": 1,
+      "lead": 0,
+      "neoList": [],
+      "llmList": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "拾象科技",
+      "type": "vc",
+      "neo": 0,
+      "llm": 1,
+      "lead": 0,
+      "neoList": [],
+      "llmList": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "国家人工智能产业投资基金",
+      "type": "gov",
+      "neo": 0,
+      "llm": 1,
+      "lead": 0,
+      "neoList": [],
+      "llmList": [
+        "deepseek"
+      ]
+    },
+    {
+      "name": "米哈游",
+      "type": "corp",
+      "neo": 0,
+      "llm": 1,
+      "lead": 0,
+      "neoList": [],
+      "llmList": [
+        "minimax"
+      ]
+    },
+    {
+      "name": "明势资本",
+      "type": "vc",
+      "neo": 0,
+      "llm": 1,
+      "lead": 0,
+      "neoList": [],
+      "llmList": [
+        "minimax"
+      ]
+    },
+    {
+      "name": "真格基金",
+      "type": "vc",
+      "neo": 1,
+      "llm": 1,
+      "lead": 0,
+      "neoList": [
+        "liberai"
+      ],
+      "llmList": [
+        "moonshot"
+      ]
+    },
+    {
+      "name": "中国移动",
+      "type": "gov",
+      "neo": 0,
+      "llm": 1,
+      "lead": 0,
+      "neoList": [],
+      "llmList": [
+        "moonshot"
+      ]
+    },
+    {
+      "name": "CPE 源峰",
+      "type": "vc",
+      "neo": 0,
+      "llm": 1,
+      "lead": 0,
+      "neoList": [],
+      "llmList": [
+        "moonshot"
+      ]
+    },
+    {
+      "name": "水木资本",
+      "type": "vc",
+      "neo": 0,
+      "llm": 1,
+      "lead": 0,
+      "neoList": [],
+      "llmList": [
+        "moonshot"
+      ]
+    },
+    {
+      "name": "国寿股权",
+      "type": "gov",
+      "neo": 0,
+      "llm": 1,
+      "lead": 0,
+      "neoList": [],
+      "llmList": [
+        "stepfun"
+      ]
+    },
+    {
+      "name": "浦东创投",
+      "type": "gov",
+      "neo": 0,
+      "llm": 1,
+      "lead": 0,
+      "neoList": [],
+      "llmList": [
+        "stepfun"
+      ]
+    },
+    {
+      "name": "中兴通讯",
+      "type": "corp",
+      "neo": 0,
+      "llm": 1,
+      "lead": 0,
+      "neoList": [],
+      "llmList": [
+        "stepfun"
+      ]
+    },
+    {
+      "name": "香港投资管理公司",
+      "type": "gov",
+      "neo": 0,
+      "llm": 1,
+      "lead": 0,
+      "neoList": [],
+      "llmList": [
+        "stepfun"
+      ]
+    },
+    {
+      "name": "美团龙珠",
+      "type": "corp",
+      "neo": 1,
+      "llm": 0,
+      "lead": 0,
+      "neoList": [
+        "liberai"
+      ],
+      "llmList": []
+    }
+  ]
+}

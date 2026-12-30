@@ -1,0 +1,2791 @@
+[
+  {
+    "id": "deepseek",
+    "type": "model",
+    "name": "DeepSeek",
+    "about": "杭州深度求索人工智能基础技术研究有限公司。梁文锋于2023年创立，研发 DeepSeek 系列大模型。",
+    "url": "https://www.deepseek.com/",
+    "logoSource": "https://www.deepseek.com/favicon.ico",
+    "r": 35,
+    "mark": "De",
+    "lines": [
+      "DeepSeek"
+    ],
+    "alias": "深度求索",
+    "x": 69,
+    "y": 75
+  },
+  {
+    "id": "moonshot",
+    "type": "model",
+    "name": "Kimi",
+    "about": "北京月之暗面科技股份有限公司由杨植麟等人于2023年创立，研发 Kimi 系列模型与智能助手。2026年7月完成股份制改造。",
+    "url": "https://www.kimi.com/",
+    "logoSource": "https://www.kimi.com/favicon.ico",
+    "r": 35,
+    "mark": "Ki",
+    "lines": [
+      "Kimi · 月之暗面"
+    ],
+    "alias": "月之暗面 Moonshot AI",
+    "x": 1091,
+    "y": 75,
+    "sources": [
+      [
+        "21世纪经济报道 · 股份制改造",
+        "https://m.21jingji.com/article/20260730/herald/533724f48f4a0c66fc447dd09239332f.html"
+      ]
+    ]
+  },
+  {
+    "id": "minimax",
+    "type": "model",
+    "name": "MiniMax",
+    "about": "稀宇科技研发文本、音频与视频模型。MiniMax Group 于 2026 年 1 月在香港上市（0100.HK）。",
+    "url": "https://www.minimax.io/",
+    "logoSource": "https://www.minimax.io/favicon.ico",
+    "r": 35,
+    "mark": "Mi",
+    "lines": [
+      "MiniMax"
+    ],
+    "alias": "稀宇科技",
+    "x": 1091,
+    "y": 695
+  },
+  {
+    "id": "zhipu",
+    "type": "model",
+    "name": "智谱",
+    "about": "北京智谱华章科技股份有限公司成立于2019年，研发 GLM 系列模型。2026年1月在香港上市（2513.HK）。",
+    "url": "https://www.zhipuai.cn/",
+    "logoSource": "https://docs.z.ai/mintlify-assets/_mintlify/favicons/zhipu-32152247/ksfquWFAc8TQf_Hb/_generated/favicon/android-chrome-192x192.png",
+    "r": 35,
+    "mark": "智谱",
+    "lines": [
+      "智谱"
+    ],
+    "alias": "智谱华章 Z.ai GLM",
+    "x": 69,
+    "y": 695
+  },
+  {
+    "id": "幻方 / 梁文锋",
+    "name": "梁文锋（个人）",
+    "type": "capital",
+    "about": "幻方量化联合创始人、DeepSeek 创始人。图中金额属于其个人出资。",
+    "url": "",
+    "logoSource": "",
+    "r": 19,
+    "mark": "梁",
+    "lines": [
+      "梁文锋（个人）"
+    ],
+    "x": 40.46,
+    "y": 371.5
+  },
+  {
+    "id": "腾讯",
+    "name": "腾讯",
+    "type": "capital",
+    "about": "腾讯控股，通过关联公司与投资平台进行战略投资。",
+    "url": "",
+    "logoSource": "https://www.tencent.com/wp-content/uploads/2022/12/logo@2x.png?2",
+    "website": "https://www.tencent.com/zh-cn/",
+    "r": 19,
+    "mark": "腾讯",
+    "lines": [
+      "腾讯"
+    ],
+    "x": 854.05,
+    "y": 104.1
+  },
+  {
+    "id": "宁德时代",
+    "name": "宁德时代",
+    "type": "capital",
+    "about": "新能源电池企业，通过相关基金进行产业投资。",
+    "url": "",
+    "logoSource": "https://www.catl.com/template/1/default/_files/svg/logo.svg",
+    "website": "https://www.catl.com",
+    "r": 19,
+    "mark": "宁德",
+    "lines": [
+      "宁德时代"
+    ],
+    "x": 51.03,
+    "y": 319.44
+  },
+  {
+    "id": "网易",
+    "name": "网易",
+    "type": "capital",
+    "about": "互联网科技与互动娱乐企业。",
+    "url": "",
+    "logoSource": "https://static.ws.126.net/www/logo/logo-ipad-icon.png",
+    "website": "https://www.163.com",
+    "r": 19,
+    "mark": "网易",
+    "lines": [
+      "网易"
+    ],
+    "x": 105.73,
+    "y": 229.12
+  },
+  {
+    "id": "京东",
+    "name": "京东",
+    "type": "capital",
+    "about": "以供应链为基础的技术与服务企业。",
+    "url": "",
+    "logoSource": "https://jdrdl.jd.com/assets/img/remark02.png",
+    "website": "https://jdrdl.jd.com/Brand-Logo.html",
+    "r": 19,
+    "mark": "京东",
+    "lines": [
+      "京东"
+    ],
+    "x": 73.84,
+    "y": 271.42
+  },
+  {
+    "id": "砺思资本",
+    "name": "砺思资本",
+    "type": "capital",
+    "about": "砺思资本，股权投资机构。",
+    "url": "",
+    "logoSource": "https://www.chinaventure.com.cn/rank/199/3056.html",
+    "website": "https://monolithmgt.com/",
+    "r": 19,
+    "mark": "砺思",
+    "lines": [
+      "砺思资本"
+    ],
+    "x": 487.68,
+    "y": 63.8
+  },
+  {
+    "id": "IDG 资本",
+    "name": "IDG 资本",
+    "type": "capital",
+    "about": "IDG 资本，股权投资机构。",
+    "url": "",
+    "logoSource": "https://idgcapital.com/wp-content/uploads/2026/03/favicon.png",
+    "website": "https://www.idgcapital.com",
+    "r": 19,
+    "mark": "ID",
+    "lines": [
+      "IDG 资本"
+    ],
+    "x": 540.28,
+    "y": 59.88
+  },
+  {
+    "id": "正心谷",
+    "name": "正心谷",
+    "type": "capital",
+    "about": "正心谷，股权投资机构。",
+    "url": "",
+    "logoSource": "https://www.google.com/s2/favicons?domain=www.loyalvalleycapital.com&sz=128",
+    "website": "https://www.loyalvalleycapital.com",
+    "r": 19,
+    "mark": "正心",
+    "lines": [
+      "正心谷"
+    ],
+    "x": 123.78,
+    "y": 559.41
+  },
+  {
+    "id": "拾象科技",
+    "name": "拾象科技",
+    "type": "capital",
+    "about": "以科技领域为重点的研究型投资机构。",
+    "url": "",
+    "logoSource": "https://www.google.com/s2/favicons?domain=shixiang.com&sz=128",
+    "website": "https://shixiang.com",
+    "r": 19,
+    "mark": "拾象",
+    "lines": [
+      "拾象科技"
+    ],
+    "x": 281.37,
+    "y": 113.39
+  },
+  {
+    "id": "国家人工智能产业投资基金",
+    "name": "国家人工智能产业投资基金",
+    "type": "capital",
+    "about": "国家级人工智能产业投资基金。",
+    "url": "",
+    "logoSource": "",
+    "r": 19,
+    "mark": "国家AI",
+    "lines": [
+      "国家人工智能",
+      "产业投资基金"
+    ],
+    "x": 435.18,
+    "y": 70.94,
+    "sources": [
+      [
+        "巨潮资讯 · 基金与管理人",
+        "https://static.cninfo.com.cn/finalpage/2025-12-04/1224848803.PDF#page=14"
+      ]
+    ]
+  },
+  {
+    "id": "高瓴",
+    "name": "高瓴",
+    "type": "capital",
+    "about": "高瓴，股权投资机构。",
+    "url": "",
+    "logoSource": "https://www.hillhouseinvestment.com/wp-content/uploads/2025/05/cropped-Hillhouse_Symbol_Full_RGB@4x-192x192.png",
+    "website": "https://www.hillhouseinvestment.com",
+    "r": 19,
+    "mark": "高瓴",
+    "lines": [
+      "高瓴"
+    ],
+    "x": 1071.64,
+    "y": 250.15
+  },
+  {
+    "id": "启明创投",
+    "name": "启明创投",
+    "type": "capital",
+    "about": "启明创投，股权投资机构。",
+    "url": "",
+    "logoSource": "https://www.google.com/s2/favicons?domain=www.qimingvc.com&sz=128",
+    "website": "https://www.qimingvc.com",
+    "r": 19,
+    "mark": "启明",
+    "lines": [
+      "启明创投"
+    ],
+    "x": 672.32,
+    "y": 706.2
+  },
+  {
+    "id": "君联资本",
+    "name": "君联资本",
+    "type": "capital",
+    "about": "君联资本，股权投资机构。",
+    "url": "",
+    "logoSource": "https://www.google.com/s2/favicons?domain=www.legendcapital.com.cn&sz=128",
+    "website": "https://www.legendcapital.com.cn",
+    "r": 19,
+    "mark": "君联",
+    "lines": [
+      "君联资本"
+    ],
+    "x": 164.68,
+    "y": 593.35
+  },
+  {
+    "id": "美团",
+    "name": "美团",
+    "type": "capital",
+    "about": "本节点涵盖美团与关联投资机构美团龙珠。每笔投资的出资主体见连线详情。",
+    "url": "",
+    "logoSource": "https://s3plus.meituan.net/v1/mss_e2821d7f0cfe4ac1bf9202ecf9590e67/cdn-prod/file:1040877d/favicon-mt.ico",
+    "website": "https://www.meituan.com",
+    "r": 19,
+    "mark": "美团",
+    "lines": [
+      "美团"
+    ],
+    "x": 60.68,
+    "y": 474.36
+  },
+  {
+    "id": "阿里巴巴",
+    "name": "阿里巴巴",
+    "type": "capital",
+    "about": "阿里巴巴集团，通过关联公司进行战略投资。",
+    "url": "",
+    "logoSource": "https://ali-home-data.oss-cn-hangzhou.aliyuncs.com/ecms-files/886024452/6b505419-12d6-4931-9e26-b12d0af5f3b0.png",
+    "website": "https://www.alibabagroup.com/en-US/resource-logos",
+    "r": 19,
+    "mark": "阿里",
+    "lines": [
+      "阿里巴巴"
+    ],
+    "x": 1054.27,
+    "y": 540.88
+  },
+  {
+    "id": "小米",
+    "name": "小米",
+    "type": "capital",
+    "about": "智能手机、智能硬件与汽车企业。",
+    "url": "",
+    "logoSource": "https://i02.appmifile.com/i18n/scm/favicon.png",
+    "website": "https://www.mi.com",
+    "r": 19,
+    "mark": "小米",
+    "lines": [
+      "小米"
+    ],
+    "x": 88.36,
+    "y": 519.85
+  },
+  {
+    "id": "蚂蚁集团",
+    "name": "蚂蚁集团",
+    "type": "capital",
+    "about": "数字科技集团。",
+    "url": "",
+    "logoSource": "https://gw.alipayobjects.com/mdn/rms_27e257/afts/img/A*PLZaSZnCPAwAAAAAAAAAAAAAARQnAQ",
+    "website": "https://www.antgroup.com/news-media/media-library?type=Logo",
+    "r": 19,
+    "mark": "蚂蚁",
+    "lines": [
+      "蚂蚁集团"
+    ],
+    "x": 777.43,
+    "y": 688.43
+  },
+  {
+    "id": "顺为资本",
+    "name": "顺为资本",
+    "type": "capital",
+    "about": "顺为资本（Shunwei Capital），风险投资机构。",
+    "url": "",
+    "logoSource": "https://shunwei.com/wp-content/uploads/2019/07/favicon-shunwei.png",
+    "website": "https://shunwei.com",
+    "r": 19,
+    "mark": "顺为",
+    "lines": [
+      "顺为资本"
+    ],
+    "x": 724.82,
+    "y": 699.06
+  },
+  {
+    "id": "北京人工智能产业投资基金",
+    "name": "北京市人工智能产业投资基金",
+    "type": "capital",
+    "about": "北京市设立的人工智能产业投资基金。",
+    "url": "",
+    "logoSource": "",
+    "r": 19,
+    "mark": "北京AI",
+    "lines": [
+      "北京市人工智能",
+      "产业投资基金"
+    ],
+    "x": 828.69,
+    "y": 674.37,
+    "sources": [
+      [
+        "北京市投促中心 · 基金名录",
+        "https://invest.beijing.gov.cn/english/Background/Investment/202411/P020241123457093723111.pdf#page=17"
+      ]
+    ]
+  },
+  {
+    "id": "米哈游",
+    "name": "米哈游",
+    "type": "capital",
+    "about": "游戏及互动娱乐企业。",
+    "url": "",
+    "logoSource": "https://www.google.com/s2/favicons?domain=www.mihoyo.com&sz=128",
+    "website": "https://www.mihoyo.com",
+    "r": 19,
+    "mark": "米哈",
+    "lines": [
+      "米哈游"
+    ],
+    "x": 1116.04,
+    "y": 345.59
+  },
+  {
+    "id": "红杉中国",
+    "name": "红杉中国",
+    "type": "capital",
+    "about": "红杉中国，英文品牌 HongShan。",
+    "url": "",
+    "logoSource": "https://www.hongshan.com/wp-content/uploads/sites/9/2023/11/01-%E7%BB%BF%E8%89%B2-RGB.svg",
+    "website": "https://www.hongshan.com/",
+    "r": 19,
+    "mark": "红杉",
+    "lines": [
+      "红杉中国"
+    ],
+    "x": 972.8,
+    "y": 608.7
+  },
+  {
+    "id": "云启资本",
+    "name": "云启资本",
+    "type": "capital",
+    "about": "云启资本，股权投资机构。",
+    "url": "",
+    "logoSource": "https://www.google.com/s2/favicons?domain=yunqi.vc&sz=128",
+    "website": "https://yunqi.vc",
+    "r": 19,
+    "mark": "云启",
+    "lines": [
+      "云启资本"
+    ],
+    "x": 1086.16,
+    "y": 498.58
+  },
+  {
+    "id": "明势资本",
+    "name": "明势资本",
+    "type": "capital",
+    "about": "明势资本，股权投资机构。",
+    "url": "",
+    "logoSource": "https://www.google.com/s2/favicons?domain=www.future-cap.com&sz=128",
+    "website": "https://www.future-cap.com",
+    "r": 19,
+    "mark": "明势",
+    "lines": [
+      "明势资本"
+    ],
+    "x": 1108.97,
+    "y": 450.56
+  },
+  {
+    "id": "小红书",
+    "name": "小红书",
+    "type": "capital",
+    "about": "内容社区及互联网科技企业。",
+    "url": "",
+    "logoSource": "https://www.xiaohongshu.com/favicon.ico",
+    "website": "https://www.xiaohongshu.com",
+    "r": 19,
+    "mark": "小红",
+    "lines": [
+      "小红书"
+    ],
+    "x": 1036.22,
+    "y": 210.59
+  },
+  {
+    "id": "真格基金",
+    "name": "真格基金",
+    "type": "capital",
+    "about": "真格基金，股权投资机构。",
+    "url": "",
+    "logoSource": "https://www.zhenfund.com/z_logo_zh.png",
+    "website": "https://www.zhenfund.com/zh",
+    "r": 19,
+    "mark": "真格",
+    "lines": [
+      "真格基金"
+    ],
+    "x": 903.67,
+    "y": 124.05
+  },
+  {
+    "id": "中国移动",
+    "name": "中国移动",
+    "type": "capital",
+    "about": "通信运营商，通过旗下投资平台进行产业投资。",
+    "url": "",
+    "logoSource": "https://www.chinamobileltd.com/apple-touch-icon.png",
+    "website": "https://www.chinamobileltd.com",
+    "r": 19,
+    "mark": "中国",
+    "lines": [
+      "中国移动"
+    ],
+    "x": 382.57,
+    "y": 81.57
+  },
+  {
+    "id": "CPE 源峰",
+    "name": "CPE 源峰",
+    "type": "capital",
+    "about": "CPE 源峰，前身为中信产业基金。",
+    "url": "",
+    "logoSource": "https://www.cpe-fund.com/",
+    "website": "https://www.cpe-fund.com/",
+    "r": 19,
+    "mark": "CPE",
+    "lines": [
+      "CPE 源峰"
+    ],
+    "x": 331.31,
+    "y": 95.63
+  },
+  {
+    "id": "水木资本",
+    "name": "水木资本",
+    "type": "capital",
+    "about": "水木资本（Tsing Ventures）是早期股权投资机构。",
+    "url": "",
+    "logoSource": "https://vc.pedaily.cn/vc/595747.html",
+    "r": 19,
+    "mark": "水木",
+    "lines": [
+      "水木资本"
+    ],
+    "x": 950.55,
+    "y": 147.86,
+    "alias": "Tsing Ventures 清控水木"
+  },
+  {
+    "id": "pragmatik",
+    "name": "语用科技",
+    "type": "lab",
+    "rank": 1,
+    "value": 50.0,
+    "valueLabel": "50 亿美元（媒体报道）",
+    "track": "基座模型与 Agent",
+    "about": "林俊旸创办的 Agent 研究公司，研究数字环境中的知识工作与面向物理环境的智能体。",
+    "sourceName": "TechNode 引述彭博",
+    "url": "https://technode.com/2026/11/20/ex-qwen-chiefs-pragmatik-labs-raises-funding-at-5-billion-valuation/",
+    "valuationDate": "2026-11",
+    "valuationNote": "",
+    "sources": [
+      [
+        "官网",
+        "https://pragmatik.com"
+      ],
+      [
+        "X @pragmatik_labs",
+        "https://x.com/pragmatik_labs"
+      ],
+      [
+        "凤凰网：50 亿美元估值",
+        "https://tech.ifeng.com/c/8yD8NZ195L6"
+      ],
+      [
+        "36 氪：官宣报道",
+        "https://www.36kr.com/p/3935688781855872"
+      ]
+    ],
+    "logoSource": "https://pragmatik.com/assets/pragmatik-symbol-black.svg",
+    "website": "https://pragmatik.com",
+    "en": "Pragmatik Labs",
+    "city": "上海",
+    "founders": "林俊旸",
+    "outside": [
+      {
+        "source": "上海未来产业基金",
+        "target": "pragmatik",
+        "detail": "参加天使轮，创始人于 2026 年 8 月对外披露。",
+        "sourceName": "中国日报",
+        "url": "https://www.chinadaily.com.cn/a/202608/13/WS6a7d2c44a31073853ec531d4.html",
+        "status": "reported"
+      },
+      {
+        "source": "华业天成",
+        "target": "pragmatik",
+        "detail": "媒体报道于 2026 年 11 月新进入，本轮共融数千万美元。",
+        "sourceName": "TechNode 引述彭博",
+        "url": "https://technode.com/2026/11/20/ex-qwen-chiefs-pragmatik-labs-raises-funding-at-5-billion-valuation/",
+        "status": "reported"
+      },
+      {
+        "source": "鼎晖",
+        "target": "pragmatik",
+        "detail": "媒体报道于 2026 年 11 月新进入，本轮共融数千万美元。",
+        "sourceName": "TechNode 引述彭博",
+        "url": "https://technode.com/2026/11/20/ex-qwen-chiefs-pragmatik-labs-raises-funding-at-5-billion-valuation/",
+        "status": "reported"
+      }
+    ],
+    "r": 45.56,
+    "mark": "语用",
+    "lines": [
+      "语用科技"
+    ],
+    "x": 462,
+    "y": 375
+  },
+  {
+    "id": "unipat",
+    "name": "UniPat AI",
+    "type": "lab",
+    "rank": 2,
+    "value": 25.0,
+    "valueLabel": "25 亿美元（投前，媒体报道）",
+    "track": "数据与评测",
+    "about": "为模型训练提供数据、强化学习环境与评测基准，公开项目包括视觉能力评测 BabyVision。",
+    "sourceName": "投中网，2026-11-06",
+    "url": "https://m.chinaventure.com.cn/news/80-20261106-393945.html",
+    "valuationDate": "2026-11",
+    "valuationNote": "投中网 11 月称融资完成，25 亿美元为投前。此前 9 月报道时交易仍在谈判。",
+    "sources": [
+      [
+        "官网",
+        "https://unipat.ai/"
+      ],
+      [
+        "GitHub",
+        "https://github.com/UniPat-AI"
+      ],
+      [
+        "BabyVision 论文",
+        "https://arxiv.org/abs/2601.06521"
+      ],
+      [
+        "投中网：一年估值 160 亿",
+        "https://m.chinaventure.com.cn/news/80-20261106-393945.html"
+      ],
+      [
+        "虎嗅：阿里领投报道",
+        "https://www.huxiu.com/article/4890186.html"
+      ],
+      [
+        "虎嗅 / 投资界：最火离职名单",
+        "https://m.huxiu.com/article/4900500.html"
+      ],
+      [
+        "彭博系报道（TechWeb 转载）",
+        "https://baijiahao.baidu.com/s?id=1875955903966999703"
+      ],
+      [
+        "李宽创办 Unipat（含工商未变更）",
+        "https://baijiahao.baidu.com/s?id=1879010196698775980"
+      ]
+    ],
+    "logoSource": "https://unipat.ai/static/favicon/favicon-192.png",
+    "website": "https://unipat.ai",
+    "en": "UniPat AI",
+    "city": "北京",
+    "founders": "李宽、尹汇锋",
+    "outside": [
+      {
+        "source": "锦秋基金",
+        "target": "unipat",
+        "detail": "投中网将该机构列为本轮融资前的股东。",
+        "sourceName": "投中网，2026-11-06",
+        "url": "https://m.chinaventure.com.cn/news/80-20261106-393945.html",
+        "status": "reported"
+      }
+    ],
+    "r": 33.56,
+    "mark": "Un",
+    "lines": [
+      "UniPat AI"
+    ],
+    "x": 594,
+    "y": 375
+  },
+  {
+    "id": "naive",
+    "name": "Naive AI",
+    "type": "lab",
+    "rank": 3,
+    "value": 14.2,
+    "valueLabel": "14.2 亿美元（投后，媒体报道）",
+    "track": "基座模型与 Agent",
+    "about": "研究由 AI 参与模型架构、训练实验与系统优化的研发流程，已公开基础模型 Naive-N0.5-Flash。",
+    "sourceName": "The Information，2026-09",
+    "url": "https://www.theinformation.com/articles/tsinghua-professors-stealth-llm-startup-hits-1-4-billion-valuation",
+    "valuationDate": "2026-09",
+    "valuationNote": "",
+    "sources": [
+      [
+        "官网",
+        "https://naive.ai"
+      ],
+      [
+        "Hugging Face 模型卡",
+        "https://huggingface.co/NaiveAI/Naive-N0.5-Flash"
+      ],
+      [
+        "技术报告",
+        "https://naive.ai/en/research/"
+      ],
+      [
+        "北京市经信局",
+        "https://jxj.beijing.gov.cn/ztzl/ywzt/hbjh/hbdt/hbdt/202611/t20261112_4943468.html"
+      ],
+      [
+        "The Information 融资报道",
+        "https://www.theinformation.com/articles/tsinghua-professors-stealth-llm-startup-hits-1-4-billion-valuation"
+      ],
+      [
+        "网易：团队拆解",
+        "https://www.163.com/dy/article/L812TOBV0511AIJL.html"
+      ]
+    ],
+    "logoSource": "https://naive.ai/assets/brand/icon.png",
+    "website": "https://naive.ai",
+    "en": "Naive AI · 智衍慧生",
+    "city": "北京",
+    "founders": "代季峰",
+    "outside": [
+      {
+        "source": "广发证券",
+        "target": "naive",
+        "detail": "投资界披露参与Pre-A+ 轮（整轮1.2亿美元）。广发证券通过广发乾和参与。",
+        "sourceName": "雷锋网",
+        "url": "https://www.leiphone.com/category/industrynews/f0nfLFiAdLXtig24.html",
+        "status": "reported",
+        "sources": [
+          [
+            "投资界 · Naive AI Pre-A+ 轮融资记录",
+            "https://vc.pedaily.cn/invest/428598.html"
+          ]
+        ]
+      },
+      {
+        "source": "国汽投资",
+        "target": "naive",
+        "detail": "投资界披露参与Pre-A 轮（整轮1.8亿美元）、Pre-A+ 轮（整轮1.2亿美元）。",
+        "sourceName": "雷锋网",
+        "url": "https://www.leiphone.com/category/industrynews/f0nfLFiAdLXtig24.html",
+        "status": "reported",
+        "sources": [
+          [
+            "投资界 · Naive AI Pre-A 轮融资记录",
+            "https://vc.pedaily.cn/invest/427807.html"
+          ],
+          [
+            "投资界 · Naive AI Pre-A+ 轮融资记录",
+            "https://vc.pedaily.cn/invest/428598.html"
+          ]
+        ]
+      },
+      {
+        "source": "元禾璞华",
+        "target": "naive",
+        "detail": "投资界披露参与Pre-A 轮（整轮1.8亿美元）。",
+        "sourceName": "雷锋网",
+        "url": "https://www.leiphone.com/category/industrynews/f0nfLFiAdLXtig24.html",
+        "status": "reported",
+        "sources": [
+          [
+            "投资界 · Naive AI Pre-A 轮融资记录",
+            "https://vc.pedaily.cn/invest/427807.html"
+          ]
+        ]
+      },
+      {
+        "source": "万物资本",
+        "target": "naive",
+        "detail": "投资界将其列为2026年6月天使轮参与方。该轮合计1亿美元。",
+        "sourceName": "投资界 · Naive AI 天使轮融资记录",
+        "url": "https://vc.pedaily.cn/invest/428303.html",
+        "sources": [
+          [
+            "投资界 · Naive AI 天使轮融资记录",
+            "https://vc.pedaily.cn/invest/428303.html"
+          ]
+        ]
+      },
+      {
+        "source": "无限基金",
+        "target": "naive",
+        "detail": "2026年6月天使轮名单列有无限基金 SEE Fund，7月 Pre-A 轮名单另列其管理公司天津华控电科。两轮整轮金额分别为1亿、1.8亿美元。",
+        "sourceName": "投资界 · Naive AI 天使轮融资记录",
+        "url": "https://vc.pedaily.cn/invest/428303.html",
+        "sources": [
+          [
+            "投资界 · Naive AI 天使轮融资记录",
+            "https://vc.pedaily.cn/invest/428303.html"
+          ],
+          [
+            "投资界 · Naive AI Pre-A 轮融资记录",
+            "https://vc.pedaily.cn/invest/427807.html"
+          ],
+          [
+            "天津生态城政务 · 华控电科发布无限基金",
+            "https://www.eco-city.gov.cn/cybd/43185.jhtml"
+          ]
+        ]
+      },
+      {
+        "source": "星睿资本",
+        "target": "naive",
+        "detail": "投资界将其列为2026年9月 Pre-A+ 轮参与方，全轮1.2亿美元。",
+        "sourceName": "投资界 · Naive AI Pre-A+ 轮融资记录",
+        "url": "https://vc.pedaily.cn/invest/428598.html",
+        "sources": [
+          [
+            "投资界 · Naive AI Pre-A+ 轮融资记录",
+            "https://vc.pedaily.cn/invest/428598.html"
+          ]
+        ]
+      }
+    ],
+    "r": 26.75,
+    "mark": "Na",
+    "lines": [
+      "Naive AI"
+    ],
+    "x": 707,
+    "y": 375
+  },
+  {
+    "id": "kunlunxing",
+    "name": "昆仑行",
+    "type": "lab",
+    "rank": 4,
+    "value": 10.0,
+    "valueLabel": "超 10 亿美元（媒体报道）",
+    "track": "具身智能",
+    "about": "研发具身智能基础模型和机器人，探索模型对物理世界的理解与行动能力。",
+    "sourceName": "36氪",
+    "url": "https://eu.36kr.com/zh/p/3865188719121668",
+    "valuationDate": "2026-08",
+    "valuationNote": "",
+    "sources": [
+      [
+        "IT 桔子：7 个月新成立 23 家世界模型公司",
+        "https://news.qq.com/rain/a/20260803A09E9W00"
+      ]
+    ],
+    "logoSource": "https://www.sina.cn/news/detail/5316296575025520.html",
+    "website": "",
+    "en": "Kunlunxing",
+    "city": "北京",
+    "founders": "任庚、郎咸朋",
+    "outside": [
+      {
+        "source": "钟鼎资本",
+        "target": "kunlunxing",
+        "detail": "36氪将该机构列为早期投资方，三轮合计数十亿元人民币。",
+        "sourceName": "36氪",
+        "url": "https://eu.36kr.com/zh/p/3865188719121668",
+        "status": "reported"
+      },
+      {
+        "source": "华业天成",
+        "target": "kunlunxing",
+        "detail": "36氪将该机构列为早期投资方，三轮合计数十亿元人民币。",
+        "sourceName": "36氪",
+        "url": "https://eu.36kr.com/zh/p/3865188719121668",
+        "status": "reported"
+      },
+      {
+        "source": "创新工场",
+        "target": "kunlunxing",
+        "detail": "36氪将该机构列为早期投资方，三轮合计数十亿元人民币。",
+        "sourceName": "36氪",
+        "url": "https://eu.36kr.com/zh/p/3865188719121668",
+        "status": "reported"
+      },
+      {
+        "source": "心资本",
+        "target": "kunlunxing",
+        "detail": "36氪将该机构列为早期投资方，三轮合计数十亿元人民币。",
+        "sourceName": "36氪",
+        "url": "https://eu.36kr.com/zh/p/3865188719121668",
+        "status": "reported"
+      },
+      {
+        "source": "建发",
+        "target": "kunlunxing",
+        "detail": "36氪将该机构列为早期投资方，三轮合计数十亿元人民币。",
+        "sourceName": "36氪",
+        "url": "https://eu.36kr.com/zh/p/3865188719121668",
+        "status": "reported"
+      }
+    ],
+    "r": 23.58,
+    "mark": "昆仑",
+    "lines": [
+      "昆仑行"
+    ],
+    "x": 685.63,
+    "y": 485.66
+  },
+  {
+    "id": "physis",
+    "name": "逆矩阵科技",
+    "type": "lab",
+    "rank": 5,
+    "value": 7.4,
+    "valueLabel": "超 7.4 亿美元（拟融资报价）",
+    "track": "世界模型",
+    "about": "研发可以预测物理世界演化的基础模型，并研究如何以模型的预测指导行动。",
+    "sourceName": "虎嗅",
+    "url": "https://m.huxiu.com/article/4871588.html",
+    "valuationDate": "2026-07",
+    "valuationNote": "虎嗅报道的拟融资估值超过人民币 50 亿元，图中采用榜单折算下限。",
+    "sources": [
+      [
+        "虎嗅：估值报道",
+        "https://www.huxiu.com/article/4871588.html"
+      ],
+      [
+        "36 氪：融资报道",
+        "https://www.36kr.com/p/3826129009234824"
+      ],
+      [
+        "IT 桔子盘点",
+        "https://news.qq.com/rain/a/20260803A09E9W00"
+      ]
+    ],
+    "logoSource": "https://physis.inc/assets/logo-brand.png",
+    "website": "https://physis.inc",
+    "en": "Physis",
+    "city": "北京",
+    "founders": "陈博远、吉嘉铭",
+    "outside": [
+      {
+        "source": "燕缘创投",
+        "target": "physis",
+        "detail": "作为老股东追加种子++轮投资，2026 年 6 月披露，整轮超 1 亿美元。",
+        "sourceName": "证券时报",
+        "url": "https://www.stcn.com/article/detail/3967385.html",
+        "status": "reported"
+      },
+      {
+        "source": "贝塔斯曼亚洲投资基金",
+        "target": "physis",
+        "detail": "参与种子++轮，整轮融资超 1 亿美元。",
+        "sourceName": "证券时报",
+        "url": "https://www.stcn.com/article/detail/3967385.html",
+        "status": "reported"
+      },
+      {
+        "source": "钟鼎资本",
+        "target": "physis",
+        "detail": "参与种子++轮，整轮融资超 1 亿美元。",
+        "sourceName": "证券时报",
+        "url": "https://www.stcn.com/article/detail/3967385.html",
+        "status": "reported"
+      }
+    ],
+    "r": 21.38,
+    "mark": "逆矩",
+    "lines": [
+      "逆矩阵科技"
+    ],
+    "x": 801.18,
+    "y": 405.91
+  },
+  {
+    "id": "tensorworld",
+    "name": "物原科技",
+    "type": "lab",
+    "rank": 6,
+    "value": 6.0,
+    "valueLabel": "约 6 亿美元（媒体报道）",
+    "track": "世界模型",
+    "about": "研发物理世界模型，已发布动作条件模拟器 TensorOrbit，用于模拟机器人操作。",
+    "sourceName": "量子位",
+    "url": "https://i.ifeng.com/c/8xH1rVO53Go",
+    "valuationDate": "2026-11",
+    "valuationNote": "",
+    "sources": [
+      [
+        "投中网：成立一个月融资过亿美元",
+        "https://m.chinaventure.com.cn/news/114-20261110-393983.html"
+      ],
+      [
+        "凤凰网 / 量子位：3 个月估值 40 亿",
+        "https://i.ifeng.com/c/8xH1rVO53Go"
+      ],
+      [
+        "量子位：GeoPT 一作入局物理世界模型",
+        "https://www.qbitai.com/2026/10/503880.html"
+      ]
+    ],
+    "logoSource": "https://www.google.com/s2/favicons?domain=www.tensorworld.com&sz=128",
+    "website": "https://www.tensorworld.com",
+    "en": "TensorWorld",
+    "city": "北京",
+    "founders": "吴海旭",
+    "outside": [
+      {
+        "source": "鼎晖",
+        "target": "tensorworld",
+        "detail": "参与天使轮。",
+        "sourceName": "东方财富，2026-11-10",
+        "url": "https://finance.eastmoney.com/a/202611103927259894.html",
+        "status": "reported"
+      },
+      {
+        "source": "和玉资本",
+        "target": "tensorworld",
+        "detail": "联合领投天使+轮。",
+        "sourceName": "东方财富，2026-11-10",
+        "url": "https://finance.eastmoney.com/a/202611103927259894.html",
+        "status": "reported"
+      },
+      {
+        "source": "蔚来资本",
+        "target": "tensorworld",
+        "detail": "参与天使+轮。",
+        "sourceName": "东方财富，2026-11-10",
+        "url": "https://finance.eastmoney.com/a/202611103927259894.html",
+        "status": "reported"
+      },
+      {
+        "source": "景和资本",
+        "target": "tensorworld",
+        "detail": "参与天使+轮。",
+        "sourceName": "东方财富，2026-11-10",
+        "url": "https://finance.eastmoney.com/a/202611103927259894.html",
+        "status": "reported"
+      }
+    ],
+    "r": 20.1,
+    "mark": "物原",
+    "lines": [
+      "物原科技"
+    ],
+    "x": 490.54,
+    "y": 489.6
+  },
+  {
+    "id": "winverse",
+    "name": "Winverse AI",
+    "type": "lab",
+    "rank": 7,
+    "value": 4.0,
+    "valueLabel": "约 4 亿美元（拟投后估值）",
+    "track": "具身智能",
+    "about": "由胡瀚创办，研究机器人与具身智能。",
+    "sourceName": "财新引述彭博",
+    "url": "https://companies.caixin.com/m/2026-10-13/102492693.html",
+    "valuationDate": "2026-10",
+    "valuationNote": "媒体报道的交易预期，截至快照日尚待交割确认。",
+    "sources": [
+      [
+        "虎嗅：Winverse 报道",
+        "https://www.huxiu.com/article/4898055.html"
+      ],
+      [
+        "虎嗅 / 投资界：最火离职名单",
+        "https://m.huxiu.com/article/4900500.html"
+      ],
+      [
+        "新浪财经：DeepSeek 领投 Winverse AI",
+        "https://cj.sina.cn/articles/view/1887344341/707e96d504001wn9u"
+      ],
+      [
+        "财新：DeepSeek 拟领投 Winverse AI",
+        "https://companies.caixin.com/m/2026-10-13/102492693.html"
+      ]
+    ],
+    "en": "Winverse AI",
+    "city": "杭州",
+    "founders": "胡瀚",
+    "outside": [],
+    "r": 18.11,
+    "mark": "W",
+    "lines": [
+      "Winverse AI"
+    ],
+    "x": 398.63,
+    "y": 317.53
+  },
+  {
+    "id": "lanzhitan",
+    "name": "彼方无隅",
+    "type": "lab",
+    "rank": 8,
+    "value": 2.0,
+    "valueLabel": "2 亿美元（投后，媒体报道）",
+    "track": "世界模型",
+    "about": "让 AI 像读文字一样“读视频”，从海量视频里学会世界怎么运转。",
+    "sourceName": "虎嗅",
+    "url": "https://www.huxiu.com/article/4895908.html",
+    "valuationDate": "2026-10",
+    "valuationNote": "",
+    "sources": [
+      [
+        "虎嗅：蓝之炭报道",
+        "https://www.huxiu.com/article/4895908.html"
+      ]
+    ],
+    "en": "Bifang Wuyu · 原名蓝之炭",
+    "city": "北京",
+    "founders": "田柯宇",
+    "outside": [],
+    "r": 15.87,
+    "mark": "彼方",
+    "lines": [
+      "彼方无隅"
+    ],
+    "x": 571.03,
+    "y": 271.09
+  },
+  {
+    "id": "pokebot",
+    "name": "破壳机器人",
+    "type": "lab",
+    "rank": 9,
+    "value": 1.5,
+    "valueLabel": "类别门槛为 10 亿元人民币，折合约 1.5 亿美元",
+    "track": "具身智能",
+    "about": "不走主流路线，用“看视频学动作”的模型来教机器人干活。",
+    "sourceName": "IT桔子“千里马”分类",
+    "url": "https://news.qq.com/rain/a/20260803A09E9W00",
+    "valuationDate": "2026-08",
+    "valuationNote": "IT 桔子“千里马”类别的门槛为人民币 10 亿元。按榜单汇率折合约 1.49 亿美元，圆大小仅代表门槛。",
+    "sources": [
+      [
+        "IT 桔子盘点",
+        "https://news.qq.com/rain/a/20260803A09E9W00"
+      ]
+    ],
+    "logoSource": "https://pokebot.com/favicon.svg?v=3",
+    "website": "https://pokebot.com",
+    "en": "PokeBot",
+    "city": "北京",
+    "founders": "许华哲",
+    "outside": [
+      {
+        "source": "弘晖基金",
+        "target": "pokebot",
+        "detail": "跟投天使轮及 Pre-A 轮，共两轮具名记录。天使轮总额数千万美元，Pre-A 轮总额为亿美元级。",
+        "sourceName": "钛媒体，新浪财经转载",
+        "url": "https://finance.sina.com.cn/stock/t/2026-08-05/doc-inimfwqr1419954.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "东方嘉富",
+        "target": "pokebot",
+        "detail": "跟投天使轮及 Pre-A 轮，共两轮具名记录。天使轮总额数千万美元，Pre-A 轮总额为亿美元级。",
+        "sourceName": "钛媒体，新浪财经转载",
+        "url": "https://finance.sina.com.cn/stock/t/2026-08-05/doc-inimfwqr1419954.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "英诺基金",
+        "target": "pokebot",
+        "detail": "跟投天使轮及 Pre-A 轮，共两轮具名记录。天使轮总额数千万美元，Pre-A 轮总额为亿美元级。",
+        "sourceName": "钛媒体，新浪财经转载",
+        "url": "https://finance.sina.com.cn/stock/t/2026-08-05/doc-inimfwqr1419954.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "星海图",
+        "target": "pokebot",
+        "detail": "参与 2026 年 4 月披露的天使轮，整轮数千万美元。",
+        "sourceName": "钛媒体，新浪财经转载",
+        "url": "https://finance.sina.com.cn/stock/t/2026-08-05/doc-inimfwqr1419954.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "BV 百度风投",
+        "target": "pokebot",
+        "detail": "参与 2026 年 4 月披露的天使轮，整轮数千万美元。",
+        "sourceName": "钛媒体，新浪财经转载",
+        "url": "https://finance.sina.com.cn/stock/t/2026-08-05/doc-inimfwqr1419954.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "水木清华校友种子基金",
+        "target": "pokebot",
+        "detail": "参与 2026 年 4 月披露的天使轮，整轮数千万美元。",
+        "sourceName": "钛媒体，新浪财经转载",
+        "url": "https://finance.sina.com.cn/stock/t/2026-08-05/doc-inimfwqr1419954.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "钟鼎资本",
+        "target": "pokebot",
+        "detail": "参与 2026 年 8 月披露的亿美元级 Pre-A 轮。",
+        "sourceName": "钛媒体，新浪财经转载",
+        "url": "https://finance.sina.com.cn/stock/t/2026-08-05/doc-inimfwqr1419954.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "九坤创投",
+        "target": "pokebot",
+        "detail": "参与 2026 年 8 月披露的亿美元级 Pre-A 轮。",
+        "sourceName": "钛媒体，新浪财经转载",
+        "url": "https://finance.sina.com.cn/stock/t/2026-08-05/doc-inimfwqr1419954.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "钧山资本",
+        "target": "pokebot",
+        "detail": "参与 2026 年 8 月披露的亿美元级 Pre-A 轮。",
+        "sourceName": "钛媒体，新浪财经转载",
+        "url": "https://finance.sina.com.cn/stock/t/2026-08-05/doc-inimfwqr1419954.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "无限基金",
+        "target": "pokebot",
+        "detail": "参与 2026 年 8 月披露的亿美元级 Pre-A 轮。",
+        "sourceName": "钛媒体，新浪财经转载",
+        "url": "https://finance.sina.com.cn/stock/t/2026-08-05/doc-inimfwqr1419954.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "猎聘投资",
+        "target": "pokebot",
+        "detail": "参与 2026 年 8 月披露的亿美元级 Pre-A 轮。",
+        "sourceName": "钛媒体，新浪财经转载",
+        "url": "https://finance.sina.com.cn/stock/t/2026-08-05/doc-inimfwqr1419954.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "元诺资本",
+        "target": "pokebot",
+        "detail": "参与 2026 年 8 月披露的亿美元级 Pre-A 轮。",
+        "sourceName": "钛媒体，新浪财经转载",
+        "url": "https://finance.sina.com.cn/stock/t/2026-08-05/doc-inimfwqr1419954.shtml",
+        "status": "reported"
+      }
+    ],
+    "r": 15.26,
+    "mark": "破壳",
+    "lines": [
+      "破壳机器人"
+    ],
+    "x": 362.81,
+    "y": 414.78
+  },
+  {
+    "id": "zhengxing",
+    "name": "正行创新",
+    "type": "lab",
+    "rank": 10,
+    "value": 1.5,
+    "valueLabel": "类别门槛为 10 亿元人民币，折合约 1.5 亿美元",
+    "track": "具身智能",
+    "about": "同时做机器人的“大脑”和身体，让机器人在便利店上货理货、在工厂干活。",
+    "sourceName": "IT桔子“千里马”分类",
+    "url": "https://news.qq.com/rain/a/20260803A09E9W00",
+    "valuationDate": "2026-08",
+    "valuationNote": "IT 桔子“千里马”类别的门槛为人民币 10 亿元。按榜单汇率折合约 1.49 亿美元，圆大小仅代表门槛。",
+    "sources": [
+      [
+        "IT 桔子盘点",
+        "https://news.qq.com/rain/a/20260803A09E9W00"
+      ],
+      [
+        "百度百科：正行创新",
+        "https://baike.baidu.com/item/正行创新/68088588"
+      ],
+      [
+        "上观新闻：零售方案发布",
+        "https://www.shobserver.com/news/detail?id=1190863"
+      ],
+      [
+        "晚点 LatePost：对话姚颂",
+        "https://baijiahao.baidu.com/s?id=1871560375402287838"
+      ]
+    ],
+    "logoSource": "https://striding.ai/favicon.ico",
+    "website": "https://striding.ai",
+    "en": "Zhengxing",
+    "city": "北京",
+    "founders": "姚颂、于超",
+    "outside": [
+      {
+        "source": "华勤技术",
+        "target": "zhengxing",
+        "detail": "参与 2026 年 6 月披露的天使系列融资，合计近 1 亿美元。",
+        "sourceName": "界面新闻，东方财富转载",
+        "url": "https://finance.eastmoney.com/a/202606233779251574.html",
+        "status": "reported"
+      }
+    ],
+    "r": 15.26,
+    "mark": "正行",
+    "lines": [
+      "正行创新"
+    ],
+    "x": 750.18,
+    "y": 310.42
+  },
+  {
+    "id": "liqing",
+    "name": "厘清智能",
+    "type": "lab",
+    "rank": 12,
+    "value": 1.5,
+    "valueLabel": "类别门槛为 10 亿元人民币，折合约 1.5 亿美元",
+    "track": "具身智能",
+    "about": "建设物理智能基础设施，研发数据采集、仿真和世界模型，用于机器人的训练与评测。",
+    "sourceName": "IT桔子“千里马”分类",
+    "url": "https://news.qq.com/rain/a/20260803A09E9W00",
+    "valuationDate": "2026-08",
+    "valuationNote": "IT 桔子“千里马”类别的门槛为人民币 10 亿元。按榜单汇率折合约 1.49 亿美元，圆大小仅代表门槛。",
+    "sources": [
+      [
+        "IT 桔子盘点",
+        "https://news.qq.com/rain/a/20260803A09E9W00"
+      ]
+    ],
+    "logoSource": "https://www.google.com/s2/favicons?domain=www.litchibot.com&sz=128",
+    "website": "https://www.litchibot.com",
+    "en": "Liqing",
+    "city": "北京",
+    "founders": "李一鸣",
+    "outside": [
+      {
+        "source": "无限基金",
+        "target": "liqing",
+        "detail": "参与 2026 年 6 月披露的种子阶段融资，融资规模数亿元人民币。",
+        "sourceName": "投资界，2026-06-30",
+        "url": "https://news.pedaily.cn/202606/565697.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "智元机器人",
+        "target": "liqing",
+        "detail": "参与 2026 年 6 月披露的种子阶段融资，融资规模数亿元人民币。",
+        "sourceName": "投资界，2026-06-30",
+        "url": "https://news.pedaily.cn/202606/565697.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "灵心巧手",
+        "target": "liqing",
+        "detail": "参与 2026 年 6 月披露的种子阶段融资，融资规模数亿元人民币。",
+        "sourceName": "投资界，2026-06-30",
+        "url": "https://news.pedaily.cn/202606/565697.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "世纪金源",
+        "target": "liqing",
+        "detail": "早期股东，继续参与 2026 年 10 月披露的天使系列融资，该系列合计数亿元人民币。",
+        "sourceName": "全天候科技，2026-10-09",
+        "url": "https://news.qq.com/rain/a/20261009A06C6400",
+        "status": "reported"
+      },
+      {
+        "source": "峰瑞资本",
+        "target": "liqing",
+        "detail": "早期股东，继续参与 2026 年 10 月披露的天使系列融资，该系列合计数亿元人民币。",
+        "sourceName": "全天候科技，2026-10-09",
+        "url": "https://news.qq.com/rain/a/20261009A06C6400",
+        "status": "reported"
+      },
+      {
+        "source": "水木清华校友种子基金",
+        "target": "liqing",
+        "detail": "早期股东，继续参与 2026 年 10 月披露的天使系列融资，该系列合计数亿元人民币。",
+        "sourceName": "全天候科技，2026-10-09",
+        "url": "https://news.qq.com/rain/a/20261009A06C6400",
+        "status": "reported"
+      },
+      {
+        "source": "CMC 资本",
+        "target": "liqing",
+        "detail": "列入 2026 年 10 月披露的天使及天使+轮投资方名单，两轮合计数亿元人民币。",
+        "sourceName": "全天候科技，2026-10-09",
+        "url": "https://news.qq.com/rain/a/20261009A06C6400",
+        "status": "reported"
+      },
+      {
+        "source": "国汽投资",
+        "target": "liqing",
+        "detail": "列入 2026 年 10 月披露的天使及天使+轮投资方名单，两轮合计数亿元人民币。",
+        "sourceName": "全天候科技，2026-10-09",
+        "url": "https://news.qq.com/rain/a/20261009A06C6400",
+        "status": "reported"
+      },
+      {
+        "source": "上海人工智能产业投资基金",
+        "target": "liqing",
+        "detail": "列入 2026 年 10 月披露的天使及天使+轮投资方名单，两轮合计数亿元人民币。",
+        "sourceName": "全天候科技，2026-10-09",
+        "url": "https://news.qq.com/rain/a/20261009A06C6400",
+        "status": "reported"
+      },
+      {
+        "source": "上海未来产业基金",
+        "target": "liqing",
+        "detail": "投中网在2026年10月的天使及天使+轮报道中将该机构列入跟投名单。",
+        "sourceName": "投中网 · 厘清智能完成天使系列融资",
+        "url": "https://www.chinaventure.com.cn/news/114-20261008-393524.html",
+        "sources": [
+          [
+            "投中网 · 厘清智能完成天使系列融资",
+            "https://www.chinaventure.com.cn/news/114-20261008-393524.html"
+          ]
+        ]
+      },
+      {
+        "source": "德石投资",
+        "target": "liqing",
+        "detail": "投中网在2026年10月的天使及天使+轮报道中将该机构列入跟投名单。",
+        "sourceName": "投中网 · 厘清智能完成天使系列融资",
+        "url": "https://www.chinaventure.com.cn/news/114-20261008-393524.html",
+        "sources": [
+          [
+            "投中网 · 厘清智能完成天使系列融资",
+            "https://www.chinaventure.com.cn/news/114-20261008-393524.html"
+          ]
+        ]
+      },
+      {
+        "source": "澄凯基金",
+        "target": "liqing",
+        "detail": "投中网在2026年10月的天使及天使+轮报道中将该机构列入跟投名单。",
+        "sourceName": "投中网 · 厘清智能完成天使系列融资",
+        "url": "https://www.chinaventure.com.cn/news/114-20261008-393524.html",
+        "sources": [
+          [
+            "投中网 · 厘清智能完成天使系列融资",
+            "https://www.chinaventure.com.cn/news/114-20261008-393524.html"
+          ]
+        ]
+      }
+    ],
+    "r": 15.26,
+    "mark": "厘清",
+    "lines": [
+      "厘清智能"
+    ],
+    "x": 459.35,
+    "y": 554.38
+  },
+  {
+    "id": "deta",
+    "name": "德塔智能",
+    "type": "lab",
+    "rank": 13,
+    "value": 1.5,
+    "valueLabel": "类别门槛为 10 亿元人民币，折合约 1.5 亿美元",
+    "track": "具身智能",
+    "about": "给人形机器人做基础模型，并配一个 3D 虚拟世界让机器人在里面练习。",
+    "sourceName": "IT桔子“千里马”分类",
+    "url": "https://news.qq.com/rain/a/20260803A09E9W00",
+    "valuationDate": "2026-08",
+    "valuationNote": "IT 桔子“千里马”类别的门槛为人民币 10 亿元。按榜单汇率折合约 1.49 亿美元，圆大小仅代表门槛。",
+    "sources": [
+      [
+        "IT 桔子盘点",
+        "https://news.qq.com/rain/a/20260803A09E9W00"
+      ]
+    ],
+    "logoSource": "https://www.google.com/s2/favicons?domain=deltai.com&sz=128",
+    "website": "https://deltai.com",
+    "en": "Deta",
+    "city": "北京",
+    "founders": "马晓健、刘航欣、黄思远",
+    "outside": [
+      {
+        "source": "智元机器人",
+        "target": "deta",
+        "detail": "列入 2026 年 4 月披露的早期投资方名单，彼时公司三轮融资合计超亿元人民币。",
+        "sourceName": "机器之心",
+        "url": "https://news.qq.com/rain/a/20260415A02T5K00",
+        "status": "reported"
+      },
+      {
+        "source": "乐聚机器人",
+        "target": "deta",
+        "detail": "列入 2026 年 4 月披露的早期投资方名单，彼时公司三轮融资合计超亿元人民币。",
+        "sourceName": "机器之心",
+        "url": "https://news.qq.com/rain/a/20260415A02T5K00",
+        "status": "reported"
+      },
+      {
+        "source": "星海图",
+        "target": "deta",
+        "detail": "列入 2026 年 4 月披露的早期投资方名单，彼时公司三轮融资合计超亿元人民币。",
+        "sourceName": "机器之心",
+        "url": "https://news.qq.com/rain/a/20260415A02T5K00",
+        "status": "reported"
+      },
+      {
+        "source": "华映资本",
+        "target": "deta",
+        "detail": "列入 2026 年上半年天使系列融资的投资方名单。",
+        "sourceName": "IT 桔子",
+        "url": "https://news.qq.com/rain/a/20260803A09E9W00",
+        "status": "reported"
+      },
+      {
+        "source": "梅花创投",
+        "target": "deta",
+        "detail": "列入 2026 年上半年天使系列融资的投资方名单。",
+        "sourceName": "IT 桔子",
+        "url": "https://news.qq.com/rain/a/20260803A09E9W00",
+        "status": "reported"
+      },
+      {
+        "source": "海望资本",
+        "target": "deta",
+        "detail": "列入 2026 年上半年天使系列融资的投资方名单。",
+        "sourceName": "IT 桔子",
+        "url": "https://news.qq.com/rain/a/20260803A09E9W00",
+        "status": "reported"
+      },
+      {
+        "source": "元禾控股",
+        "target": "deta",
+        "detail": "列入 2026 年上半年天使系列融资的投资方名单。",
+        "sourceName": "IT 桔子",
+        "url": "https://news.qq.com/rain/a/20260803A09E9W00",
+        "status": "reported"
+      },
+      {
+        "source": "华盖资本",
+        "target": "deta",
+        "detail": "列入 2026 年上半年天使系列融资的投资方名单。",
+        "sourceName": "IT 桔子",
+        "url": "https://news.qq.com/rain/a/20260803A09E9W00",
+        "status": "reported"
+      },
+      {
+        "source": "交源资产",
+        "target": "deta",
+        "detail": "2026年6月披露，作为半导体产业方参与天使+轮。",
+        "sourceName": "北京市科委、中关村管委会 · 德塔智能再获融资",
+        "url": "https://kw.beijing.gov.cn/xwdt/kcyx/xwdtyqqy/202606/t20260630_4738738.html",
+        "sources": [
+          [
+            "北京市科委、中关村管委会 · 德塔智能再获融资",
+            "https://kw.beijing.gov.cn/xwdt/kcyx/xwdtyqqy/202606/t20260630_4738738.html"
+          ]
+        ]
+      }
+    ],
+    "r": 15.26,
+    "mark": "德塔",
+    "lines": [
+      "德塔智能"
+    ],
+    "x": 878.2,
+    "y": 364.74
+  },
+  {
+    "id": "tokenrhythm",
+    "name": "基元律动",
+    "type": "lab",
+    "rank": 14,
+    "value": 1.0,
+    "valueLabel": "1 亿美元（媒体报道）",
+    "track": "基座模型与 Agent",
+    "about": "做 AI 模型调用平台和桌面 AI 助手，再把用户使用中的反馈拿回来训练自家模型。",
+    "sourceName": "东方财富",
+    "url": "https://finance.eastmoney.com/a/202606033759115666.html",
+    "valuationDate": "2026-06",
+    "valuationNote": "",
+    "sources": [
+      [
+        "GitHub OpenSquilla",
+        "https://github.com/TokenRhythm/opensquilla"
+      ],
+      [
+        "Hugging Face",
+        "https://huggingface.co/TokenRhythm/NeoHorse-1-9B"
+      ],
+      [
+        "技术论文",
+        "https://arxiv.org/abs/2609.08183"
+      ],
+      [
+        "OpenSquilla 官网",
+        "https://opensquilla.ai"
+      ],
+      [
+        "界面：团队与签约",
+        "https://www.jiemian.com/article/15103501.html"
+      ],
+      [
+        "东方财富：估值 1 亿美元",
+        "https://finance.eastmoney.com/a/202606033759115666.html"
+      ],
+      [
+        "投中网：新一轮融资",
+        "https://m.chinaventure.com.cn/news/113-20260827-392980.html"
+      ]
+    ],
+    "logoSource": "https://tokenrhythm.ai/assets/brand/token-rhythm-favicon-light.png",
+    "website": "https://tokenrhythm.ai",
+    "en": "TokenRhythm",
+    "city": "上海",
+    "founders": "王云鹤、韩凯",
+    "outside": [
+      {
+        "source": "鼎晖",
+        "target": "tokenrhythm",
+        "detail": "参与种子轮。",
+        "sourceName": "上海证券报",
+        "url": "https://finance.sina.com.cn/roll/2026-08-27/doc-iniptxkt5335469.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "元璟资本",
+        "target": "tokenrhythm",
+        "detail": "参与种子轮。",
+        "sourceName": "上海证券报",
+        "url": "https://finance.sina.com.cn/roll/2026-08-27/doc-iniptxkt5335469.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "无限基金",
+        "target": "tokenrhythm",
+        "detail": "参与种子轮。",
+        "sourceName": "上海证券报",
+        "url": "https://finance.sina.com.cn/roll/2026-08-27/doc-iniptxkt5335469.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "弘晖基金",
+        "target": "tokenrhythm",
+        "detail": "领投 2026 年 8 月披露的新一轮，整轮数千万美元。",
+        "sourceName": "上海证券报",
+        "url": "https://finance.sina.com.cn/roll/2026-08-27/doc-iniptxkt5335469.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "聚合资本",
+        "target": "tokenrhythm",
+        "detail": "参与 2026 年 8 月披露的新一轮，整轮数千万美元。",
+        "sourceName": "上海证券报",
+        "url": "https://finance.sina.com.cn/roll/2026-08-27/doc-iniptxkt5335469.shtml",
+        "status": "reported"
+      }
+    ],
+    "r": 14.63,
+    "mark": "基元",
+    "lines": [
+      "基元律动"
+    ],
+    "x": 305.33,
+    "y": 310.6
+  },
+  {
+    "id": "analemma",
+    "name": "日行迹",
+    "type": "lab",
+    "rank": 15,
+    "value": null,
+    "valueLabel": "",
+    "track": "自动化科研",
+    "about": "开发自动化科研系统 FARS，用于提出课题、开展实验和撰写论文。",
+    "sourceName": "中国 NeoLab 榜单 v1",
+    "url": "https://arxiv.org/abs/2606.31651",
+    "valuationDate": "",
+    "valuationNote": "",
+    "sources": [
+      [
+        "FARS 论文",
+        "https://arxiv.org/abs/2606.31651"
+      ],
+      [
+        "机器之心（新浪转载）",
+        "http://finance.sina.com.cn/stock/t/2026-02-25/doc-inhnzmmn5194448.shtml"
+      ],
+      [
+        "观察者网：入职百度",
+        "https://www.guancha.cn/economy/2026_07_04_822577.shtml"
+      ],
+      [
+        "IEEE Spectrum 实测",
+        "https://spectrum.ieee.org/ai-generated-scientific-papers"
+      ],
+      [
+        "百度百科：日行迹智能（股权结构）",
+        "https://baike.baidu.com/item/日行迹智能/68661998"
+      ],
+      [
+        "和讯：百度入股日行迹",
+        "https://news.hexun.com/2026-08-06/224779055.html"
+      ]
+    ],
+    "logoSource": "https://cdn-avatars.huggingface.co/v1/production/uploads/617792f46391b7cbebe5d4ab/NkE7bFHbMDog1bLce_AJP.png",
+    "website": "https://analemma.ai",
+    "en": "Analemma",
+    "city": "上海",
+    "founders": "孙天祥",
+    "outside": [
+      {
+        "source": "光源资本",
+        "target": "analemma",
+        "detail": "参与数千万美元的早期融资，融资在 2025 年完成。",
+        "sourceName": "投资界融资记录",
+        "url": "https://m.pedaily.cn/vc/invest/v127361-c309-y2025",
+        "status": "reported"
+      },
+      {
+        "source": "奇绩创坛",
+        "target": "analemma",
+        "detail": "参与数千万美元的早期融资，融资在 2025 年完成。",
+        "sourceName": "投资界融资记录",
+        "url": "https://m.pedaily.cn/vc/invest/v127361-c309-y2025",
+        "status": "reported"
+      },
+      {
+        "source": "嘉程资本",
+        "target": "analemma",
+        "detail": "参与数千万美元的早期融资，融资在 2025 年完成。",
+        "sourceName": "投资界融资记录",
+        "url": "https://m.pedaily.cn/vc/invest/v127361-c309-y2025",
+        "status": "reported"
+      },
+      {
+        "source": "上海未来产业基金",
+        "target": "analemma",
+        "detail": "参与数千万美元的早期融资，融资在 2025 年完成。",
+        "sourceName": "机器之心",
+        "url": "http://finance.sina.com.cn/stock/t/2026-02-25/doc-inhnzmmn5194448.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "百度",
+        "target": "analemma",
+        "detail": "据 2026 年 8 月工商变更报道，百度关联主体入股日行迹。",
+        "sourceName": "和讯",
+        "url": "https://news.hexun.com/2026-08-06/224779055.html",
+        "status": "reported"
+      }
+    ],
+    "r": 13,
+    "mark": "日行",
+    "lines": [
+      "日行迹"
+    ],
+    "x": 612.85,
+    "y": 568.89
+  },
+  {
+    "id": "apex",
+    "name": "超衍智能",
+    "type": "lab",
+    "rank": 16,
+    "value": null,
+    "valueLabel": "",
+    "track": "基座模型与 Agent",
+    "about": "研发能识别自身能力短板、构造训练数据并迭代训练方法的模型。",
+    "sourceName": "中国 NeoLab 榜单 v1",
+    "url": "https://www.apexin.ai/",
+    "valuationDate": "",
+    "valuationNote": "",
+    "sources": [
+      [
+        "官网",
+        "https://www.apexin.ai/"
+      ],
+      [
+        "GitHub",
+        "https://github.com/apexin-ai"
+      ],
+      [
+        "Hugging Face 模型卡",
+        "https://huggingface.co/Apexintelligence-AI/Apex-35B-V1.0"
+      ],
+      [
+        "ASI-Bench",
+        "https://arxiv.org/abs/2608.17271"
+      ],
+      [
+        "腾讯新闻：融资报道",
+        "https://news.qq.com/rain/a/20260916A0AMQK00"
+      ],
+      [
+        "新浪科技：模型发布",
+        "https://finance.sina.com.cn/tech/roll/2026-10-28/doc-iniwuvcq6557166.shtml"
+      ]
+    ],
+    "logoSource": "https://cdn-avatars.huggingface.co/v1/production/uploads/64fbdb160e486522f834e0ed/6BWJ_KT0LqAPTDYFL9qf_.png",
+    "website": "https://www.apexin.ai",
+    "en": "Apex Intelligence",
+    "city": "北京",
+    "founders": "陈勇超",
+    "outside": [
+      {
+        "source": "晶泰科技",
+        "target": "apex",
+        "detail": "联合领投天使轮。公司于 2026 年 9 月披露早期多轮合计融资近 4 亿元人民币。",
+        "sourceName": "IPO早知道",
+        "url": "https://news.qq.com/rain/a/20260916A06ZR800",
+        "status": "reported"
+      },
+      {
+        "source": "德迅",
+        "target": "apex",
+        "detail": "跟投天使轮。",
+        "sourceName": "IPO早知道",
+        "url": "https://news.qq.com/rain/a/20260916A06ZR800",
+        "status": "reported"
+      },
+      {
+        "source": "无限基金",
+        "target": "apex",
+        "detail": "跟投天使轮。 投资界名单同时使用无限基金及其管理公司天津华控电科的名称，按一家展示。",
+        "sourceName": "IPO早知道",
+        "url": "https://news.qq.com/rain/a/20260916A06ZR800",
+        "status": "reported",
+        "sources": [
+          [
+            "投资界 · 超衍智能天使轮投资方",
+            "https://vc.pedaily.cn/invest/v105759-y2026-f2738"
+          ],
+          [
+            "天津生态城政务 · 华控电科发布无限基金",
+            "https://www.eco-city.gov.cn/cybd/43185.jhtml"
+          ]
+        ]
+      },
+      {
+        "source": "初心资本",
+        "target": "apex",
+        "detail": "跟投天使轮。",
+        "sourceName": "IPO早知道",
+        "url": "https://news.qq.com/rain/a/20260916A06ZR800",
+        "status": "reported"
+      },
+      {
+        "source": "云岫资本",
+        "target": "apex",
+        "detail": "跟投天使轮。",
+        "sourceName": "IPO早知道",
+        "url": "https://news.qq.com/rain/a/20260916A06ZR800",
+        "status": "reported"
+      },
+      {
+        "source": "深创投",
+        "target": "apex",
+        "detail": "联合领投天使+轮。",
+        "sourceName": "IPO早知道",
+        "url": "https://news.qq.com/rain/a/20260916A06ZR800",
+        "status": "reported"
+      },
+      {
+        "source": "上海未来产业基金",
+        "target": "apex",
+        "detail": "联合领投天使+轮。",
+        "sourceName": "IPO早知道",
+        "url": "https://news.qq.com/rain/a/20260916A06ZR800",
+        "status": "reported"
+      }
+    ],
+    "r": 13,
+    "mark": "超衍",
+    "lines": [
+      "超衍智能"
+    ],
+    "x": 402.46,
+    "y": 235.88
+  },
+  {
+    "id": "metacircle",
+    "name": "元环智能",
+    "type": "lab",
+    "rank": 17,
+    "value": null,
+    "valueLabel": "",
+    "track": "自动化科研",
+    "about": "研发预测训练结果的元模型，用于评估和设计新模型架构。",
+    "sourceName": "中国 NeoLab 榜单 v1",
+    "url": "https://meta-circle.com/",
+    "valuationDate": "",
+    "valuationNote": "",
+    "sources": [
+      [
+        "官网",
+        "https://meta-circle.com/"
+      ],
+      [
+        "世界模型架构报告",
+        "https://metacircleai.github.io/better-world-models/zh/"
+      ],
+      [
+        "新浪科技：融资报道",
+        "https://finance.sina.com.cn/tech/shenji/2026-10-15/doc-inivhpnp8133462.shtml"
+      ],
+      [
+        "港交所：首程控股自愿公告",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1016/2026101600972.pdf"
+      ]
+    ],
+    "logoSource": "https://meta-circle.com/assets/home/home-logo.png",
+    "website": "https://meta-circle.com",
+    "en": "MetaCircle",
+    "city": "上海",
+    "founders": "刘子鸣、Ruiheng Deng",
+    "outside": [
+      {
+        "source": "上海未来产业基金",
+        "target": "metacircle",
+        "detail": "跟投种子轮。",
+        "sourceName": "新浪科技",
+        "url": "https://finance.sina.com.cn/tech/shenji/2026-10-15/doc-inivhpnp8133462.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "君礼资本",
+        "target": "metacircle",
+        "detail": "跟投种子轮。",
+        "sourceName": "新浪科技",
+        "url": "https://finance.sina.com.cn/tech/shenji/2026-10-15/doc-inivhpnp8133462.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "上海半导体产投",
+        "target": "metacircle",
+        "detail": "参与种子+轮。",
+        "sourceName": "新浪科技",
+        "url": "https://finance.sina.com.cn/tech/shenji/2026-10-15/doc-inivhpnp8133462.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "360",
+        "target": "metacircle",
+        "detail": "参与种子+轮。",
+        "sourceName": "新浪科技",
+        "url": "https://finance.sina.com.cn/tech/shenji/2026-10-15/doc-inivhpnp8133462.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "上海人工智能产业投资基金",
+        "target": "metacircle",
+        "detail": "参与种子+轮。",
+        "sourceName": "新浪科技",
+        "url": "https://finance.sina.com.cn/tech/shenji/2026-10-15/doc-inivhpnp8133462.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "BV 百度风投",
+        "target": "metacircle",
+        "detail": "参与种子+轮。",
+        "sourceName": "新浪科技",
+        "url": "https://finance.sina.com.cn/tech/shenji/2026-10-15/doc-inivhpnp8133462.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "山行资本",
+        "target": "metacircle",
+        "detail": "参与种子+轮。",
+        "sourceName": "新浪科技",
+        "url": "https://finance.sina.com.cn/tech/shenji/2026-10-15/doc-inivhpnp8133462.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "云时资本",
+        "target": "metacircle",
+        "detail": "参与种子+轮。",
+        "sourceName": "新浪科技",
+        "url": "https://finance.sina.com.cn/tech/shenji/2026-10-15/doc-inivhpnp8133462.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "首程资本",
+        "target": "metacircle",
+        "detail": "首程控股公告披露，首程资本管理的基金已投资元环智能。",
+        "sourceName": "港交所公告",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1016/2026101600972.pdf",
+        "status": "reported"
+      },
+      {
+        "source": "浦东科投",
+        "target": "metacircle",
+        "detail": "科创板日报将浦东科投列入2026年10月种子+轮投资方。",
+        "sourceName": "科创板日报 · 元环智能种子+轮",
+        "url": "https://finance.eastmoney.com/a/202610153897182128.html",
+        "sources": [
+          [
+            "科创板日报 · 元环智能种子+轮",
+            "https://finance.eastmoney.com/a/202610153897182128.html"
+          ]
+        ]
+      }
+    ],
+    "r": 13,
+    "mark": "元环",
+    "lines": [
+      "元环智能"
+    ],
+    "x": 338.18,
+    "y": 494.49
+  },
+  {
+    "id": "hypervolve",
+    "name": "超进化智能",
+    "type": "lab",
+    "rank": 18,
+    "value": null,
+    "valueLabel": "",
+    "track": "基座模型与 Agent",
+    "about": "研发具备自主研究和持续学习能力的基础模型。",
+    "sourceName": "中国 NeoLab 榜单 v1",
+    "url": "https://news.pedaily.cn/202610/570975.shtml",
+    "valuationDate": "",
+    "valuationNote": "",
+    "sources": [
+      [
+        "投资界：融资报道",
+        "https://news.pedaily.cn/202610/570975.shtml"
+      ],
+      [
+        "蓝驰创投：创始人圆桌",
+        "https://www.lanchivc.com/8969/"
+      ],
+      [
+        "澎湃：让 AI 改进 AI",
+        "https://www.thepaper.cn/newsDetail_forward_34565636"
+      ]
+    ],
+    "logoSource": "https://pic2.pedaily.cn/26/202610/20261028184335074.jpg",
+    "website": "",
+    "en": "HyperVolve",
+    "city": "上海",
+    "founders": "陈恺",
+    "outside": [
+      {
+        "source": "国香资本",
+        "target": "hypervolve",
+        "detail": "参投 2026 年 10 月披露的天使轮，整轮数亿元人民币。",
+        "sourceName": "投资界",
+        "url": "https://news.pedaily.cn/202610/570975.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "联想之星",
+        "target": "hypervolve",
+        "detail": "参投 2026 年 10 月披露的天使轮，整轮数亿元人民币。",
+        "sourceName": "投资界",
+        "url": "https://news.pedaily.cn/202610/570975.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "英诺基金",
+        "target": "hypervolve",
+        "detail": "参投 2026 年 10 月披露的天使轮，整轮数亿元人民币。",
+        "sourceName": "投资界",
+        "url": "https://news.pedaily.cn/202610/570975.shtml",
+        "status": "reported"
+      },
+      {
+        "source": "水木清华校友种子基金",
+        "target": "hypervolve",
+        "detail": "参投 2026 年 10 月披露的天使轮，整轮数亿元人民币。",
+        "sourceName": "投资界",
+        "url": "https://news.pedaily.cn/202610/570975.shtml",
+        "status": "reported"
+      }
+    ],
+    "r": 13,
+    "mark": "超进",
+    "lines": [
+      "超进化智能"
+    ],
+    "x": 547.15,
+    "y": 201.11
+  },
+  {
+    "id": "norizon",
+    "name": "无涯智远",
+    "type": "lab",
+    "rank": 19,
+    "value": null,
+    "valueLabel": "",
+    "track": "记忆与持续学习",
+    "about": "研究大模型参数的持续学习，让模型用新资料更新知识。",
+    "sourceName": "中国 NeoLab 榜单 v1",
+    "url": "https://github.com/MuLabPKU/SHINE",
+    "valuationDate": "",
+    "valuationNote": "",
+    "sources": [
+      [
+        "GitHub SHINE",
+        "https://github.com/MuLabPKU/SHINE"
+      ],
+      [
+        "SHINE 论文",
+        "https://arxiv.org/abs/2602.06358"
+      ],
+      [
+        "ICML 正式论文",
+        "https://proceedings.mlr.press/v306/liu26ek.html"
+      ],
+      [
+        "投资界：融资报道",
+        "https://news.pedaily.cn/202611/572108.shtml"
+      ],
+      [
+        "凤凰网：创始人专访",
+        "https://tech.ifeng.com/c/8xudyEAd93z"
+      ]
+    ],
+    "logoSource": "https://pic2.pedaily.cn/26/202611/20261111134564760fw.png",
+    "website": "",
+    "en": "Norizon AI",
+    "city": "北京",
+    "founders": "张牧涵",
+    "outside": [
+      {
+        "source": "联想之星",
+        "target": "norizon",
+        "detail": "列入 2026 年 11 月披露的天使及天使+轮投资方名单，两轮合计数亿元人民币。",
+        "sourceName": "投中网",
+        "url": "https://www.chinaventure.com.cn/news/80-20261119-394105.html",
+        "status": "reported"
+      },
+      {
+        "source": "戈壁创投",
+        "target": "norizon",
+        "detail": "列入 2026 年 11 月披露的天使及天使+轮投资方名单，两轮合计数亿元人民币。",
+        "sourceName": "投中网",
+        "url": "https://www.chinaventure.com.cn/news/80-20261119-394105.html",
+        "status": "reported"
+      }
+    ],
+    "r": 13,
+    "mark": "无涯",
+    "lines": [
+      "无涯智远"
+    ],
+    "x": 700.65,
+    "y": 215.62
+  },
+  {
+    "id": "aether",
+    "name": "原识之智",
+    "type": "lab",
+    "rank": 20,
+    "value": null,
+    "valueLabel": "",
+    "track": "世界模型",
+    "about": "研发因果世界模型，用于机器人决策与物理环境推理。",
+    "sourceName": "中国 NeoLab 榜单 v1",
+    "url": "https://aetherlabs.ai/",
+    "valuationDate": "",
+    "valuationNote": "",
+    "sources": [
+      [
+        "官网",
+        "https://aetherlabs.ai/"
+      ],
+      [
+        "Hugging Face CausalWM",
+        "https://huggingface.co/AetherLabs-AI/CausalWM"
+      ],
+      [
+        "CausalWM 项目页",
+        "https://aetherlabsai.github.io/CausalWM/"
+      ],
+      [
+        "RSIAgent 论文",
+        "https://arxiv.org/abs/2609.15364"
+      ],
+      [
+        "IT 桔子盘点",
+        "https://news.qq.com/rain/a/20260803A09E9W00"
+      ],
+      [
+        "天眼查：上海原识之智",
+        "https://www.tianyancha.com/company/7979531542/gongsi"
+      ]
+    ],
+    "logoSource": "https://aetherlabs.ai/assets/aether-logo.png",
+    "website": "https://aetherlabs.ai",
+    "en": "Aether AI",
+    "city": "上海",
+    "founders": "黄碧薇",
+    "outside": [
+      {
+        "source": "英诺基金",
+        "target": "aether",
+        "detail": "参与 2026 年 6 月披露的种子轮，整轮 2,000 万美元。",
+        "sourceName": "甲子光年",
+        "url": "https://www.sohu.com/a/1038342708_100016644",
+        "status": "reported"
+      },
+      {
+        "source": "九合创投",
+        "target": "aether",
+        "detail": "参与 2026 年 6 月披露的种子轮，整轮 2,000 万美元。",
+        "sourceName": "甲子光年",
+        "url": "https://www.sohu.com/a/1038342708_100016644",
+        "status": "reported"
+      },
+      {
+        "source": "SWC Global",
+        "target": "aether",
+        "detail": "参与 2026 年 6 月披露的种子轮，整轮 2,000 万美元。",
+        "sourceName": "甲子光年",
+        "url": "https://www.sohu.com/a/1038342708_100016644",
+        "status": "reported"
+      }
+    ],
+    "r": 13,
+    "mark": "原识",
+    "lines": [
+      "原识之智"
+    ],
+    "x": 281.8,
+    "y": 405.26
+  },
+  {
+    "id": "kunteng",
+    "name": "昆腾动力",
+    "type": "lab",
+    "rank": 21,
+    "value": null,
+    "valueLabel": "",
+    "track": "具身智能",
+    "about": "给物流场景做机器人和控制模型，比如仓库里的分拣搬运。",
+    "sourceName": "中国 NeoLab 榜单 v1",
+    "url": "https://news.qq.com/rain/a/20260803A09E9W00",
+    "valuationDate": "",
+    "valuationNote": "",
+    "sources": [
+      [
+        "IT 桔子盘点",
+        "https://news.qq.com/rain/a/20260803A09E9W00"
+      ]
+    ],
+    "en": "Kunteng",
+    "city": "杭州",
+    "founders": "李强",
+    "outside": [
+      {
+        "source": "国香资本",
+        "target": "kunteng",
+        "detail": "参与 2026 年 7 月披露的种子轮，整轮超亿元人民币。",
+        "sourceName": "36氪",
+        "url": "https://eu.36kr.com/en/p/3917874427555457",
+        "status": "reported"
+      },
+      {
+        "source": "恒旭资本",
+        "target": "kunteng",
+        "detail": "投资界记录，恒旭资本参与2026年10月天使轮。",
+        "sourceName": "投资界 · 昆腾动力天使轮记录",
+        "url": "https://vc.pedaily.cn/invest/f2738-b2760-r3133-s311",
+        "sources": [
+          [
+            "投资界 · 昆腾动力天使轮记录",
+            "https://vc.pedaily.cn/invest/f2738-b2760-r3133-s311"
+          ]
+        ]
+      }
+    ],
+    "r": 13,
+    "mark": "昆腾",
+    "lines": [
+      "昆腾动力"
+    ],
+    "x": 757.54,
+    "y": 534.12
+  },
+  {
+    "id": "miji",
+    "name": "幂级智能",
+    "type": "lab",
+    "rank": 22,
+    "value": null,
+    "valueLabel": "",
+    "track": "世界模型",
+    "about": "让 AI 预测物理世界接下来会发生什么，产品叫 DenseWorld。",
+    "sourceName": "中国 NeoLab 榜单 v1",
+    "url": "https://news.qq.com/rain/a/20260803A09E9W00",
+    "valuationDate": "",
+    "valuationNote": "",
+    "sources": [
+      [
+        "IT 桔子盘点",
+        "https://news.qq.com/rain/a/20260803A09E9W00"
+      ]
+    ],
+    "logoSource": "https://tm.aliyun.com/detail/2743_91526479_42",
+    "website": "",
+    "en": "Miji",
+    "city": "北京",
+    "founders": "封硕",
+    "outside": [
+      {
+        "source": "乾元坤一",
+        "target": "miji",
+        "detail": "参与 2026 年 6 月天使轮。",
+        "sourceName": "IT 桔子",
+        "url": "https://news.qq.com/rain/a/20260803A09E9W00",
+        "status": "reported"
+      },
+      {
+        "source": "春华资本",
+        "target": "miji",
+        "detail": "参与 2026 年 6 月天使轮。",
+        "sourceName": "IT 桔子",
+        "url": "https://news.qq.com/rain/a/20260803A09E9W00",
+        "status": "reported"
+      },
+      {
+        "source": "清科创投",
+        "target": "miji",
+        "detail": "参与 2026 年 6 月天使轮。",
+        "sourceName": "IT 桔子",
+        "url": "https://news.qq.com/rain/a/20260803A09E9W00",
+        "status": "reported"
+      },
+      {
+        "source": "东方富海",
+        "target": "miji",
+        "detail": "投资界将东方富海列为2026年6月天使轮投资方。",
+        "sourceName": "投资界 · 幂级智能天使轮记录",
+        "url": "https://vc.pedaily.cn/invest/v8510-r3133",
+        "sources": [
+          [
+            "投资界 · 幂级智能天使轮记录",
+            "https://vc.pedaily.cn/invest/v8510-r3133"
+          ]
+        ]
+      }
+    ],
+    "r": 13,
+    "mark": "幂级",
+    "lines": [
+      "幂级智能"
+    ],
+    "x": 821.82,
+    "y": 275.51
+  },
+  {
+    "id": "qingxi",
+    "name": "清析智研",
+    "type": "lab",
+    "rank": 23,
+    "value": null,
+    "valueLabel": "",
+    "track": "世界模型",
+    "about": "研发面向材料和科学实验的模型、自动化实验室与科研仪器。",
+    "sourceName": "中国 NeoLab 榜单 v1",
+    "url": "https://news.qq.com/rain/a/20260803A09E9W00",
+    "valuationDate": "",
+    "valuationNote": "",
+    "sources": [
+      [
+        "IT 桔子盘点",
+        "https://news.qq.com/rain/a/20260803A09E9W00"
+      ],
+      [
+        "官网",
+        "https://www.cleerscience.com/"
+      ]
+    ],
+    "logoSource": "https://www.google.com/s2/favicons?domain=www.cleerscience.com&sz=128",
+    "website": "https://www.cleerscience.com/",
+    "en": "Qingxi",
+    "city": "北京",
+    "founders": "清华、斯坦福背景团队（未具名）",
+    "outside": [
+      {
+        "source": "武岳峰科创",
+        "target": "qingxi",
+        "detail": "公司于2026年7月披露，鼎峰科创（武岳峰科创）独家投资数千万元人民币的首轮融资。",
+        "sourceName": "清析智研 · 首轮融资公告",
+        "url": "https://www.cleerscience.com/news/wechat-7e2db46dbb61ce26",
+        "status": "reported",
+        "sources": [
+          [
+            "清析智研 · 首轮融资公告",
+            "https://www.cleerscience.com/news/wechat-7e2db46dbb61ce26"
+          ],
+          [
+            "IT 桔子",
+            "https://news.qq.com/rain/a/20260803A09E9W00"
+          ]
+        ]
+      },
+      {
+        "source": "智元机器人",
+        "target": "qingxi",
+        "detail": "参与 2026 年 11 月披露的天使轮，整轮近亿元人民币。",
+        "sourceName": "Z Potentials，新浪财经转载",
+        "url": "https://finance.sina.cn/cj/2026-11-09/detail-iniyazee6609093.d.html",
+        "status": "reported"
+      },
+      {
+        "source": "风物资本",
+        "target": "qingxi",
+        "detail": "参与 2026 年 11 月披露的天使轮，整轮近亿元人民币。",
+        "sourceName": "Z Potentials，新浪财经转载",
+        "url": "https://finance.sina.cn/cj/2026-11-09/detail-iniyazee6609093.d.html",
+        "status": "reported"
+      },
+      {
+        "source": "东方嘉富",
+        "target": "qingxi",
+        "detail": "参与 2026 年 11 月披露的天使轮，整轮近亿元人民币。",
+        "sourceName": "Z Potentials，新浪财经转载",
+        "url": "https://finance.sina.cn/cj/2026-11-09/detail-iniyazee6609093.d.html",
+        "status": "reported"
+      }
+    ],
+    "r": 13,
+    "mark": "清析",
+    "lines": [
+      "清析智研"
+    ],
+    "x": 854.67,
+    "y": 459.4
+  },
+  {
+    "id": "高榕创投",
+    "name": "高榕创投",
+    "type": "capital",
+    "about": "投资科技企业的风险投资机构。",
+    "logoSource": "https://www.gaorongvc.com/static/favicon.ico",
+    "website": "https://www.gaorongvc.com/cn/",
+    "r": 19,
+    "mark": "高榕",
+    "lines": [
+      "高榕创投"
+    ],
+    "x": 1015.7,
+    "y": 577.59
+  },
+  {
+    "id": "凯辉基金",
+    "name": "凯辉基金",
+    "type": "capital",
+    "about": "凯辉的创新投资平台 Cathay Innovation 将月之暗面列入公开投资组合。",
+    "logoSource": "https://www.cathaycapital.com/wp-content/uploads/2024/06/Cathay-Capital-Logo-Navy-Yellow-C.png",
+    "website": "https://www.cathaycapital.com/cn/",
+    "r": 19,
+    "mark": "凯辉",
+    "lines": [
+      "凯辉基金"
+    ],
+    "x": 699.93,
+    "y": 67.14
+  },
+  {
+    "id": "今日资本",
+    "name": "今日资本",
+    "type": "capital",
+    "about": "风险投资机构，投资中国科技与消费企业。",
+    "logoSource": "https://capitaltoday.com/favicon.ico",
+    "website": "https://capitaltoday.com/",
+    "r": 19,
+    "mark": "今日",
+    "lines": [
+      "今日资本"
+    ],
+    "x": 995.32,
+    "y": 176.65
+  },
+  {
+    "id": "五源资本",
+    "name": "五源资本",
+    "type": "capital",
+    "about": "前身为晨兴资本，专注早期风险投资。",
+    "logoSource": "https://www.google.com/s2/favicons?domain=www.5ycap.com&sz=128",
+    "website": "https://www.5ycap.com",
+    "r": 19,
+    "mark": "五源",
+    "lines": [
+      "五源资本"
+    ],
+    "x": 646.92,
+    "y": 61.51
+  },
+  {
+    "id": "蓝驰创投",
+    "name": "蓝驰创投",
+    "type": "capital",
+    "about": "面向人工智能及科技企业的早期投资机构。",
+    "logoSource": "https://lanchiventures.com/wp-content/uploads/2024/06/2024062013052544072-300x300.jpg",
+    "website": "https://lanchiventures.com",
+    "r": 19,
+    "mark": "蓝驰",
+    "lines": [
+      "蓝驰创投"
+    ],
+    "x": 594.08,
+    "y": 59.11
+  },
+  {
+    "id": "九安医疗",
+    "name": "九安医疗",
+    "type": "capital",
+    "about": "天津九安医疗电子股份有限公司，通过旗下主体投资科技企业。",
+    "logoSource": "https://static.cninfo.com.cn/finalpage/2024-08-17/1220896796.PDF#page=1",
+    "website": "https://www.jiuan.com/",
+    "r": 19,
+    "mark": "九安",
+    "lines": [
+      "九安医疗"
+    ],
+    "x": 751.75,
+    "y": 75.93
+  },
+  {
+    "id": "经纬创投",
+    "name": "经纬创投",
+    "type": "capital",
+    "about": "经纬创投（MPCi，原 Matrix Partners China）创立于2008年，投资早期与成长期科技企业。",
+    "alias": "MPCi Matrix Partners China 经纬中国 Matrix",
+    "mark": "经纬",
+    "lines": [
+      "经纬创投"
+    ],
+    "r": 19,
+    "website": "https://www.mpc.vc/",
+    "logoSource": "https://finance.sina.com.cn/tech/roll/2024-07-01/doc-incarnkc4677922.shtml",
+    "x": 1099.32,
+    "y": 295.64
+  },
+  {
+    "id": "吉利",
+    "name": "吉利",
+    "type": "capital",
+    "r": 19,
+    "lines": [
+      "吉利"
+    ],
+    "mark": "吉利",
+    "about": "公开披露的投资包括DeepSeek、语用科技。",
+    "website": "https://www.geely.com/",
+    "url": "",
+    "logoSource": "https://www.geely.com/dist/web-portal/favicon.ico",
+    "x": 187.2,
+    "y": 161.3
+  },
+  {
+    "id": "博裕资本",
+    "name": "博裕资本",
+    "type": "capital",
+    "r": 19,
+    "lines": [
+      "博裕资本"
+    ],
+    "mark": "博裕",
+    "about": "公开披露的投资包括DeepSeek、MiniMax、Naive AI。",
+    "website": "https://boyucapital.cn/",
+    "url": "",
+    "logoSource": "https://boyucapital.cn/wp-content/uploads/2024/03/Boyu_logo_1-e1709712901839.png",
+    "x": 878.63,
+    "y": 656.61
+  },
+  {
+    "id": "中芯聚源",
+    "name": "中芯聚源",
+    "type": "capital",
+    "r": 19,
+    "lines": [
+      "中芯聚源"
+    ],
+    "mark": "聚源",
+    "about": "公开披露的投资包括DeepSeek、清析智研。",
+    "website": "https://cftcapital.com/about.aspx",
+    "url": "",
+    "logoSource": "https://pic.jingdata.com/202404/12/763e43fa9333a37a790a3851883a5b1a.jpg",
+    "x": 144.3,
+    "y": 192.41
+  },
+  {
+    "id": "中金资本",
+    "name": "中金资本",
+    "type": "capital",
+    "r": 19,
+    "lines": [
+      "中金资本"
+    ],
+    "mark": "中金",
+    "about": "公开披露的投资包括DeepSeek、MiniMax、厘清智能。",
+    "website": "https://www.cicccapital.com.cn/",
+    "url": "",
+    "logoSource": "https://tsdr.uspto.gov/img/79231771/large",
+    "x": 927.03,
+    "y": 634.77
+  },
+  {
+    "id": "尚势资本",
+    "name": "尚势资本",
+    "type": "capital",
+    "r": 19,
+    "lines": [
+      "尚势资本"
+    ],
+    "mark": "尚势",
+    "about": "公开披露的投资包括DeepSeek、基元律动。",
+    "website": "http://www.shangshifund.com/",
+    "url": "",
+    "logoSource": "https://img.36krcdn.com/hsossms/20230506/v2_7c3c858ff4c5483b80d4c5606e0f4295@000000_oswg25818oswg200oswg200_img_000",
+    "x": 232.97,
+    "y": 135.23
+  },
+  {
+    "id": "中关村科学城基金",
+    "name": "中关村科学城基金",
+    "type": "capital",
+    "r": 19,
+    "lines": [
+      "中关村",
+      "科学城基金"
+    ],
+    "mark": "科学城",
+    "about": "公开披露的投资包括DeepSeek、智谱、厘清智能、超衍智能、无涯智远。图标采用管理平台中关村科学城公司的品牌标识。各期基金在交易详情中列示。",
+    "website": "https://www.zgccity.com/",
+    "url": "",
+    "logoSource": "https://www.zgccity.com/images/logo.png",
+    "x": 43.96,
+    "y": 424.41
+  },
+  {
+    "id": "正大集团",
+    "name": "正大集团",
+    "type": "capital",
+    "r": 19,
+    "lines": [
+      "正大集团"
+    ],
+    "mark": "正大",
+    "about": "公开披露的投资包括MiniMax、正行创新。",
+    "website": "https://www.cpgroupglobal.com/en/home",
+    "url": "",
+    "logoSource": "https://www.cpgroupglobal.com/storage/logo-cp-en.svg",
+    "x": 1119.54,
+    "y": 398.5
+  },
+  {
+    "id": "中科创星",
+    "name": "中科创星",
+    "type": "capital",
+    "r": 19,
+    "lines": [
+      "中科创星"
+    ],
+    "mark": "中科",
+    "about": "公开披露的投资包括智谱、昆仑行。",
+    "website": "https://www.casstar.com.cn/",
+    "url": "",
+    "logoSource": "https://vc.pedaily.cn/vc/119246.html",
+    "x": 619.72,
+    "y": 710.12
+  },
+  {
+    "id": "华控基金",
+    "name": "华控基金",
+    "type": "capital",
+    "r": 19,
+    "lines": [
+      "华控基金"
+    ],
+    "mark": "华控",
+    "about": "公开披露的投资包括智谱、Naive AI。",
+    "website": "https://www.thcapital.com.cn/",
+    "url": "",
+    "logoSource": "https://www.thcapital.com.cn/images/logo.png",
+    "x": 513.08,
+    "y": 708.49
+  },
+  {
+    "id": "达晨财智",
+    "name": "达晨财智",
+    "type": "capital",
+    "r": 19,
+    "lines": [
+      "达晨财智"
+    ],
+    "mark": "达晨",
+    "about": "公开披露的投资包括智谱、物原科技。",
+    "website": "https://www.fortunevc.com/",
+    "url": "",
+    "logoSource": "https://vc.pedaily.cn/vc/596141.html",
+    "x": 256.33,
+    "y": 645.95
+  },
+  {
+    "id": "星连资本",
+    "name": "星连资本",
+    "type": "capital",
+    "r": 19,
+    "lines": [
+      "星连资本"
+    ],
+    "mark": "星连",
+    "about": "公开披露的投资包括智谱、物原科技、厘清智能、超衍智能、元环智能、幂级智能。",
+    "website": "https://www.linkxcap.com/",
+    "url": "",
+    "logoSource": "https://www.linkxcap.com/",
+    "x": 408.25,
+    "y": 694.07
+  },
+  {
+    "id": "联想创投",
+    "name": "联想创投",
+    "type": "capital",
+    "r": 19,
+    "lines": [
+      "联想创投"
+    ],
+    "mark": "联想",
+    "about": "公开披露的投资包括智谱、德塔智能。",
+    "website": "https://capital.lenovo.com/",
+    "url": "",
+    "logoSource": "https://capital.lenovo.com/static/module/index/img/logo_03.jpg",
+    "x": 305.95,
+    "y": 665.9
+  },
+  {
+    "id": "光合创投",
+    "name": "光合创投",
+    "type": "capital",
+    "r": 19,
+    "lines": [
+      "光合创投"
+    ],
+    "mark": "光合",
+    "about": "公开披露的投资包括智谱、逆矩阵科技。",
+    "website": "https://luminousvc.com/cn",
+    "url": "",
+    "logoSource": "https://luminousvc.com/cn",
+    "x": 565.92,
+    "y": 710.89
+  },
+  {
+    "id": "复星锐正",
+    "name": "复星锐正",
+    "type": "capital",
+    "r": 19,
+    "lines": [
+      "复星锐正"
+    ],
+    "mark": "复星",
+    "about": "公开披露的投资包括智谱、德塔智能。",
+    "website": "https://www.frzcapital.cn/",
+    "url": "",
+    "logoSource": "https://www.frzcapital.cn/Upload/image/20220215/20220215164235_9724.png",
+    "x": 460.07,
+    "y": 702.86
+  },
+  {
+    "id": "珠海科技产业集团",
+    "name": "珠海科技产业集团",
+    "type": "capital",
+    "r": 19,
+    "lines": [
+      "珠海科技",
+      "产业集团"
+    ],
+    "mark": "珠科",
+    "about": "公开披露的投资包括智谱、德塔智能。",
+    "website": "https://www.zhtg.com.cn/",
+    "url": "",
+    "logoSource": "https://pdf.dfcfw.com/pdf/H2_AN202603261820768045_1.pdf#page=1",
+    "x": 356.64,
+    "y": 681.8
+  },
+  {
+    "id": "金浦投资",
+    "name": "金浦投资",
+    "type": "capital",
+    "r": 19,
+    "lines": [
+      "金浦投资"
+    ],
+    "mark": "金浦",
+    "about": "公开披露的投资包括智谱。",
+    "website": "https://www.gpcapital.com.cn/",
+    "url": "",
+    "logoSource": "https://vc.pedaily.cn/vc/505271.html",
+    "x": 209.45,
+    "y": 622.14
+  },
+  {
+    "id": "Granite Asia",
+    "name": "Granite Asia",
+    "type": "capital",
+    "r": 19,
+    "lines": [
+      "Granite Asia"
+    ],
+    "mark": "GA",
+    "about": "公开披露的投资包括Kimi、基元律动。",
+    "website": "https://www.graniteasia.com/",
+    "url": "",
+    "logoSource": "https://www.graniteasia.com/favicon.svg",
+    "x": 803.36,
+    "y": 88.2
+  }
+]
